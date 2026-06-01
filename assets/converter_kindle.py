@@ -31,10 +31,10 @@ def convert_single_file(input_filename, output_filename):
 
         # FIND METADATA (Backwards Search) ----
         # Use find_previous to look backwards in the DOM for the nearest headers
-        chapter_tag = note.find_previous('h2', class_='sectionHeading')
+        chapter_tag = note.find_previous('div', class_='sectionHeading')
         meta_tag = note.find_previous('h3', class_='noteHeading')
 
-        chapter = chapter_tag.get_text().strip() if chapter_tag else "Unknown Chapter"
+        chapter = chapter_tag.get_text().strip() if chapter_tag else "Unknown"
 
         location_str = ""
         if meta_tag:
@@ -58,7 +58,7 @@ def convert_single_file(input_filename, output_filename):
 
 def main():
     # Define the pattern to look for
-    suffix = "-Caderno de anotações.html"
+    suffix = "Caderno de anotações.html"
     search_pattern = f"*{suffix}"
     
     # Find all matching files in the current directory
@@ -74,7 +74,7 @@ def main():
         try:
             # Generate output filename: "Infinite Jest - highlights.md"
             book_name = input_file.replace(suffix, "")
-            output_file = f"{book_name} - highlights.md"
+            output_file = f"{book_name} highlights.md"
             
             count = convert_single_file(input_file, output_file)
             print(f"[OK] {book_name}: {count} highlights -> {output_file}")
