@@ -1,0 +1,1128 @@
+---
+title: "Proto"
+author: Laura Spinney
+date: 2026-05-31
+Rating: 8 / 10
+---
+
+### Highlights
+
+> Men go abroad to wonder at the heights of mountains, at the huge waves of the sea, at the long courses of the rivers, at the vast compass of the ocean, at the circular motions of the stars, and they pass by themselves without wondering. The Confessions of Saint Augustine, C. 400 CE
+> 
+> **Epigraph**
+
+---
+
+> Sanskrit, Greek, Latin, Norse and English are all descended from a much older language– Proto- Indo- European, from ‘proto’, meaning first, and ‘Indo- European’, the family to which those languages belong. The speakers of Proto- Indo- European, who might only have numbered a few dozen to begin with, lived between Europe and Asia in the region of the Black Sea.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> All owe a linguistic debt to the first speakers of Indo- European. These people, for centuries an object of fascination and even delusion, have now stepped into the light. In the last decade, science has transformed our understanding of them. The language they spoke, its ancestors and its globe- trotting progeny, are the subject of this book.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The ability to discuss the hypothetical is one of the most fundamental requirements of language.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Now, eight billion humans speak around seven thousand languages. Those languages fall into about a hundred and forty families, but most of us speak languages that belong to just five of them: Indo- European, Sino- Tibetan, Niger- Congo, Afro- Asiatic and Austronesian.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Mandarin has more native speakers than English, but Indo- European has more native speakers than Sino- Tibetan. If you include second or subsequent language- speakers, Indo- European is by far the largest language family the world has ever known.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> As far as we know, the alphabet was only invented once, in or near Egypt.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> In 1786, in a speech that has been quoted in countless linguistics textbooks since, a British judge and polyglot in Calcutta, Sir William ‘Oriental’ Jones, asserted that Sanskrit, Latin and Greek had ‘sprung from some common source, which, perhaps, no longer exists’. He added that Germanic, Celtic and Iranian might have sprung from the same source.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> the Indo- European domination of Europe was never complete. Finnish, Estonian and Hungarian belong to the Uralic language family, while Basque survives as a rare pearl of an anachronism: an island of something older in a sea of Indo- European.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Dangerous elisions were made in the early days, between the idea that the Indo- European parent or proto- language was spoken in one place, and the idea that it was spoken by one people who belonged to one culture. Nineteenth- century European archaeologists with nationalist leanings latched on to the word ‘Aryan’, the name by which ancient Indians and Iranians referred to themselves
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The Nazis pushed that fantasy to its absurd and sinister extreme, claiming that the first speakers of Indo- European had blue eyes and blond hair, made pottery in a uniform style, and lived in northern Germany.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Indo- European is consequently the best documented and in many ways the best understood of all the world’s language families, but it also drags the most outdated intellectual baggage behind it.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> They described laws that predicted how a sound in one branch of the Indo- European family changed in another: how a p in Latin reliably became an f in English, or a qu became a wh– as in pater- father or quod- what.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The directions in which individual sounds can drift are limited, and if one sound changes it tends to carry its neighbours with it. Guided by these laws, which restrict the possible ways languages can diverge from a common ancestor, linguists could start to identify inherited features shared by related languages, even if they sounded quite different in each.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> An example of onomatopoeia is the English word ‘barbarian’, which shares a root with barbaras in Sanskrit and barbaros in Ancient Greek. With apologies to Barbaras everywhere, the Sanskrit word, like the Greek one, refers to someone who stammers or speaks a foreign tongue. Both words, along with ‘barbarian’, were probably inspired by the sound people registered when they heard an unintelligible stream of speech: bar- bar or blah- blah or rhubarb. But everyone heard blah- blah when foreigners spoke. The Ancient Hebrew word balal, meaning ‘babble’, shares the same blah- blah sense as its English translation, and Hebrew is a language of the Afro- Asiatic family (Semitic branch). It would have been a mistake to conclude that Hebrew and English shared a common ancestor.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> In recognition of the essential unknowability of these proto- languages, which predated writing, they adopted the convention of placing an asterisk before a reconstructed word, to indicate that it was hypothetical, that it had never been documented. *klewos, for example, is thought to have meant ‘fame’ in Proto- Indo- European, or perhaps something closer to ‘that which is heard’ (that of which the poets sing). It was reconstructed from its descendants, which include Greek kleos, Old Church Slavonic slava and Sanskrit shravas, with the help of the sound laws.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Historical linguists still work by comparing languages, though these days it’s computers that lay family trees over groups of shared linguistic features, to find the best fit.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The ratio of isotopes in bones and teeth speaks not only to what a person ate, but also to whether they grew up in the same place as their parents or were the child of immigrants, and whether they knew periods of hunger.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> In general, archaeology captures events rather than processes, but many of the forces that have shaped humans and their languages were slow and cumulative.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Geneticists first learned to extract DNA from very old human remains about twenty years ago.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Even brushing an ancient bone with your fingertips can introduce your DNA to it, and there were few bones in museums that hadn’t been handled without gloves.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> Above all, they have confirmed beyond reasonable doubt the huge role that migration has played in the story of humanity and its languages.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The irony of the exercise is that linguists, archaeologists and geneticists are barbarians to each other. They don’t speak the same language. Archaeologists think in terms of cultures, recurring patterns of objects that define a group’s identity in some way. Cultures rise and fall, but genes flow on, albeit with dilutions and concentrations, so that geneticists have a different concept of identity. Languages have another dynamic again, changing through both descent and contact, but they are no less intimately tied up with who we are.
+> 
+> **Introduction: Ariomania**
+
+---
+
+> The two American geoscientists who proposed the deluge theory in 1997, William Ryan and Walter Pitman, speculated that the tales told by traumatised eyewitnesses might have been passed down orally over generations, until eventually they inspired the flood myths of the Bible and the Epic of Gilgamesh.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> Farming became a true revolution when its practitioners started expanding out of the Fertile Crescent. Throughout the twentieth century, archaeologists argued over whether the farmers themselves had migrated, or it was just their inventions that had travelled– whether other populations had simply embraced their ideas. Genetics showed that the farmers had moved, and on a massive scale.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> Farmers from Anatolia entered Europe via two routes. One stream crossed the Bosporus, reaching the eastern Balkans by 6500 BCE and then following the Danube inland.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> A second stream island- hopped across the Aegean and along the northern Mediterranean seaboard by raft or boat (rowing, not sailing), then headed north from France’s azure coast.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> By 4500 BCE, descendants of the Anatolian farmers were all over Europe, as far west as Ireland and as far east as Ukraine.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> As the farmers advanced, the indigenous hunter- gatherers retreated. They were so few, and their footprint in the landscape so light, by comparison, that the immigrants might have had the impression that they were encroaching on virgin territory, at least to begin with.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> The hunter- gatherers had that now rare combination of dark hair and skin and blue eyes. They had no language in common, and they likely had different ideas on just about everything, from child- rearing to death to the spirit lives of animals.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> But in general they couldn’t compete. Their way of life and their languages were on a fast track to extinction.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> By 4500 BCE, the physical and genetic barriers that had divided Eurasian populations for tens of thousands of years had begun to come down, but a new divide had opened up. This one was cultural. It separated herders from farmers, those whose wealth was mobile from those whose wealth was immobile. The two economic models bred two different mindsets: one that prized self- sufficiency and lived for the present, the other that valued collective decision- making and planned for the future.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> The Hamangia culture lasted for a thousand years. Towards the end of its existence, its bearers experimented with placing copper ore in their kilns instead of fashioned clay. They may not have been the first to extract copper from its ore, by the process we call smelting, but they were probably the ones who bequeathed that valuable skill to the people of Varna.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> Around Varna Lake alone, eight settlements accommodated this community along with its support industries and dependants. Each one had up to eight hundred inhabitants,
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> By 4500 BCE, the Copper Age societies of south- eastern Europe had reached the zenith of their wealth and influence.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> How those rods or ingots were transported over such large distances is not clear. There were no wagons yet, but couriers could have carried small packages overland
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> (Fisherfolk out of the Turkish port of Sinop have a saying: ‘The Black Sea has only three safe harbours: July, August and Sinop.’)
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> Anthony figures among the most ardent and imaginative sleuths of the Indo- European languages of the last half- century, and the first to appreciate that ancient DNA would rewrite their story. But it’s through the archaeological record that he detects the rise of this elite, and in particular through the steppe tribes’ changing death rites.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> In all of recorded history, you’d be hard- pressed to find a single example of human beings trading in high- value goods without an effective means of communication. Usually what has happened, in situations where the parties initially lack a common tongue, is that they have developed a lingua franca or shared language of commerce.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> And out of that vortex of genes and ideas arose a revolutionary new culture. Permanent settlements vanished. Kurgan cemeteries stretched in long lines across the interior grasslands. The people who built them were the first herders to detach themselves from the river valleys and to adopt a fully nomadic lifestyle: the Yamnaya. They expanded rapidly, sweeping before them the intricate tapestry of cultures that had preceded and given rise to them, until they came up against the old enemy again– the farmers in their settled villages.
+> 
+> **1. Genesis: Lingua obscura**
+
+---
+
+> Few people realise how far the steppe extends into Europe. About half of Ukraine is steppe (U kraina means ‘at the border’) and it runs right down to the northern shore of the Black Sea, leaping over the Isthmus of Perekop into Crimea.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> With the evidence furnished by campsites and burials, the archaeologists began to assemble a more complete picture of Yamnaya life. The herders who preceded them on the steppe had stayed close to their ancestral river valleys. They may have led their animals out in search of fresh pasture, when the grass at home had been grazed down, but their valley settlements remained occupied all year round. The Yamnaya took transhumance to the next level, living out of their wagons or tents and moving with the seasons.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> In Russian, Shishlina explains, the same term designates tumbleweed, the rootless plant that scatters its seeds as it rolls, and the nomads of the steppe: perekati- pole. The Yamnaya were the first perekati- pole and the model for all those who came after them, including Scythians, Sarmatians and Mongols.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Humans had hunted the wild animals which grazed those prairies for millennia, but the Yamnaya cast a larger net, with a finer mesh. They fixed that deep well of nutrients more efficiently than anyone had before, by converting it into sheep, goats and cattle, and thence into food, fuel and textiles. Their bones and teeth testify to this. They grew significantly taller and stronger than their ancestors.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> If the herders of the Yamnaya culture were responsible for the radiation of the early Indo- European languages– and as we’ll see, there are persuasive arguments that they were– you would have to say that that radiation was powered by the steppe.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> The Yamnaya may have been the elite of a larger population that doesn’t show up in the archaeological record because, having built the earthen mounds of their overlords, they themselves received much simpler burials.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Archaeologists are fairly certain that the Yamnaya hunted horses, but they are divided over whether they rode them– and whether this was how the early Indo- European languages expanded so far, so fast.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> There was once a culture that we call Yamnaya. There was once a language that we call Proto- Indo- European. Why do experts feel so confident that the people of the Yamnaya culture spoke Proto- Indo- European?
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> We know, for instance, that Proto- Indo- European was a highly inflected language, meaning that the role a word played in a sentence was signalled by modifying the word itself. In an analytic language, by contrast, meaning is conveyed by the order of the words, or by recruiting additional parts of speech such as prepositions (‘ at’, ‘on’ and ‘to’ are English examples). In fact English is a particularly poor indicator of what its ancestor was like, because English has been transforming itself over hundreds of years from an inflected language to an analytic one. Older Indo- European languages, such as Sanskrit, Ancient Greek and Latin, retain the inflected character of Proto- Indo- European, and a comparison of Latin (inflected) and English (analytic) sentences reveals the difference between the two types.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> The reconstructed Proto- Indo- European lexicon consists of about sixteen hundred words.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> These terms belong to the stable core of the lexicon, those words that have changed relatively little over time and space, perhaps because humans are so intimately concerned with the things they represent that they find misunderstandings regarding them intolerable. Besides kin, they cover certain animals, the parts and functions of the body, elemental concepts such as water, wind and night, and numbers.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Taboo words, on the other hand, are recognisable by their very instability. Because they were unsayable, because they were forever being circumlocuted and euphemised, they saw a high turnover (but left traces of themselves in obsolete phrases and personal names, like snakes shedding their skins). By way of analogy, think of how a tired four- letter word in English, beginning with an f and referring to a sexual act, became ‘frick’, ‘freak’ and ‘fudge’.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Arguably the most controversial word in the Proto- Indo- European lexicon is *kwékwlos. This was reconstructed from words meaning ‘wheel’ in the daughter languages, including Sanskrit cakrám, Greek kúklos and Old English hwēol.[
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> However, because a second ‘wheel’ word has been reconstructed (* roteh2, as in ‘rotate’), along with others for ‘axle’ (* h2ek’s) and ‘to convey in a vehicle’ (* weg’h), most linguists are satisfied that it already designated the round wooden object, first solid, later spoked, that made a wagon move. In other words, they believe that the speakers of Proto- Indo- European knew wheeled transport.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> People who spoke of wheels and wagons could not have lived before 3500 BCE, when that technology was invented. It was around the same date that dairying became common on the Eurasian steppe. But in 3500 BCE, according to the archaeological record, the only steppe- dwellers who herded horses, cattle and sheep lived to the west of the Urals (the Botai, to the east, had horses but no cows or sheep). By the time other people emerged who kept that combination of animals, a thousand years later, linguists say that Proto- Indo- European was extinct. It had been replaced by its daughter languages.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> There is one puzzling lacuna. The Yamnaya knew copper and bronze, but no metal word has been reconstructed for Proto- Indo- European. An absence is less troubling than the presence of a word that doesn’t fit the archaeological profile, however, because the reconstructed lexicon is far from complete.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> There is a panoply of words for a wife’s in- laws, but none for a husband’s. Linguists infer that a woman moved into her husband’s household upon marriage, and that wealth passed down the male line.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Hospes underlies the word ‘hospitality’ while hostis is the root of ‘hostility’, via Latin loans to English. These two words seem antithetical in their meaning, but they were once linked by the concept of a stranger, that passer- by whom a good welcome might turn into a friend and a bad one into a foe.[
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> The idea of a serpent keeping something vital from humans, usually water, is not exclusively Indo- European. You find it on every land mass, even in cold places where there are no snakes (indigenous inhabitants of snake- free Alaska tell of a serpentine sea monster called a palraiyuk). Some mythologists locate the trope’s origins in Africa, from where they say it spread to all the other continents with the first long- distance migrants. Even after an ice age had caused people to retreat, and subsequent diasporas had scattered them again, the memory of a dangerous reptile stayed with them.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> A handful of ancient historians, including Strabo and Plutarch, describe a caste of female fighters called Amazons who lived among the Scythians, while the fierce maidens known as valkyries are a staple of Norse mythology. We don’t know how much of these stories is fiction and how much is fact, but the Vikings, too, buried female warriors with horses and swords. It’s possible that the Bronze Age nomads of the steppe had a more flexible concept of gender than they have generally been credited with, and that the girl- women buried alongside their brothers- in- arms, more than four thousand years ago, were the first in a line of female fighters who inspired the Amazons and valkyries of legend.
+> 
+> **2. Sacred Spring: Proto-Indo-European**
+
+---
+
+> Hrozný had just broken the code of the first Indo- European language ever to be written down: Hittite.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Even before the twentieth century, archaeologists knew that there had been two major cultural transformations since the last ice age, which had affected both Europe and Asia. The first was the farming revolution. The second was triggered by those nomadic herders who roamed the western Eurasian steppe about five thousand years ago.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Starting around 4500 BCE, several waves of horse- breeding nomads had come west from the steppe, entering the farmers’ orbit. The invaders were male, aggressive and patriarchal, and in the ensuing culture clash Old Europe ceased to exist.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> A new paradigm had emerged after the war, according to which diffusion, not migration, was the dominant driver of change in prehistory. This ‘new archaeology’ rejected the simplistic equation of flux of people with flux of language, the error, as its proponents saw it, of the discredited archaeologists associated with the Nazi regime.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> he published his own theory of the Indo- European languages: they had originated in Anatolia nine thousand years ago, spreading east and west with farming.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Archaeologists were more enthused by Renfrew’s model. They weren’t convinced that marauding bands of steppe nomads could have succeeded in imposing their languages on what was, by five thousand years ago, a large and dense population of farmers, in Europe as in parts of Asia.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Linguists, on the other hand, never really bought Renfrew’s hypothesis. For them the dates didn’t work.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> If Renfrew was right, and Indo- European- speaking farmers had moved out from Anatolia around 7000 BCE, the language they left behind, Anatolian, would have had to remain more or less intact for four thousand years before it split. Such stability is unheard of in the history of language.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> The linguists were much better- disposed towards the steppe hypothesis, according to which several waves of nomadic herders had departed the steppe starting in the late fifth millennium BCE, seeding the Indo- European languages throughout Eurasia.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Starting in the 2000s, genetic studies (based on modern genes, not yet on ancient DNA) furnished evidence that migration had, after all, been a powerful force in prehistory. It was then that the long- running debate over the farmers was finally cleared up: not just their technology, but they too had moved, and in force. Their ancestry had replaced at least forty per cent of the European gene pool, and in some places close to a hundred per cent.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Using two different methods to analyse ancient DNA, they came to the same conclusion: migrants had radiated east and west from the steppe around five thousand years ago, and in Europe their ancestry had replaced up to ninety per cent or more of the gene pool.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> the last piece of the tripartite puzzle that defines modern Europeans genetically had fallen into place. They remain overwhelmingly, to this day, part hunter- gatherer, part farmer and part steppe nomad.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> What this meant, Reich explained, was that there was no genetic link between the steppe and Anatolia, to mirror the linguistic link between Proto- Indo- European and Anatolian.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> (it has been far more common for an incoming elite to abandon their language in favour of the one spoken by the masses, as happened, for instance, when the Huns and Mongols invaded Europe).
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Gray works with linguistic data, tracking languages as if they were biological organisms– as if they evolved like a virus. The data he uses are the words which, through careful sifting (guided by the sound laws), linguists have determined to have been inherited by a family of languages.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> When the dust settled, it became clear that a third hypothesis had entered the ring, to compete with Renfrew’s and Gimbutas’. Geneticists and at least some linguists were converging on a narrative according to which the parent of the Indo- European and Anatolian languages, the lingua obscura of the first chapter, was spoken in the Caucasus region between six and eight thousand years ago– between 4000 and 6000 BCE, that is.[ 8] Then in 2024, the Harvard group claimed to have narrowed the birthplace of that obscure ancestor down again (and shifted it slightly northwards). They placed it in southern Russia at a time when Varna was still thriving– about a thousand years, that is, before the Yamnaya emerged.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> Around 1200 BCE, not long after Puduhepa’s death, Hattusha fell, the victim of a wave of collapse that reverberated around the Near East and brought the Bronze Age to a close. Traditionally this collapse was blamed on the Sea Peoples, ruthless pirates so named by the Egyptians, whose origins were veiled in mystery. Historical and scientific research has pieced together a more complex tableau.
+> 
+> **3. First Among Equals: Anatolian**
+
+---
+
+> In identifying Tocharian as Indo- European, Sieg and Siegling were essentially announcing that its origins lay thousands of kilometres to the west, beyond the Urals. At some point, an ancestral tongue must have crossed Eurasia to reach China.
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> One other branch of the Indo- European family headed east into greater Asia, and that was Indo- Iranian (the subject of Chapter Six). It would be tempting to think that Tocharian had left with Indo- Iranian, even that they had started out as one language and split en route, but linguists considered that unlikely from the start. There are important differences between Tocharian and Indo- Iranian that speak to a lengthy separation in time.
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> It is even possible that Tocharian lent a word to English– a tribute to the long tentacles of the Silk Roads. As far- fetched as it may seem, literally, linguists consider it more likely that a Sanskrit word meaning ‘monk’ (śraman.as) passed into Tocharian B (becoming ṣamāne) before entering English as ‘shaman’, than that English took the word directly from Sanskrit.[
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> The Tarim mummies are a reminder of the complex links between genes, culture and language. As Mallory has observed, they blended eastern and western cultures two thousand years before East and West officially acknowledged each other’s existence, and yet they remained genetically ‘pure’; an isolate. As for what language they spoke, it’s anybody’s guess.
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> What Ringbauer and Patterson were seeing wasn’t a migration in that sense; it was a trek. Epic treks are known about from history: Mormons hit the wagon trail in Illinois in the nineteenth century, heading for Utah; Norsemen braved the stormy North Atlantic in the ninth century, to settle Iceland. This one dwarfed both of those, and it had happened thousands of years earlier. Patterson realised that the event that he and Ringbauer had detected was, in his words, ‘almost unique in human history’.
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> Australian explorer Tim Cope about the expedition that he embarked upon in 2004, retracing Genghis Khan’s journey across the steppe. During the more than three years that it took him to ride from Mongolia to Hungary, he confronted horse thieves, dog thieves, illness (his own and his animals’), hunger, failing equipment, bad weather and wolves. The wolves’ night- time howling made him fear for his horses more than for himself, he said, because without his horses he would have died. He came to understand why the ancients were so often buried with their mounts: ‘The horse literally carries people to life in the steppe, through life, and then, they hope, off into the afterlife.’[
+> 
+> **4. Over the Range: Tocharian**
+
+---
+
+> History in western Europe ignites as a spark at the tip of Italy in the eighth century BCE. The Greeks, who had been writing in one script or another for seven hundred years, landed in Sicily and the southern part of the boot to trade and settle, bringing the alphabet with them. The Etruscans further north borrowed it, with modifications, and their Italic- speaking neighbours borrowed theirs. From Italy, writing spread north and west in a travelling wave.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Celtic was spoken across a broad swathe of the continent from Spain to Bulgaria. To the north of the Celts, though still in preliterate darkness for now, lay the Germanic languages. Italic was spoken in Italy, but the Roman Republic was still in its infancy and Latin was not yet the all- conquering lingua franca that it would become. It shared the peninsula with other Italic languages, as well as with Celtic in the north, Greek in the south and at least one non- Indo- European language, Etruscan.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Like the Greeks, the Etruscans and Italic- speakers wrote from right to left at first. Later they went through a phase called boustrophedon or ‘ox- turning’, when a line written right to left alternated with one written left to right, until they plumped definitively for left to right.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Germani came relatively late to writing. Like the Irish, they must have been aware of the Mediterranean alphabets, but they were far enough from Italy that their response to them was highly original. They came up with the runes. Some say that the runic alphabet grew out of the Latin one, others that its model was Etruscan.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Arguably no other writing system besides the Egyptian hieroglyphs is wrapped in such an aura of mysticism as the runes (the word actually means ‘secret’), though writing must have struck all those who encountered it for the first time as magical.[
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> When you consider all that writing made possible, from seducing and defrauding people over long distances, to keeping track of complex transactions and claiming property and kinship after your death, it’s not hard to believe that people felt reverence for it; that in their minds it could alter a person’s destiny. It would have inspired awe and even fear, like early photography.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> But that moment, the dawn of history, is an example of what astronomers call an ‘event horizon’: it sucks in all the light. In many ways it’s an optical illusion, because the wellsprings of European language, and culture, lie a long way behind it– in prehistory.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Irony of ironies, given the wonders once wrought at Varna, it was the Yamnaya who brought skilled bronze- working to the heart of Europe.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> But the Yamnaya went no further. It was their descendants who carried their genes and their languages west to the Atlantic.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Around 2900 BCE– as the Yamnaya’s descendants settled into the Altai and bands of Anatolian- speakers were learning to farm in Türkiye– a new culture arose in the lands between Bohemia and western Ukraine. Archaeologists call it Corded Ware because its practitioners decorated their pottery by pressing string into wet clay.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Corded Ware culture spread across the top of Europe as far as Belgium. This was an overwhelmingly male migration, one almost certainly spearheaded by warbands, and it moved, initially, at a staggering pace.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> These southerners are named for the highly decorated cups, shaped like upside- down bells, that they brought with them from Spain: Bell Beaker.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Whoever they were, they almost certainly spoke a non- Indo- European language. Their ancestors had been in Europe far longer than the immigrants they now encountered on the banks of the Rhine.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Bell Beaker and Corded Ware populations interbred and their descendants radiated out again, carrying steppe ancestry and the Bell Beaker culture into the furthest redoubts of Europe. Scholars think that these ‘reborn’ Beaker people spoke Indo- European languages, because they are the best candidates for carrying those languages through much of the continent.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Yamnaya culture vanished from the archaeological record around 2500 BCE. A hundred years later the climate began to cool again in Europe and the Corded Ware culture faded. The effects of this global climate event varied across the continent, but by 2200 BCE parts of Europe were experiencing severe drought and it was the Bell Beakers’ turn to disappear (though their culture persisted for longer in Britain and Ireland). By 2000 BCE, as the drought began to ease, the great movements of people that had transformed Europe over the previous millennium had settled down. The dominant subsistence mode was farming and people were mostly sedentary, but for all that things looked similar on the surface, the social, economic and biological changes had been profound.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Genetically, the population now resembled that of modern Europeans, with its three- way mix of ice- age hunter- gatherer, Near Eastern farmer and steppe herder. Most men carried Y chromosomes that had originated in the steppe.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> There is some evidence that dietary changes, or an incoming mutation from the east, or a combination of the two, led to a slackening of the lower jaw muscles. Overbite became more common, and with it sounds such as f and v that are made by pressing the lower lip to the upper teeth. The speech soundscape may have shifted subtly.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Europe had entered the Bronze Age, and scattered through it were sizeable groups of Indo- European- speakers. The daunting task before historical linguists is to bridge the gap between those preliterate peoples and their distant descendants who, many centuries later, scratched their names into stone. To do so they have to work backwards, from those first hesitant scrawls, to the birth of Italic, Celtic and Germanic– and beyond.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> When Germanic was first caught in the candle flame of writing, in the second century CE, there was only one runic script and one Germanic language.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Italic and Celtic looked quite different at the moment they were first written down. The Italic languages had already diverged into Latin, Oscan, Umbrian and possibly Venetic
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Celtic was also mature by the time it was etched into stone, but it was spoken across a much larger swathe of the continent. Early Celtic inscriptions record three distinct languages: Gaulish in Gaul, Lepontic in northern Italy, Celtiberian in present- day Spain and Portugal.[
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> On the grounds that such names resist change because they serve a valuable function as signposts, some linguists consider them useful indicators of where ancient languages were spoken.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Celtic and Italic are generally considered to be closer to each other than either is to Germanic, like twins with a third sibling.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The markets thrived until 1200 BCE– the ominous date that sounded the death knell for so many Mediterranean civilisations, including the Hittites and Homer’s Greeks– but then both the northern Italian and the Hungarian civilisations vanished from the archaeological record.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> But perhaps the greatest outstanding mystery regarding Celtic is when it reached Britain and Ireland– the only places where, besides Britanny in France, it is still spoken today.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> How and when Celtic got to Ireland is in many ways more mysterious still. Whereas Britain received waves of immigration after the Beakers, that left traces in its gene pool, Ireland did not. The genetic make- up of its population has barely changed since the Bronze Age, meaning that modern Irish people trace almost all of their ancestry back to those four- thousand- year- old archers with their copper daggers, their big cups and their (possible) veneration of the sun. The dilemma in the Irish case is this: if foreigners didn’t bring Celtic to the Emerald Isle, how did it get there?
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> You have to marvel at it. When the Yamnaya arrived in Hungary, the population of Europe was an estimated seven million. The migrants might have numbered in the tens of thousands, yet within a thousand years languages descended from theirs were spoken across the continent.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Gimbutas envisaged a violent, male- dominated invasion. Most scholars, including Renfrew, now think that she was right in substance: the steppe people came and imposed their languages. But they think that she was wrong about the mechanism.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> There was no getting round the genetic evidence: by 2000 BCE steppe ancestry had penetrated as far west as Ireland. In Britain and Scandinavia the genetic turnover was over ninety per cent, on the Iberian peninsula forty per cent, but in all those places the replacement of the male sex chromosome was near- total. By fair means or foul, the migrants had bred with local women and prevented local men from passing on their genes. Rape, murder, even genocide could not be ruled out, but as the geneticists gathered more samples and honed their methods, they began to see that other explanations could and should be entertained.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Yamnaya brotherhood that ventured out of a Pontic river valley around 3300 BCE could have been the sole survivors of an early plague outbreak that cut down the rest of their community. If they survived because of a genetic predisposition that boosted their immunity, they would have passed that predisposition on to their descendants, some of whom would have entered Europe, along with the bacterium, and settled the not- long vacated pasturelands.[
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> There was probably violence in places, but in general scholars now agree that it wasn’t the main motor of Indo- European success. Much more important was the way that this new civilisation organised and perpetuated itself. The Yamnaya brought from the steppe a suite of institutions that they had honed over time to maintain social cohesion over large distances and long separations.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The Indo- Europeans may simply have been good at having children and keeping them alive. If they kept it up over generations, steppe ancestry would have spread through the population, and Indo- European languages with it.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> It is not possible to conclude a discussion of what allowed Indo- European languages to spread without dwelling awhile on booze.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Farmers with roots in the Near East are thought to have been the first to control the fermentation process, but it was people from the steppe who turned drinking into a social obligation.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Whether the Yamnaya drank alcohol is not clear. They may have preferred to smoke cannabis, since they scattered its charred seeds all the way into Europe (the farmers they encountered seemed to prefer the narcotic effects of the opium poppy).
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> It was principally social mechanisms, in other words, that drove the spread of the Indo- European languages. The seeds were sown in raids, marriage, fostering and patronage.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Meanwhile, Rome was expanding its frontiers. When the city was founded, in the eighth century BCE, Italy was ruled by the Etruscans. The two peoples shared steppe ancestry, probably because Italic- speakers had married into Etruscan society, but the Etruscans spoke a non- Indo- European language. By 500 BCE the Latin- speaking Romans had thrown off the Etruscan yoke, and though the Etruscans continued to exert a strong influence over them, it was the Roman language, and Roman identity, that came to dominate their fused societies.[
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> For a time Oscan, the language of the Sabines, was spoken more widely than Latin, but by 250 BCE the Romans had conquered most of mainland Italy and Latin had smothered its sisters. In the next century they took northern Italy from the Celts, and after that they turned their attention to Greece. The Romans were in such awe of Greek learning, however, that the Greek language was spared the fate of Latin’s other victims. In the last decades before the Common Era, the Roman poet Horace would write: Graecia capta ferum victorem cepit… (Captive Greece captured her savage conqueror…).
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> In fact Vercingetorix may have had his posthumous revenge. Though the conquered cities of Gaul embraced Latin as their language of administration, Gaulish survived in the countryside, and it left its imprint in French.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> Proto- Germanic stayed more or less quietly in its heartland until about the third century CE, when it split three ways– into northern, western and eastern branches. The northern group comprises all the modern descendants of Old Norse, the language of the Vikings and of the Poetic Edda: Norwegian, Swedish, Danish, Elfdalian, Icelandic and Faroese. Their western relatives include German, Dutch, Frisian and English, while the only member of the eastern group for which we have textual evidence is extinct Gothic.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> In fact Germanic’s only significant territorial gain after the fall of Rome was England.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> In the eighth century CE, another wave of Germanic- speaking migrants started to arrive in England: the Vikings. But the Vikings, though they donated some words to English and tweaked its grammar, left a relatively light linguistic imprint.
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> The next language to invade Britain, in the eleventh century CE, was another Romance language: Norman French. The Normans were only half a dozen generations removed from their Viking roots and relatively recent converts to French themselves
+> 
+> **5. Lark Rising: Celtic, Germanic, Italic**
+
+---
+
+> This branch, the largest in terms of both number of speakers and geographical range, comprises the Indic and Iranic languages as well as the Nuristani languages of the Hindu Kush. Today they are spoken by close to a billion people across South and South West Asia.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> The Indo- Iranian languages are very different from Tocharian, the other eastern branch of the family.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> But the Aryan chapter of the Indo- European story is arguably the most politicised and contentious in the twenty- first century, and while some are satisfied that a solution is at hand, others say that nothing has been settled at all.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Persepolis was the ceremonial capital founded by Darius the Great in the sixth century BCE, and because of its remote location in Iran’s Zagros Mountains it was known as the safest place in the Persian Empire to store art, archives and gold. Alexander of Macedon scuppered that reputation in 330 BCE, when he sacked and plundered the city and then set fire to it, destroying its many treasures and leaving it in ruins.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Brahmi was deciphered in 1837, and from then on scholars could read and translate Sanskrit, the language of the Vedas.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> For a thousand years Sanskrit dominated India and the parts of South East Asia that it reached through maritime trade. Later it spread even further afield, carried with Buddhism to the Tibetan Plateau, the Tarim Basin and China.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Zoroastrianism was the religion of Persia before the Muslim conquest of the seventh century CE, and as the first truly monotheistic creed it had a profound influence on the Abrahamic religions.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> By far the most important innovation in this hardbitten new world was the chariot: a two- wheeled vehicle consisting of a draft pole, two spoked wheels connected by an axle, and a platform. In its simplest form it was pulled by a pair of horses and held two people standing. This was the vehicle that now drew the Bronze Age through the steppe like a curtain.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Almost every one of the estimated sixty million domesticated horses presently roaming the planet can trace its origins back to those reared in the rainshadow of the Urals at around that date.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> The Sintashta are thought to have invented the chariot at around the date that Proto- Indo- Iranian was spoken, four thousand years ago. Sanskrit and Avestan have the same word for a ‘chariot’ (ratha) that is derived from the Proto- Indo- European word for ‘wheel’, *roteh2. The Vedas and the Avesta share a reverence for chariots (‘ Thought was her chariot and the sky was its canopy,’ says the Rig Veda) and for the carpenters who built them. Both sets of scriptures are peppered with such expressions as ‘carpenters of words’ or ‘to carpenter a song of praise’.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> The picture was taken in 1986, at the Serra Pelada gold mine in Brazil. (‘ Once they have touched gold,’ the photographer, Sebastião Salgado, mused years later, ‘nobody ever comes back.’[ 9]) It’s this image that comes to my mind when I think about the Kargaly mines in the Urals where, between three and four thousand years ago, men laboured to extract not gold but copper.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Gradually Iranic- and Indic- speakers lost contact with each other and their languages became mutually unintelligible, but both retained traces of their cohabitation with the people of Gonur.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> No serious scholar denies that there was a migration into India at this time, but the question that has not been resolved, to everyone’s satisfaction, is whether those migrants brought an early form of Sanskrit and the beliefs that shaped the Vedas.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> At different times in different places, the Indo- European story has been beaten like warm copper to fit a political mould. It happened when British imperialists wanted to justify their colonisation of India (they were simply retracing Aryan steps). It happened when the Nazis needed a precedent for Lebensraum (they were merely reclaiming their Aryan birthright). Today, the story is still being beaten out of shape in Europe (and America), but the beating is most energetic on the subcontinent, where Out- of- India has become dogma for many Hindu nationalists.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> The only hope of settling the debate definitively is for someone to decipher the Harappan script. This has obstinately resisted all efforts to crack it for a century, not least because no Harappan equivalent of the Rosetta Stone has been unearthed– no bilingual document that encodes their language and another known language that would allow a comparison of the two.[
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Among the oldest songs that Indo- European poets sang, mythologists tell us, is one about a smith who makes a pact with a devil. Having swapped his soul for the power to weld any materials together, the smith cunningly welds the devil to an immovable object. The Brothers Grimm collected variations on this theme in rural Germany in the nineteenth century. It is the kernel of Faust, a story reworked by Marlowe, Goethe and Mann.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> Writing is often described as a miracle, and it certainly made many things possible. If you think about it, however, the real miracle was that a story about a smith and a devil was handed down, more or less faithfully, for thousands of years before it was scored into a durable material. By repeating the old familiar stories, with variations, the poets stitched the community together across generations and across continents.
+> 
+> **6. The Wandering Horse: Indo-Iranian**
+
+---
+
+> The Baltic languages are spoken today in Lithuania and Latvia, while the dominant languages in neighbouring Estonia and Finland belong to the Uralic family.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> ‘The Baltic area is exceptional among the lands inhabited by people of Indo- European origin in that the language and folklore have survived in a remarkably pure state…’
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> And it’s still often said, both inside and outside academia, that Lithuanian is the living Indo- European language that most closely resembles that long- dead ancestor.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> In fact, Lithuanian adheres strictly to the rule that there is no such thing as a pure language. Its peculiar mix of archaisms and innovations reflects the periods of calm that it has known, as well as the periods of upheaval, and the other languages that it has brushed with along the way.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Events triggered by the fall of the Western Roman Empire caused Slavic to barrel away from its more conservative sister, but Baltic didn’t stay the same, and the linguistic legacy of that rapid divergence masked the long period of stability that preceded it.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Of the features that Balto- Slavic and Indo- Iranian share, the ones that linguists consider most revealing in terms of reconstructing the two branches’ past are satemisation and another sound change called the ‘ruki rule’.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> the fifth century the Roman Empire had fallen in the West, and Europe had entered a period of turmoil which German- speakers call the Völkerwanderung (wandering of peoples).
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Slavic spun away from Baltic and simultaneously diverged three ways, forming western (including Polish and Czech), southern (such as Serbo- Croatian and Bulgarian) and eastern (Ukrainian, Russian and Belarusian) sub- branches.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The patriarch selected two brothers, Constantine and Michael, for the mission to enlighten Slavs in what are now the Czech Republic and Slovakia.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The problem they faced was that the Greek and Roman alphabets were not well suited to Slavic, meaning that they failed to capture some sounds while including others that Slavic didn’t use. Constantine, the younger and more intellectual of the brothers, set about adapting the Greek alphabet so that he could more accurately transcribe the Slavic dialect that he and Michael had grown up with.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The brothers are better known as Saints Cyril and Methodius, and the alphabet that Constantine devised would evolve into Cyrillic.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Starting in the Middle Ages, when Franks took Slavs captive at the borders of the Holy Roman Empire, the Slav name– sclavus in the official language of that empire, Latin– became associated with servitude.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Medieval Novgorod was known for its art, a reputation it maintained after coming under Muscovite rule in the fifteenth century. But it was that change of regime that ushered in a new East Slavic dialect, a forerunner of Modern Russian, and caused Old Novgorod to fall into disuse. At about the same time, Balts and Finns finally took up writing.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The Vikings, or Varangians as they were known in the east (probably from the Old Norse word varing, meaning ‘ally’), would have spoken Old Norse to begin with, but like Viking invaders everywhere they took up the language of the people they conquered.[
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> These formidable mercenaries in their clanking chainmail were among the chief enslavers of Slavs, yet they embraced the local Slavic tongue so quickly– within a couple of generations– that they barely had time to leave their mark in it. Their arrival in the east is nevertheless immortalised in the name ‘Russia’, since they were known in Novgorod as Rus
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> In time the Varangians set up trading posts further south, notably at Smolensk and Kyiv. At the Dnieper Rapids they hauled their flat- bottomed boats out of the river and rolled them over logs until it was safe to put them back in the water. Influences flowed upstream too, from Constantinople, and in 988 CE a prince of Varangian heritage named Vladímir converted to Orthodox Christianity.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The religion spread, and over the next few centuries Rus came to refer to all Orthodox Eastern Slavs. Only later did the name become attached to a geographical space, and later still was that space divided into Russia, Belarus and Ukraine.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> The royal union ushered in four centuries of shared Polish– Lithuanian history, the last two of which saw the two countries form a single state. Balts and Slavs were united again, as they had been four millennia earlier, but not for long. Austria, Russia and Prussia divided the state up between them, and by 1800 the Polish– Lithuanian Commonwealth had ceased to exist.
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> (Tolkien referred to Esperanto and other constructed languages as ‘dead, far deader than ancient unused languages, because their authors never invented any Esperanto legends’.[
+> 
+> **7. Northern Idyll: Baltic and Slavic**
+
+---
+
+> Homer’s inspiration, the models for Achilles and Agamemnon, belonged to the Mycenaean civilisation which arose around 1700 BCE and reached the peak of its splendour four hundred years later. These were the Greeks who came bearing gifts, the ones who won the Trojan War, but not long after that triumph they vanished from the historical scene– victims, it’s thought, of the same wave of calamity that claimed the Hittites and brought the Bronze Age to a close. Greece was plunged into its Dark Ages, a period of chaos during which almost no art was created, but generations of preliterate poets nevertheless kept the stories alive in the way they always had, by word of mouth.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Eventually a new civilisation arose in Greece, one that had borrowed an alphabet from the speakers of a Semitic language.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Before the Mycenaeans, the Minoans– the people named for the mythological King Minos, who inhabited the island of Crete– had used a script known as Linear A, which in turn grew out of older, hieroglyphic systems.[
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> The Mycenaean system, known as Linear B, was a syllabary, meaning that each of its symbols represented a syllable rather than a speech sound as in an alphabet. Linear B spread from Crete to the rest of the Greek- speaking world.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> The Minoans and the Mycenaeans were related to each other, as were their scripts, but the tongues they spoke were probably not. The language of Achilles came from far beyond the wine- dark sea.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> How did Greek get to Greece? The language itself nudges us towards an answer. Greek is generally considered to belong to a ‘Balkan’ sub- group of Indo- European languages that also includes Albanian, Armenian and Phrygian.[
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> The Mycenaeans were related to the Minoans in that both were descended from the first farmers to cross the Aegean from Anatolia, over eight thousand years ago. But they differed in one important respect: the Mycenaeans could also claim heritage in the steppe. They, alone of the two, were the products of interbreeding between farmers and nomadic migrants from the north.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> This is one of the reasons why scholars are now more confident that the Minoans spoke a non- Indo- European language: King Minos’ subjects were not related to the steppe people who likely brought Greek to Greece.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> As we saw in Chapter Five, the Corded Ware immigrants traversed Europe in a few generations and drove an almost complete replacement of the gene pool. They suppressed the indigenous population, likely by force, and kidnapped local women. The migration into Greece could hardly have been more different. It was gradual, probably not discernible within a single or even several generations. The steppe migrants blended thoroughly with the local farming populations, and there is no sense that they imposed themselves as an elite.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Greek is remarkable among Indo- European languages in that it has remained a single language for the more than three thousand years of its recorded existence (compare its contemporary Sanskrit, which engendered many daughters).
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> What’s clear is that two steppe innovations– an Indo- European language and the formidable Bronze Age war machine– collided in the Mycenaeans, and that the collision would shape European culture to this day.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Phrygian probably split from Greek in the Balkans, when the band of migrants whose descendants would found Gordion struck out for the Bosporus.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Armenian men are, in the words of Iosif Lazaridis, a geneticist in David Reich’s group at Harvard, ‘literally the last male- line descendants of the Yamnaya people’.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> The genetic transformation of the Caucasus between 2500 and 2000 BCE might have brought an Indo- European language into Armenia.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Armenia was the first country to adopt Christianity as its state religion, in 301 CE,
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Albanian, like Basque, has to some extent been protected by its mountain situation. It likely once had relatives, in its branch, that vanished during the many reconfigurations of Europe’s linguistic landscape over the last five thousand years. Albanian, alone of those siblings, resisted. It withstood the Roman Empire, the arrival of the Goths (who left it a word for ‘trousers’, tirq) and that of the Slavs who followed the Goths south. If you look at a linguistic map of the Balkans today, you’ll see that Albanian is surrounded by a sea of Slavic languages– Bulgarian and Serbo- Croatian among them– except at its southern frontier where it comes up against Greek.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> History certainly left its mark in Albanian. It borrowed vocabulary from Ancient Greek, Latin, Slavic, Turkish, Romani and Italian, as well as from its direct neighbours in the Balkans. It has been estimated that, today, originally Albanian words comprise only ten per cent of the Albanian lexicon.[
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Are Albanian and Basque fighting a losing battle, or adapting to survive? Perhaps the best way to describe them, though their situations differ in important ways, is as holding up remarkably well two thousand years, or more, into an unrelenting siege.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> Archaeology has long provided a counterweight to the testimony of writers from the classical period, but the ability to read ancient DNA, and to reconstruct extinct languages, has put those writers to the test like never before. In general, they are turning out to be reliable guides– sometimes more reliable than they have been given credit for.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> If the Ahhiyawans really were the Greeks, and if Wilusa really was Troy, then the Hittite archives record that Hittites and Greeks fought several wars over that city in the next two centuries. Any of those wars, or all of them, could have inspired The Iliad.
+> 
+> **8. They Came From Steep Wilusa: Albanian, Armenian, Greek**
+
+---
+
+> It would be an understatement to say that Russia’s war on Ukraine has had a detrimental effect on research into the Indo- European languages, whose cradle many scholars believe lies between the two countries.
+> 
+> **Conclusion: Shibboleth**
+
+---
+
+> Some things have been established beyond much doubt. The people who spoke the parent of all modern Indo- European languages carried a blend of ancestries that came together within an international trade network. They were nomads, migrants, who spread that language wherever they went. There was nothing inherently successful about their language. If they managed to impose it on the populations they encountered, it was because it enshrined a suite of values, myths and conventions that allowed them to expand and adapt. They thrived, and others wished to emulate them. Many of the offspring of that first Indo- European language died. The ones that survived were those whose speakers proved adaptable in their turn. They did not stay the same, nor did their languages. That was the secret of their success.
+> 
+> **Conclusion: Shibboleth**
+
+---
+
+> It is true that there are more and more varieties of English, says Australian linguist Nicholas Evans, but it’s unlikely to go the way of Latin, which exploded in a starburst we call Romance. Few in the late Roman Empire could read or write, and ordinary people living at opposite ends of that empire were not in direct contact with each other. The centrifugal forces pulling their vernaculars apart had no centripetal force to counteract them. Thanks to television, the internet and social media, the speakers of different English vernaculars are exposed to each other’s speech, and to a standard written form of the language.
+> 
+> **Conclusion: Shibboleth**
+
+---
+
+> Europe has promoted monolingualism ever since it embraced the philosophy of the nation- state in the eighteenth century, and from that time on languages and dialects other than the national ones were repressed. Before that, however, Europe was as multilingual as the rest of the world, and as our species for most of its past.
+> 
+> **Conclusion: Shibboleth**
+
+---
+
+> Language is becoming a battleground in the identity wars, and preserving our linguistic ‘purity’ a justification used by those who want to raise walls. Unfortunately for them, the most successful language the world ever knew was a hybrid trafficked by migrants. It changed as it went, and when it stopped changing, it died.
+> 
+> **Conclusion: Shibboleth**

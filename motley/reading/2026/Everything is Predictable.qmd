@@ -1,0 +1,864 @@
+---
+title: "Everything is Predictable"
+author: Tom Chivers
+date: 2026-09-23
+Rating: 8 / 10
+---
+
+### Highlights
+
+> You want to know whether you have the disease, so you take a test. On the instructions that come with the test, there’s a little note: “This test is 99 percent sensitive and 99 percent specific.” What that means is that if you have the disease, there’s a 99 percent chance that the test will, correctly, tell you that you have the disease; if you don’t have the disease, there’s a 99 percent chance that it will tell you, correctly, that you don’t have the disease. Another way of saying this is that the test has a “false negative rate” of 1 percent, and a “false positive rate” also of 1 percent. So you take the test, and you get a positive result: two lines show up. What does that mean? You might, reasonably, assume that it means it’s 99 percent likely that you have the disease. But it doesn’t. And the reason it doesn’t is Bayes’ theorem.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> Bayes’ theorem also reveals fascinating philosophical divides. Is “probability” a real thing? When we say that there’s a one in six chance that we’ll roll a one, what do we mean?
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> as dictated by Bayes’ theorem, your response to new information is influenced by the beliefs you already hold.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> The usual way to explain Bayes’ theorem is with medical testing. Here’s a realistic example with plausible numbers: you are going for breast cancer screening. You know that if a woman has cancer, the mammogram will correctly identify it 80 percent of the time (it’s 80 percent sensitive) and miss it the other 20 percent. If she doesn’t have cancer, it will correctly give the all clear 90 percent of the time (it’s 90 percent specific), but give a false positive 10 percent of the time. You get the test. It comes back positive. Does that mean there’s a 90 percent chance you’ve got breast cancer? No. With the information I’ve given you, you simply don’t know enough to say what your chances are. What you need to know is how likely you thought it was that you had breast cancer before you took the test.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> So your chance of really having cancer, if you get a positive result in this case, is 800/ 10,700 ≈ 0.07, or about 7 percent.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> But this is entirely dependent on how likely you were to have cancer in the first place. If you were testing a higher- risk population— say, older women with a family history of cancer— it might be that 10 percent of the women you’re testing have cancer.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> Now, instead of 800 true positives, you have 8,000. And your number of false positives has gone down to 9,000. So the chance you’ve got cancer is 8,000 divided by 17,000, or about 47 percent, a much more worrying prospect. The test hasn’t changed; all that’s changed is the prior probability.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> What Bayes’ theorem does is tell you how much you should change your belief. But in order to do that, you have to have a belief in the first place.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> That’s all you’re really interested in: I’ve got the result, so how likely is it that I have the disease?
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> But what the “80 percent sensitive” statistic gives you is the exact opposite. It’s P( B | A), the probability of B, given A. It answers this question for you: How likely am I to see this result, given that I have breast cancer?
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> It might sound unimportant, but it’s the difference between “There’s only a 1 in 8 billion chance that a given human is the pope” and “There’s only a 1 in 8 billion chance that the pope is human.”
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> If you had tested all 65 million Britons, and issued “immunity passports” to everyone who got a positive result, it would have meant telling about 3 million people that they were safe to go and hug their immunocompromised grannies when they very much weren’t. You just couldn’t have made any sense of this without some sort of grasp of Bayes.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> Your new data on its own cannot tell you the whole story. You need to know your prior probability. It’s not a hypothetical or academic problem.
+> 
+> **Introduction: A Theory of Not Quite Everything**
+
+---
+
+> This is the great insight of probability theory: that we should look at the possible outcomes from a given situation, not what has gone before.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> You see the pattern? 1 7 21 35— it’s row seven of the triangle. So if you want to know the chance of getting exactly Y heads on X flips, you count down X rows from row zero and look at the number that’s Y from the left (again, counting the 1 at the left as 0). Then you divide that second number by the first. Say you want to know the odds of getting exactly five heads, you look at row seven— that’s the 1 7 21 35 35 21 7 1— and starting from zero, you count five along. That’s the second twenty- one. So 21/ 128 ≈ 0.164, or about a one- in- six chance.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> In situations where there are two possible outcomes, like flipping a coin, it’s called a “binomial distribution.”
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Bernoulli’s claim was that the more you flipped the coin, the closer, on average, to the “true” probability your results would be.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> it’s like the project- management mantra “Fast, good, or cheap. Pick two.” In this case, it’s “Precise estimates, high certainty, or small samples. Pick two.”)
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> What de Moivre thought was that, instead of slogging through the equations to work out the odds of seeing sixty heads on a hundred coins, you could work out the mathematical expression for the curve, and then use the shape of the curve to get the probability of any outcome. The curve is what we now call the “normal distribution” or the “bell curve”
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> So if you want to know how likely you are to see some result a given distance from the mean, what you need to do is work out the standard deviation of your data, and plug it into de Moivre’s curve- working- out equation. You won’t have to spend several days working out the factorial of 3,600.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> de Moivre took it a step further and quantified it. He showed that the accuracy of your estimate grew in proportion to the square root of the sample size.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> What neither Bernoulli nor de Moivre were able to answer was what came to be known as inverse probability, although it’s really the heart of what we want probability to do. What we want, or at least what science wants, out of statistics, is to answer: Given the results I’ve seen, what can I say about my hypothesis?
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Simpson is explicitly talking about inference, rather than sampling. That is: “What can we say about the hypothesis, given the data?” rather than “How likely are we to see this data, given a hypothesis?” Simpson is trying to estimate the real position of the planet, not say how likely we are to see the errors we do, given a particular position.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> He even gives what Stigler calls “the earliest statistical advice from mathematician to experimental scientist of which I am aware”: 43 that we should use the mean of as many observations as possible.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> We know, then, that Bayes was thinking about probability, and specifically inferential or inverse probability— remember, that’s “How likely is it that a hypothesis is true, given this data?”— as opposed to sampling probability— which asks, “How likely am I to see this data, given this hypothesis?”— at least by 1755, and if Bellhouse is right, he’d been interested in the subject since reading de Moivre’s book in the mid- 1730s.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> for Bayes, probability is subjective. It’s a statement about our ignorance and our best guesses of the truth. It’s not a property of the world around us, but of our understanding of the world.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> in order to make inferential probability work— which means, remember, asking, “What are the chances that my hypothesis is true, given the data?” rather than “What are the chances that I would see this data, given my hypothesis?”— you must take into account how likely you thought the hypothesis was in the first place. You must take your subjective beliefs into account.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> it was published after Bayes’s death, but was apparently unknown to Pierre- Simon Laplace, the French mathematician who independently arrived at similar conclusions in 1774.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> In the years after Bayes’s death, the great French mathematician and physicist Pierre- Simon Laplace independently arrived at the same conclusions as Bayes, and gave a rather more detailed account of it.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Condorcet, and then Laplace himself, went on to acknowledge that Bayes got there first, hence “Bayes’ theorem” rather than “Laplace’s theorem,” 66 even though Laplace’s treatment of the problem was probably the more impressive.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> But it was Adolphe Quetelet (1796– 1874), a Belgian mathematical prodigy, who really pushed probability and statistics into the social sciences.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Quetelet’s main contribution was that of the “average man.”
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Quetelet wanted to find laws of human society analogous to the laws of physics, but he also started to think that the average man was in some way the ideal person:
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> the controversy over measuring humans scared statisticians away from the Bayes/ Laplace model of acknowledging the subjective nature of probability theory and made them want to hide behind apparently objective, apparently solid statistics.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Frequentist statistics do the opposite of what we’ve been talking about. Where Bayes’ theorem takes you from data to hypothesis— How likely is the hypothesis to be true, given the data I’ve seen?— frequentist statistics take you from hypothesis to data: How likely am I to see this data, assuming a given hypothesis is true?
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> What the Bayesian model seems to say is that whether something is true or not depends on how strongly I believed it before.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Galton’s insight was to add a second layer of compartments above the first, which traps the balls higher up the board and that could be released individually. 75 The balls would lie in a normal distribution in the higher level; but when you released one compartment, the balls in that compartment would form a normally distributed curve below it. What Galton showed was that if you released all the compartments, even though each one formed a normal curve on its own, they added up to a bigger normal curve.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Galton was also the first to explain what we now know as regression to the mean, or as he called it, regression to mediocrity. 76 Looking at sweet peas, but thinking about humans, he noticed that the offspring of very tall parents tend not to be as tall as their parents, compared to an average of the two parents’ height; and the offspring of very short parents tend to be rather taller. This was confusing, because you might expect the offspring’s heights to be normally distributed around their parents. Galton showed that this was a general finding: any two variables that correlated somewhat but imperfectly (so, for example, parents’ height and their offspring’s height, or an individual’s height and his or her weight, or a country’s population and its GDP) would demonstrate the same phenomenon. If you find an outlier on one variable— someone very heavy, say, or a country with a particularly enormous GDP— it’s likely that they’ll be less extreme on the other variable, just because extreme values are unlikely.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> “Likelihood,” in Fisher’s new jargon, was essentially a way of saying how likely one particular hypothesis was, given some data, compared to another.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> All the MLE does is let you compare how likely you are to see these results if we assume one hypothesis or another, but it doesn’t, in its own right, tell you which hypothesis is the more likely.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Many at the time who were very much on the progressive, liberal end of society were also pro- eugenics. Marie Stopes, the campaigner for birth control, abortion, and women’s rights, was also a major supporter of eugenics. John Maynard Keynes, the great economist and liberal (and my great- great- uncle, so I ought to declare an interest here when I try to downplay the awfulness of it all), was another. Sidney and Beatrice Webb, George Bernard Shaw, Bertrand Russell, all heroes of the socialist and liberal movements, were in favor of selective breeding of humanity in order to create a better, more perfect society.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> For Mill, the idea that probability is just an expression of our ignorance was silly. Probability, he thought, expressed something real about the world: the frequency with which events occur.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> Three scientists came up with the same idea at around the same time as the Jeffreys- Fisher debate: Émile Borel, Frank Ramsey, and Bruno de Finetti. All three agreed that, yes, priors were subjective. But that didn’t mean they were made up. Each scientist independently suggested that a way of quantifying priors was to place bets.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> His insight in probability theory was that probabilities are beliefs; our beliefs, if we act on them, are themselves a kind of bet.
+> 
+> **Chapter One: From ‘The Book of Common Prayer’ to the Full Monte Carlo**
+
+---
+
+> In his book Thinking, Fast and Slow— also published in 2011— the Nobel Prize − winning psychologist Daniel Kahneman wrote of priming: “Disbelief is not an option. The results are not made up, nor are they statistical flukes. You have no choice but to accept that the major conclusions of these studies are true.”
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> In 2005, Stanford’s John Ioannidis had written a paper titled simply “Why Most Published Research Findings Are False.” 10 It said that the statistical practices in much of science left it open to this sort of problem. The problems in science were many and varied, but a major one was that scientists weren’t asking how likely their hypothesis was to be true, given the data they had collected— they were asking (as Bernoulli had, and Fisher) how likely it was that they would see the data they had collected, if the hypothesis was false.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> “Many experimentalists, when asked what 5% significance means, often say that the probability of the null hypothesis is 0.05,” he wrote. But, of course, that’s not what it means: it’s just how likely you would be to see data at least that extreme, if the null hypothesis were true.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> This is known as “hypothesizing after results are known”— HARKing— or “p- hacking,” and it happens all the time, not just in wry papers intended to demonstrate that it’s possible.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Then, in 2016, he made the mistake of publishing a blog post titled “The Grad Student Who Never Said ‘No.’
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> A p- value is not, as we’ve discussed, a measure of how likely it is that your hypothesis is true, given your data. It’s a measure of how likely it is that you would see that data, given a certain hypothesis. But— as Bayes noted, and as Laplace later fleshed out— that’s not enough. If you want to measure how likely it is that your hypothesis is true, you simply cannot avoid priors. You need Bayes’ theorem. The question, of course, is whether that is what you want.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> A 2007 study asked forty- four psychology undergraduates, thirty- nine psychology professors, and thirty psychology professors who specifically act as instructors in statistical methods to read six statements about statistical significance and mark them as true or false. 21 Every single undergraduate, 90 percent of the professors, and 80 percent of the methodology instructors— again, the people whose job it was to instruct students on statistical methods— marked at least one statement wrong.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> the most common error was that they assumed a p- value gave the probability that the results were due to chance. This is (as we’ve been discussing for quite some time now) completely backward. What p- values tell you is how likely you are to see that data, given a hypothesis.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Lakens’s point is that you don’t get to pick and choose. If a scientific experiment is seemingly well performed, and it returns some startling result, then, he says, it’s not right that you simply don’t publish it on the grounds of having a low prior. He cites Popper again: “Popper hated Bayes. He didn’t want Bayes as part of his philosophy of science. I’m just joining him in saying it.” Popper’s philosophy of science said, to oversimplify, that you never prove a scientific hypothesis— you only disprove it or fail to do so. The Bayesian idea that you can build up evidence for or against is very much opposed to it.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> The line I have been repeating is that frequentist statistics tells us, “How likely are we to see this data, given this hypothesis?,” but that what we really want to know is “How likely is it that my hypothesis is correct, given this data?”
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Karl Popper, the great Austrian- British philosopher of science, tried to sidestep it, arguing that science didn’t rely on induction at all. He said that when scientists test theories, they don’t confirm them— they just fail to falsify them. His famous example was that of a simple hypothesis, All swans are white. Imagine that you see a white swan. Does that prove that all swans are white? No, of course not. We could see another white swan; it still won’t prove it. There is no number of white swans that you could see before you could say with certainty that all swans are white. That’s simple Aristotelian logic. You can’t infer a universal law from individual examples: the syllogism “This is a swan, this swan is white, ergo all swans are white” is not a valid one. What you can say, though, is that if you see a swan that isn’t white, the statement all swans are white cannot be true. The universal statement all swans are white denies the possibility of any black (or green, or multicolored) swans. If you see even one, then you have falsified the hypothesis all swans are white.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Scientists clearly do think in terms of the probability that their hypotheses are correct, not just whether or not they’ve been falsified. Instinctively, at least, scientists think like Bayesians.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> “Frequentists have this weird thing where they have to jettison everything else. It makes it incredibly volatile.” That is, every time they do a new study, in theory at least, all the information from the previous studies just gets forgotten.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> it drops below it twice— a researcher could have stopped at either of those moments and declared a finding.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Removing the binary concept of statistical significance and replacing it with a smoothly analogue “How big is this effect and how likely is it to be real?” chart goes some way to avoiding some of those bad incentives and cliff- edge cutoffs.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> P- values look at how surprising the data is under one hypothesis. “But in Bayes, you compare two hypotheses,” says Wagenmakers. “And data can be surprising under the null, but even more surprising under the alternative.” This is called Lindley’s paradox,
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> This is what we mean when we say that Bayesianism is subjective. Probability and statistics should be seen as the assessment and measurement of uncertainty— we don’t know whether X or Y will happen, but we can try to say how likely they are, given what we know about the world— and what I know about the world, and therefore how likely I think they are, might be rather different to what you know.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> But then there’s epistemic uncertainty, from epistēmē, the Greek word meaning “knowledge.” That’s what Cassie Kozyrkov was demonstrating above. If you flip a coin, then you catch it, but don’t look at it— then there’s no aleatory uncertainty. The result is there, it’s happened, that’s it. Still, though. You don’t have any new information. As far as you’re concerned, the question is no closer to being resolved than it was before.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> Harold Jeffreys suggested a route around this problem for many cases— a prior probability distribution that looks like a U, with the probability mass concentrated heavily at the extremes.
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> “There’s something in Bayes,” he says. “Everything is coherent; you don’t have internal inconsistencies. In frequentism you can find all these anomalous cases, and people say it’s an anomaly but only in this situation, but it always feels ugly. “Fundamentally, it’s a matter of elegance, of aesthetic.”
+> 
+> **Chapter Two: Bayes in Science**
+
+---
+
+> The syllogism is valid, which is not the same as being true: it just means that the conclusion follows from the premises, not necessarily that the premises are true.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> Aristotelian (or Boolean) logic has a simple job: it spits out a truth value. At the end of a sequence of logical statements, it will end up saying either “A is true” or “A is not true.” And even though the bits from which it is made are relatively simple, you can do some complicated things with it.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> what Jaynes (and Jeffreys, and modern decision theorists) would say is that Bayes’ theorem is, indeed, how reasoning works— not just our common sense, but all decision- making under uncertainty. And in fact they would argue that Aristotle’s and Boole’s idea of logic is just a slimmed- down, special- case version of Bayesian reasoning— one in which the probabilities are set, implausibly, to one or zero, absolute certainty. Bayesian logic, on the other hand, lets us deal with all the shades of gray in between.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> As David Manheim, an academic and superforecaster (don’t worry about what that is if you don’t know; I will explain it later), told me: “Scientists can be frequentists or Bayesian; decision theorists cannot. There is no way to do decision theory with frequentist math.”
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> You get odds by taking the probability and dividing it by 1 minus the probability. If something is probability 0.9, then you take 0.9 and divide it by 1 minus 0.9, or 0.1. So it’s 0.9/ 0.1 = 9. Your odds are, therefore, 9: 1. If it’s 0.5, then your odds are 0.5/ 0.5, or 1, so they’re 1: 1.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> you need to know how much you care about something. In decision theory, that’s called utility.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> Probability and utility together make expected value.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> In deciding between possible hypotheses, one way to establish your priors is to look at which is more complex. Things that are more complex are less likely to arise by chance— so all else being equal, presented with two possible explanations, one simple and one complex, your priors should favor the simple one.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> decision theorists use something called minimum message length. (I could also describe it as “Solomonoff induction” or “Kolmogorov complexity.” The three are subtly different, but at heart they’re equivalent.) What minimum message length asks is: What is the shortest computer program I could write that would describe a given output?
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> That’s how much you should trade off between complexity and good fit. If an extra bit of information in your program doesn’t allow you to halve the search space, then it’s not paying its way. It’s not compressing the data— you’re just shifting it into the program, rather than the data.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> You can get around this by thinking about hyperpriors. That is, you’re not only uncertain about some parameter— the number of black balls in the urn, say— but, on a higher level, what parameter you should be using.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> That’s a hyperprior— a higher- level prediction about the shape of the world, one that constrains and informs lower- level ones. Just as with the normal prior, you assign probabilities to how likely it is you’re in one world or another.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> Artificial Intelligence: A Modern Approach, the standard textbook for undergraduate AI degrees, even has a picture of Thomas Bayes on the front cover, and says, “Bayes’ rule underlies most modern approaches to uncertain reasoning in AI systems.”
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> It’s “just predicting” what the next signal will be, but in order to “just predict,” it needs to understand. What we call “understanding” is, really, just having a model of something that successfully predicts its output.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> The suggestion is not that ChatGPT, or Othello- GPT, understands the world in anything like the way that we do. But it does show that just predicting is more than just autocomplete. Prediction— which, remember, is an inherently Bayesian process— gets you a long way toward intelligence.
+> 
+> **Chapter Three: Bayesian Decision Theory**
+
+---
+
+> According to a famous 1978 study, 1 if someone asks us to guess how likely we are to suffer some bad thing, instead of trying to think of base rates and population prevalence, we tend to answer an easier question instead, such as “How easily can I think of an example?” That’s called the availability heuristic, and it’s why we tend to think of dramatic, memorable, newsworthy risks as more common than boring ones— people think terrorism kills more people than domestic accidents, or Ebola is more dangerous than diabetes, and they’re off by several orders of magnitude.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Findings like these laid the foundation for a miniature publishing industry of “aren’t humans all mega- irrational” books, notably Predictably Irrational by Dan Ariely and Irrationality by Stuart Sutherland, and to an extent Kahneman’s own Thinking, Fast and Slow.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> And I think a lot of the “Humans are so biased!” discourse is usually really saying, “Other humans are so biased.”
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> The way to think about it is that we humans are amazingly rational, if information is presented to us in ways that we are designed to process it.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> “If you require that we phrase it in a super- abstract way to get an effect, is there really an effect, or is it only in the margin? It seems unkind to people to say, ‘Because you couldn’t do this very abstract task that I’ve labeled specially to be super- tricky, then you are full of confirmation bias and failed to falsify things.’ Especially when people can then come along and do it a hundred times out of a hundred in a natural environment.”
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> When humans make decisions under uncertainty, they’re doing something similar: using simple heuristics that are much less effortful and time- consuming than doing the conditional- probability mathematics. Sometimes, and especially under artificial laboratory conditions, those heuristics misfire and mislead us, and then we call them “biases.”
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> It also confused Paul Erdös, one of the greatest mathematicians of the twentieth century, who insisted when presented with the problem: “That is impossible. It should make no difference if you switch.” 20 Most people think the true probability is 50 percent, 0.5, and it makes no difference if you switch or not.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> You can also think of it like this. Before Monty opens the door, there’s a one- in- three chance that you picked the correct one. In that case, it would be bad if you switched. But there’s a two- in- three chance that you picked a wrong one, and in that case, it would be good if you switched.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> what’s crucial is that Monty, first, knows where the car is, and second, always opens a door with a goat behind it. Once that’s stipulated— or assumed— you can easily work out the odds with Bayes’ rule.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> You don’t just know that Monty opened a door: you know (or you have some reason to believe) his algorithm for opening that particular door. You know why he did it. And that information changes your beliefs, and therefore your estimate of the probability that the car is behind any particular door. But that feels weird to us. Just as it feels weird that you can get a positive result on a 95 percent accurate test and still only have a 2 percent chance of having the disease it tests for.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> This all gets much weirder (or it does for me) in the second example, the “Boy- Girl paradox,” created by the American science popularizer Martin Gardner in 1959.21 Imagine you meet a mathematician, and they tell you that they have two children. You ask if at least one of them is a boy. (It’s a strange question, but this problem is incredibly sensitive to tiny changes in wording, so I have to be careful.) The mathematician says, yes, at least one of their children is a boy. What’s the chance that they are the parent of two boys? It obviously should be fifty- fifty. The other one is a girl or a boy! It doesn’t matter what the one you know about is! But… it’s not. The chance is one- third again.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> If you know that at least one of the children is a boy, but you don’t know which one, then you’ve ruled out one of those combinations— girl- girl. Girl- boy, boy- girl, and boy- boy all remain. You’ve already got one boy in the bank, as it were. So the other child is either a girl or a boy. The unknown child is twice as likely to be a girl as to be a boy.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Once again, this is sensitive to far more than just the bare fact that there’s a boy. If you know that the elder child is a boy, you’ve ruled out two possibilities— girl- girl and girl- boy. So now there are only two remaining outcomes, boy- girl and boy- boy. The posterior probability of the other child being a boy is 50 percent.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Tetlock set up a new study. He wanted to test the judgment of all these experts. Not that he doubted their intelligence or their integrity, but he thought that perhaps everyone, when confronted with unexpected information, found ways of saying that it just showed that whatever they already believed must be true.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Brier scores were developed in weather forecasting, to assess the accuracy of previous forecasts. The lower your Brier score is, the better your forecast. How they work is that they take the squared error of your forecast. After a forecast comes true (or doesn’t), that forecast has a probability of one (or zero). The error is the difference between that and your prediction.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> After several years, Tetlock assessed the results, and it turned out that the average forecaster did very little better than random guessing.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> in fact there were distinct groups. Some thought the world was simple and could be explained (and predicted) simply— they had what Tetlock called “one big idea” that they rubber- stamped onto every situation. Others thought the world was complicated— that the specifics and details of each situation mattered, and that predictions were difficult and uncertain. He called the big- idea people “hedgehogs” and the life- is- complicated people “foxes,” following a quote that Isaiah Berlin lifted from Archilochus, a Greek poet: “The fox knows many things, but the hedgehog knows one big thing.”
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Tetlock’s work is interesting from our point of view because it found that the people who do best at forecasting the future— the superforecasters— think in Bayesian terms.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Forecasters call this the “inside view”: judging the probability on the specifics of the situation in front of you.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> But a superforecaster would start the other way. They’d look for a reference class, or a base rate.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> That’s called the “outside view”: judging the probability on how often similar things have happened in the past.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> It doesn’t take much squinting to see that taking the outside view is simply looking for a prior probability.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> “How much should the inside view change your mind? You need a likelihood function, to say how much to shift my opinion based on this information, instead of ‘What does this shiny new information say?’
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> Good forecasters also use the wisdom of the crowds. That is, they update their forecasts on the basis of what others say. The average of several forecasters’ predictions is likely to be more accurate than any particular forecaster’s, for the same reason as the Fermi estimates— because the forecasters’ errors tend to cancel one another out.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> By acknowledging that beliefs and definitions are probabilistic, we can salvage the idea of knowledge and justified true belief from cod- postmodernist ideas that all beliefs are uncertain and therefore equally valid.
+> 
+> **Chapter Four: Bayes in the World**
+
+---
+
+> But there’s a stronger claim that various scientists make, which is that Bayes’ rule mathematically describes large parts of what the brain does, and that the central thing the brain does is build predictions of the world, which it then integrates with information coming in via the senses. That is, it has priors, which it updates with likelihoods, and produces posteriors.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> What the Bayesian brain model says is that perception is a two- way street: information travels “up” from our senses, yes, but it also travels “down” from our internal model of the universe. Our perception is the commingling of that bottom- up stream with the top- down one. The two constrain each other— if the top- down priors are strong, then it requires precise, strong evidence from the senses to overturn them.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Immanuel Kant, in the eighteenth century, said that the universe as it truly is must be unknowable, and all we ever know is the world through our senses: he made a clear distinction between phenomena, our perceptions of objects, and noumena, the things in themselves. 5 More than that, he foreshadowed the Bayesian model of the brain: he argued that our brains must have pre- embedded conceptual frameworks with which to make sense of the world, or the data coming from our senses would be a meaningless jumble. We must, in modern language, have priors. 6 We don’t just passively perceive the world: we construct it, or a model of it.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Optical illusions, he argued, are not just defects in our perception— they are created by the way our brains manufacture the model of the world. To create a clever illusion, we need to exploit the shortcuts our brain uses.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> This is, you can probably see, a Bayesian model. Your hypotheses are priors. You seek new evidence from your senses to confirm or disconfirm them— that’s your likelihood, your data. And you combine them to get a posterior probability distribution.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> second. But we don’t care about the wavelength of the light or the number of photons: we care about what that wavelength tells us about the object the light has bounced off.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Receiving that retinal impression, then, your brain looks for clues for the best hypothesis.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Instead of our image of the world coming in from our senses, our brains are making it up, constantly. We build a 3D model around ourselves. We’re predicting— hallucinating— the world. There’s not just a bottom- up stream of information— there is, vitally, a top- down one, as well. Higher- level processing in our brain sends a signal down, toward our nerve receptors, telling them what signals to expect.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> What’s important then is not the signals coming up from my nerves per se, but the difference between those signals coming up from my nerves and the predictions cascading down from my higher- level brain regions. The crucial phrase is prediction error, that difference between expectations and results. In this framework, your brain is constantly trying to minimize prediction error, making its model as close to reality as possible by updating it as new signals come in.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Statisticians and machine- learning people might recognize this as equivalent to a “Kalman filter”— an algorithm that takes various measurements, uses them to estimate some unknown quantity that you want to know, and then uses that estimate to make predictions. For instance, your phone’s GPS receives signals from various satellites, uses them to estimate your position, and then uses that estimate to make predictions of when it will receive the next signals, and the whole thing begins again. Prior, data, posterior, which then forms the new prior.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> crucially, what you experience is not the data from your senses but your predictions— predictions constantly updated by information from the senses, yes, but the world you live in is the prediction, not the data. “What we experience is best described as a Bayesian inference about the causes of sensory data,” says Anil Seth, the neuroscientist.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> “Consciousness is our model of the world, not the world,” says Frith. “The content of our perception is the content of these top- down predictions,” says Seth. So: consciousness is Bayesian.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> What a good Bayesian would do is put more weight on whichever sense gives the most precise information. Chris Frith and Anil Seth both mentioned one experiment that showed that this is exactly what happens.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> When we are expecting something, our brains react to the prediction of that thing more than the thing itself.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Fans of vivisection will be reminded of Pavlov and his dogs, learning to associate him ringing a bell with him bringing food. Pavlov noted that, in time, the dogs started to salivate when the bell rang, not just when they saw the food.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> At every level in the hierarchy, what we experience is what we predict. Those predictions are checked against reality. If reality agrees, fine. If it doesn’t, we have a prediction error, and then signals are sent further up.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> We can flesh out the picture we built in the last section a bit more now. The crucial bit is that the more precise the predictions, and the more precise the data from your senses, the more attention your brain pays to them. All the time, signals are coming down from your high- level processors telling your lower- level processors what to expect. They translate the signals into lower- level predictions again, and check them against the sense- data coming up from even lower- level regions. At each level, the information from the level above acts as the “prediction” and the info from the layer below acts as the “data.”
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> At each level, the processors are reconciling bottom- up data with top- down predictions, and either using them to make new predictions, which they send back down the chain, or raising alarms higher up the chain when they can’t make it make sense. The greater the mismatch— the more the prior is shifted— the louder the gain, or “volume,” of the signal sent upward.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> The key thing is that the brain hates prediction error. It wants to minimize the difference between its predictions and its sense- data. It really wants its predictions to be right. So it calls attention to mismatches so they can be sorted out. Under this model, “attention” is literally just when the higher- level processors and high- precision sense- data are focused on some aspect of your environment. Something grabs your attention when the bottom- up data about it coming from your senses doesn’t match the top- down prediction coming from your brain— sending a loud, urgent signal right up to the top.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Once again, we tend to think of perception and action as separate things. We see the world with our senses, then we decide what to do, and then we do it. As we’ve already established, though, we don’t see the world, exactly. We predict the world, and update those predictions in a Bayesian way through new information. The trouble is that the signals we receive from the world— the patterns in which those nerve cells or the dopamine- producing cells and so on fire— are dependent not just on changes in the world, but on changes in our bodies.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> “The inverse model is what signals I have to send to my muscles,” says Frith. “It’s problematic, because you have a goal— I want to reach and grasp something— but there are an infinite number of ways I could do it. “Meanwhile, the forward model is fixed. Given the signals you decide to send, you can calculate exactly what will happen.”
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> This means, incidentally, that we can learn by imagining. We can imagine ourselves doing some goal— right now, I’m imagining myself kicking a soccer ball with the side of my foot— and by predicting which sequences of nerves would achieve that goal, and then predicting what would happen if we fired that sequence of nerves, we can genuinely improve at some task without actually doing it outside our imagination.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> We’ve seen that our experience of the world is actually our prediction of the world— our Bayesian prior— rather than the content of our senses, although it is constrained by the data from our senses. A crucial part of how that works is that we pay less attention to sense- data that we can accurately predict.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> (When you run or walk, you don’t get the sense that the world is bouncing, even though all your sense- data is compatible with the hypothesis that it is.)
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> “When you move,” Frith says, “the movements you cause are suppressed, leaving the movements that you have not caused, which are usually more important.”
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> So, tickling. The same applies. If you try to tickle yourself, your brain can predict the sensations it’s going to receive, with very high precision.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Most of us can’t tickle ourselves because we can predict the sense- data that we will receive so accurately— a finger tickling us here at this moment, another one here— and those predictions are subtracted from our experiences. But schizophrenic people apparently don’t have such precise predictions of that data.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> The Bayesian model of depression is that it is caused by inappropriately strong priors on some negative belief, perhaps about how you are a bad person or how powerless you are or how bad everything is.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> More than this: this is, according to Friston, the fundamental driver of all life. A bacterium, a mouse, a whale— they’re all trying to, in a mathematical sense, reduce the difference between what they predict and what they experience.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> But the same math can be used to describe information theory. In that case free energy is what we’ve been talking about in this chapter: prediction error. Your brain hates prediction error and wants to minimize it.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Imagine a primitive single- celled organism. Its most fundamental goal is to keep the stuff that’s inside it different from the stuff that’s outside it. In a sense, that’s all that life is. Any system, left to its own devices, tends toward uniformity. A hot drink cools to room temperature, and slightly warms the room as it does so. A cold drink warms up. A balloon slowly deflates until it’s the same pressure as the atmosphere. That’s entropy. Organized systems have low entropy, disorganized ones have high entropy. The universe naturally tends toward entropy. An organized system— like a cold drink in a warm room— becomes disorganized and uniform.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Being the same as your surroundings is the same thing as being dead.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> So any living or self- organizing thing must work to maintain a boundary between itself and the universe. It must maintain the right temperature, the right pressure, the right mix of chemicals on the inside of the boundary. In other words, it must minimize entropy.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> But there are two ways of reducing prediction error. One is changing your prediction, sure. Another is changing the world so it matches your prediction. So the bacterium might metabolize some food, or flail its little flagellum around and get moving until it’s somewhere with a higher sodium concentration. In this model, “desire” and “prediction” are the same thing. The bacterium wants to reduce its prediction error (or “free energy”), for whatever it’s predicting.
+> 
+> **Chapter Five: The Bayesian Brain**
+
+---
+
+> Confirmation bias, for instance: we’re told that people are more likely to trust evidence that supports what they already believe. It sounds bad, and sometimes it can be. But most of the time, it’s just good Bayesian reasoning. If my friend tells me they saw a fox in North London, I’ll probably believe them, because foxes are pretty common in North London. If my friend tells me they saw a Cape buffalo, I’ll assume they’re joking, or unwell, unless they provide me with some pretty solid evidence. The only difference is that my prior probability on the presence of Cape buffaloes is low.
+> 
+> **Conclusion: Bayesian Life**
+
+---
+
+> It’s easy to end up in weird places if you go too far, like Paul Feyerabend or Robert Anton- Wilson saying that all knowledge is impossible. Or Popper saying that there’s no such thing as confirming a theory, only disproving it. But obviously knowledge is possible, or at least we can make reliable predictions of the world.
+> 
+> **Conclusion: Bayesian Life**
+
+---
+
+> First, you don’t need to think so much in terms of right and wrong, true or false. You can think in terms of how confident you are in a belief, and adjust it up and down, rather than rejecting or accepting it at some arbitrary threshold.
+> 
+> **Conclusion: Bayesian Life**
+
+---
+
+> The idea that beliefs are predictions is key, as well. Remembering that allows you to sidestep an awful lot of the worst arguments in the world.
+> 
+> **Conclusion: Bayesian Life**
+
+---
+
+> And you’ll start to notice that an awful lot of arguments— in the real world between friends, and in the media, and online— are about whether we should use some word to describe some set of phenomena: Is it woke? Is it racist? Is it eugenics? But very often, nothing hinges on the outcome of the argument beyond the label you get to attach to something. Perhaps that’s useful if you want to win some argument or gather support for some political action, like banning something, but it doesn’t change the predictions you make about the world.
+> 
+> **Conclusion: Bayesian Life**

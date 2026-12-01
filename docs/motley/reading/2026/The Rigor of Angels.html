@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="William Egginton">
+<meta name="dcterms.date" content="2026-06-27">
+
+<title>The Rigor of Angels – Rafael N. Magalhães</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-a9d7b282e90c095a59ad05c9343e54dc.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-f3dcf141f217296ce9815406411d01f5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V27VSXP3KH"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-V27VSXP3KH', { 'anonymize_ip': true});
+</script>
+
+
+<meta property="og:title" content="The Rigor of Angels – Rafael N. Magalhães">
+<meta property="og:site_name" content="Rafael N. Magalhães">
+<meta name="twitter:title" content="The Rigor of Angels – Rafael N. Magalhães">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title"><i class="bi bi-house-fill"></i></span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../teaching.html"> 
+<span class="menu-text">teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../code.html"> 
+<span class="menu-text">code</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-motley" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">motley</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-motley">    
+        <li>
+    <a class="dropdown-item" href="../../../motley/reading.html">
+ <span class="dropdown-text">reading</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/riding.html">
+ <span class="dropdown-text">riding</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/colophon.html">
+ <span class="dropdown-text">colophon</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/rnmag"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rmagalhães"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:rnunesmagalhaes@gmail.com"> <i class="bi bi-envelope-fill" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The Rigor of Angels</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>William Egginton </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">June 27, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="highlights" class="level3">
+<h3 class="anchored" data-anchor-id="highlights">Highlights</h3>
+<blockquote class="blockquote">
+<p>Heisenberg would himself win the Nobel Prize five years later for one of the two watershed papers he had written as a twenty- three- year- old.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Classical physics had always assumed that objects followed the same laws of motion no matter their size. However, in 1913, Bohr had demonstrated that inside the atom electrons behaved rather differently than macroscopic objects, in that they occupied distinct orbits around the nucleus and appeared to “jump” from one to the other.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Heisenberg excelled at pretty much everything. Athletic, a committed scout and outdoorsman, and a talented pianist, he could have chosen any number of academic or artistic paths. But of all his talents, Heisenberg showed a particular aptitude for math. At sixteen he was already tutoring local university students in the subject. And it was his prowess with a pencil and an iconoclastic attitude toward long- accepted certainties that led to his first landmark: a backbreaking latticework of calculations able to account for the strange disappearances and reappearances of fundamental particles.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For the theorists who were wrestling with the herculean “matrix algebra” Heisenberg’s approach required, the urbane Erwin Schrödinger’s elegant and relatively simply calculations were a relief. Even Heisenberg had to admit Schrödinger’s equation was easier to work with. To Heisenberg’s great annoyance, however, Schrödinger wasn’t willing to let the math stand on its own. Instead, he insisted on using the language of classical physics to try to visualize what was going on at the quantum level.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>where Heisenberg was ready to jettison the continuous model of classical physics altogether, Bohr wanted to hold on to it and find a way to make the two modes communicate.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The months since Norah rejected him had been one long onslaught of recurrent humiliations.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>He now believed the promise of transcending the fundamental opacity of words was but a fantasy, a power only angels possessed, forever denied to those he termed “never- angels,” the ultimate and irreducible status of mortals.[</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The loss of his beloved changed Borges. Soon he would publish his last poem for many years, during which time he would turn almost exclusively to the short- form fiction and essays that would earn him his place in history.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It wasn’t merely that the physicist isn’t able to see a particle’s position and momentum at the same time; astoundingly, the particle doesn’t have a momentum and a position in any meaningful sense until the physicist decides to measure one or the other.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Heisenberg’s discovery put this determinism to rest. As he put it, “In the strict formulation of causal law— if we know the present, we can calculate the future— it is not the conclusion that is wrong but the premise.”[</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Over decades, Borges would obsessively conjure characters whose special abilities and most urgent desires reveal for them a paradoxical disconnect between knowledge and the world.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>According to Hume, absolutely everything we know about the world comes from our senses. Not only does this mean we can easily be wrong about what we think we know; even worse, we have no basis to suppose that such “certainties” as Isaac Newton’s laws of motion are anything other than habits we’ve acquired through repeated exposure to similar impressions.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>This notion troubled Kant. If it were true, it would upend his faith in the universality of reason, the very basis for our claim to derive scientific laws that explain the world around us. Every attempt to say something true about the world would have no more validity than a subjective assertion.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Hume and pretty much everyone else had made an unwarranted assumption about what goes on when we perceive something. That assumption is that we are correct in visualizing reality in itself as being consistent with our image of it. But our perceptions, Kant realized, aren’t things in the world; rather, they are versions of those things that we construct in our minds by shaping them in space and time. When we imagine the world as being identical to our conception of it— when we assume, specifically, that space and time are fundamentally real— our reason becomes faulty, and science responds with paradox.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Specifically, Kant wrote, we can picture reality as being consistent and continuous, or as being broken into discrete chunks, and we can make perfectly logical and coherent arguments supporting both conclusions even though those conclusions explicitly contradict each other. This happens because we assume something about reality that only comes into play when we observe it.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like Borges’s wizard, when we observe the world, we make a map or mental picture of it. And we make that map ubiquitous in space and durable in time. But there are fundamental flaws in the image we create of the world, those that Kant termed antinomies. Like an imperfection in an otherwise flawless gemstone, it would be a mistake to try to eradicate them. For the flaws are inseparable from knowledge itself.</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In fact, his now famous quips about God being subtle but not malicious, or “the Old One” not throwing dice, finally led an exasperated Niels Bohr to beg the great man to “stop telling God what to do.”[</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There is indeed rigor in the world, as Borges famously wrote, but “humanity has forgotten, and continues to forget, that it is the rigor of chess masters, not of angels.”[</p>
+<p><strong>Introduction: Where Did It Go?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>He experienced numerals, in other words, as individuals, not instances of a general system. He once exerted intense effort to memorize a vast table of numeric sequences, failing to notice that it followed a rule of such simplicity that a child could reproduce it ad infinitum, because each line simply started with a higher integer than the previous one.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Living in a world of particulars, being constantly bathed in the immediate, makes communication a difficult affair.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>History of Eternity, the book Borges wrote in 1935, was published the following year. While in some ways a turning point in his intellectual development, it was a low ebb in his fortunes as a writer, selling only thirty- seven copies and garnering almost no critical attention at the time. Its themes and concerns, however, would give shape to the Borges to come. Less than a decade later Borges would publish to resounding success two sets of his stories as a combined volume under the simple title Fictions. The second group of six stories he called Artifices. And the opening story is about a man who loses his ability to forget.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For Leibniz’s adherents everything that exists and moves in the world does so because God has an idea of it existing and moving.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Kant rejected the notion that our senses directly express an underlying set of divine ideas or instructions— that we can read the code of the world, as it were. In its place he now drew an airtight border between what we experience with our senses in space and time, on the one hand, and eternal truths and principles, on the other, which exist outside space and time and remain true despite what our senses tell us.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>According to the insomniac skeptic’s provocations, both the spatial and temporal media in which all causal relations take place and the very fact of causality itself are nothing other than aspects of the subjective framework we use to make sense of the world.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For Hamann, thinkers were going too far when they tried to expand knowledge with their reason alone. This philosophical hubris could only ever lead to error and despair. We need not more philosophical rigor but faith.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Hume had gone beyond questioning our ability to learn objective truths about causality to doubt even the existence of the self trying to grasp those truths.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The injury changed Funes in a remarkable way. Where before he evinced an unusual awareness of the passage of time, he now possesses a memory so perfect it seems to eradicate time.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Two or three times he had reconstructed an entire day; he had never once erred or faltered, but each reconstruction had itself taken an entire day.[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Instead of understanding numbers as elements in a system of general applicability, Funes, like Shereshevsky, has an individual name and identity for every number he encounters.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Funes, Borges soon realized, lacked the basic function that permits us to think in the first place— abstraction. “Not only was it difficult for him to see that the generic symbol ‘dog’ took in all the dissimilar individuals of all shapes and sizes,” Borges recounts, “it irritated him that the ‘dog’ of three- fourteen in the afternoon, seen in profile, should be indicated by the same noun as the dog of three- fifteen, seen frontally.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Funes remembers “not only every leaf of every tree in every patch of forest, but every time he had perceived or imagined that leaf.”[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For him, each iota of the space- time continuum is utterly singular.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Kant realized that Hume’s world of pure, unique impressions couldn’t exist. This is because the minimal requirement for experiencing anything is not to be so absorbed in the present that one is lost in it.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Here is how Kant put it in his Critique of Pure Reason. Whatever we think or perceive can register as a thought or perception only if it causes a change in us, a “modification of the mind.” But these changes would not register at all if we did not connect them across time, “for as contained in one moment no representation can ever be anything other than absolute unity.”[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As Borges would show throughout his writings, the very obscurity of words that had seemed to him a betrayal of their poetic promise could, wielded the right way, procure a different salvation.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Currently most particle physicists, along with the grants and positions that make their work possible, accept some version of what has come to be known as the Copenhagen interpretation of quantum mechanics. The Copenhagen interpretation takes its name from the city in which Niels Bohr and Werner Heisenberg eventually worked out their differences and arrived at a description of the relation between what Heisenberg’s equations told them and the reality we live in on a daily basis. The core of the interpretation contains a compromise between Heisenberg’s discovery and Bohr’s interpretive framework.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Despite this general dominance of the Copenhagen interpretation, alternatives continue to sprout, each with its vocal advocates. Some of those alternatives, which can trace themselves back to Einstein and Schrödinger’s realism, are collectively referred to as objective collapse models— briefly, models that don’t require a human observer for probability waves to collapse into a single particle with a definite location.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The first nature of language Heisenberg calls static, and the second, dynamic. While all humans use language at varying points along these spectrums, physicists exemplify the static use, while poets exemplify the dynamic use.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>And in fact, that’s precisely what the young Socrates asked Parmenides himself: “If someone should demonstrate that I am one thing and many, what’s astonishing about that? He will say, when he wants to show that I’m many, that my right side is different from my left, and my front from my back, and likewise with my upper and lower parts…. But when he wants to show that I’m one, he will say I’m one person among the seven of us, because I also partake of oneness. Thus he will show that both are true.”[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>During the dialogue that ensued, Parmenides gave a master class in what posterity would come to call the Socratic method.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>what we might call the paradox of the moment of change: the instantaneous sliver of time when something, some particle, must be both perfectly identical to itself in space and time, so as to be the thing that changes, and somehow different, so as to have changed at all.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Kant’s idea in its nascent form was this: human experience is characterized by change, but for change to even be perceived as change, some fixed points must exist. Likewise, we humans are buffeted by a whirlwind of competing beliefs and desires, but the mere fact that we perceive our beliefs and desires as competing— as opposed to simply being in them and desiring and believing without reflection— indicates the existence of fixed points that underlie and anchor the choices we make, a right course of action that transcends our quotidian travails.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>in motion or at rest. And yet, to get from the one state to another, it must pass through a moment that is somehow “neither in motion nor at rest.”[ 29] It is precisely that moment which turns out to be the secret ingredient and primary driver of Zeno’s paradoxes.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>All things change, and yet to change they must cease to be what they were and become what they now are, thereby negating the very permanence or stability implied by their being a thing in the first place.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Or, to put it slightly differently, we can focus on a particle, or we can focus on its movement, but if we want to see both simultaneously, we can’t.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Kant now saw that the fact we can even experience the turbulent currents of the river of life depends on our assuming the existence of stable markers along the river’s banks, even if we can never see them with our own eyes. Thus did he learn to distinguish what we experience in the world from what we cannot experience in itself, but what makes it possible for us to experience anything at all.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As Borges would note more than two thousand years later, Zeno proved hard to refute. Aristotle thought he was refuting the paradoxes even as he transcribed them. But generations of philosophers have agreed that his response— while certainly preferable to that of Diogenes the Cynic, whose retort was to stand up and walk— never really dealt with the challenge head- on.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What Zeno grasped, which is why merely getting up to take a walk fails to refute him, is that motion or change is self- contradictory when we mistake, as we tend to do, real things for the ideas of those things. On the one hand, we think of motion or change as something that happens to a thing itself. On the other hand, the motion of that thing is meaningless without reference to some other things, just as the change of a thing means nothing without reference to that thing at another time:</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>when we try to measure or define motion or change in an object as it is in itself, motion and change seem to dissipate before our eyes.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Already a well- established scientist, Max Planck made his most important mark at the relatively advanced age of forty- two, when he had held the chair in theoretical physics in Berlin for the previous eight years.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Boltzmann interpreted the second law of thermodynamics to mean that the entropy of any closed system would tend to increase, but that didn’t mean that it couldn’t decrease in individual cases.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>He also managed to derive a specific value that determined the cutoff point at which the theory would conform to the experimental data. This value became known as Planck’s constant.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>While Einstein unsettled physics by showing that light could behave both as a wave and as a particle, scientists were making great strides digging deeper and deeper into the structure of those particles they already knew they had in hand, atoms. In this terrain a British physicist named Ernest Rutherford did the most important work. In his institute in Manchester, Rutherford unearthed the atomic structure we still recognize today: a nucleus orbited by a swarm of electrons. In 1912, he was joined by a young Niels Bohr, who would work with Rutherford for the next four years before returning to Copenhagen to found the institute there that would sear an indelible imprint on the physics of the twentieth century.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Einstein’s introduction of Boltzmann’s probabilistic mathematics into quantum behavior was akin to opening Pandora’s box into the world of classical physics. Einstein himself would resist the implications for the rest of his career, but for the time being, everyone, himself included, had to accept that, at least at the atomic level, nuclei decayed and electrons jumped up and down in energy levels— all without discrete identifiable causes.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Bohr’s gift was not to spend too much time or energy wondering why, but simply to accept and move on.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>how should physicists visualize what is really going on inside them? Bohr’s answer was typical and tapped into a propensity in Heisenberg to think in similar terms: “When it comes to atoms, language can be used only as in poetry. The poet, too, is not nearly so concerned with describing facts as with creating images and establishing mental connections.”[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>an idea as revolutionary as Einstein’s, twenty years earlier, that space and time are not immutable standards but are subject to change as the frame of reference relative to an observer encroaches on the speed of light. In Heisenberg’s case, he decided to treat the classical notions of position and momentum in a similar way, allowing that these long- stable notions might lose their coherence at very small frames of reference. In simple terms, Heisenberg decided to invert the relationship between particles and movement: movement is not something that happens to particles; particles are something we derive from observations about movement.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Just as Einstein had shown that the seeming consistency of space and time crumbles as one approaches one limit, the speed of light, Heisenberg had revealed that the seeming solidity of location and movement dissolved as humans approached another limit, this one hidden deeper in the crevices of space and time than anyone had ever delved. Until now.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Perhaps Heisenberg’s mechanics weren’t so strange. Perhaps they were a needlessly abstruse version of something that had been hidden all along: a wavelike reality of fields underlying our world of solid objects in space and time.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What is an observation? At its very minimum, any observation entails something connecting two disparate moments in time and space. As for Kant and Borges’s character Funes, a being who was truly, exclusively saturated in a present moment wouldn’t be able to observe anything at all.</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In a deep sense, then, the laws of physics, the laws that describe how things behave, are really the laws of our observations of how things behave. Or, as Heisenberg would later say, “we have to remember that what we observe is not nature in itself but nature exposed to our method of questioning.”[</p>
+<p><strong>Part I. Standing on a Sliver of Time</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Pauli, for example, hated the math they had come up with and stewed that “matrix must be about the dumbest mathematical word ever invented!”—</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like Schrödinger before him, Heisenberg felt harassed by Bohr’s incessant probing and was even reduced to tears. Still, Bohr’s war of attrition ultimately prevailed, and in May 1927 a crestfallen Heisenberg agreed to amend the paper by adding a postscript pointing out “essential points that I had overlooked” and crediting Bohr with bringing them to his attention.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>the observer always decides in advance whether to look for a wave or a particle, and that decision determines the reality one will find.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>We can zoom in on an electron’s position or on its momentum. We can further define the energy of an event or its time. But in each case, the more we focus on one factor, the greater the uncertainty of the other.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In some very deep sense, the measurements themselves determined the world they sought to measure.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Quantum theory, they declared, “is distinguished essentially from classical physics by the existence of discontinuities,” and “the subsequent development of the theory of radiation will change nothing in this state of affairs.”[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>To use a present- day idiom, quantum mechanics was complete because the indeterminism of the behavior of individual particles was not a bug but a feature. It was baked into how reality behaves at the smallest level, and no amount of digging was going to relieve science of that apparent paradox.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For Einstein, the interpretation of a probability wave instantaneously communicating its measurement across any expanse of space violated the theory of relativity’s ban on faster- than- light communication, and this fact proved something was missing from the quantum mechanics picture.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The two- slit experiment has now been performed over and over again. Here is what happens. A stream of electrons fired at a screen with two slits produces a wavelike interference pattern on the plate behind it. Bizarrely, the pattern remains even when you slow the rate of emission down so much that only one electron can be passing through the screen at a time. While each electron lands at a definite spot, as you run the experiment over time and allow thousands to land on the screen, they will accumulate exactly according to a wave pattern, as if the two slits had been set up in a tankful of water and the little waves emerging out the back end combined to form patterns of amplification and cancellation. In other words, while logic dictates that each electron must have passed through one or the other hole, over time they behave as if what had passed through the holes were ghosts, potential particles, amplifying or canceling each other along the way, thus producing the pattern.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In other words, once they have been caught in the act of passing through one or the other slit, they stop behaving like ghosts or potentialities and go on about their business as self- respecting particles.[ 22] This doesn’t only seem to violate locality; it violates common sense.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Schrödinger was following the controversy quite closely as well. Later that year he published a response of his own that would win Einstein’s approval and go on to become the most memorable version of the paradoxes sprouting from quantum mechanics. In his famous scenario Schrödinger describes a “hellish contraption” consisting of a box, some radioactive material, a Geiger counter, a vial of cyanide, and an unsuspecting cat.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The cat is entangled with the emission of the particle, but it is either dead or alive from the moment the vial breaks, just as the two particles are in fact in motion with specific trajectories and speeds until one of them is measured. When we measure, we learn what was already there; we don’t produce it. That is reality.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Unfortunately for reality, their experiment proved Heisenberg right.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Quantum entities remain indeterminate until they are measured, and measuring them seems to be able to change their entangled pairs even across distances, in apparent violation of relativity.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Scholars writing today often puzzle over the apparent mismatch between the courageous, boundary- breaking nature of Heisenberg’s science and the cautious, passive tone of his political engagements. But perhaps the two attitudes are less divergent than they appear at first blush. In his science Heisenberg was willing to disregard the unquestioned certainty of a reality that existed beyond individual acts of observation and the interpretive efforts that link them. What this translated into in practice was a kind of preternatural patience with trying things out, a let’s- wait- and- see attitude that might have expressed itself in the 1930s as a failure to recognize an actual evil in the world and react strongly against it.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The experiments proposed in the 1950s and 1960s have conclusively demonstrated that particles do have ghostly qualities, that entangled particles are indeed capable of something like the “spooky action at a distance” that Einstein thought he had banished from physics.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>These paradoxes, foreseen two thousand years earlier by Zeno, showed Kant the way. Achilles and his exasperating tortoise weren’t a riddle to be solved. They were a sign that the history of philosophy had overlooked something essential about the very nature of reality itself. Achilles failed to catch the tortoise only because reason jumbled together two incompatible modes of thought and treated the here and there and the now and then of spatiotemporal existence as if they were relevant to eternal, immutable beings, and likewise treated the ineluctable mathematical fact of infinite divisibility as if it had purchase on a world in which warriors run, tortoises crawl, and cynical philosophers can just get up and walk.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Kant was convinced that feelings of approval or disapproval of our or others’ actions must depend on something else, “a necessary internal law that makes us view and feel ourselves from an external point of view.”[ 19] Our mere feelings, be they of sympathy or anger, pleasure or pain, could never be the basis for knowing the right thing to do, because they were always contingent, always subject to the vicissitudes of a shifting world tossed around in space and time.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like Copernicus removing the earth from the center of creation, Kant had decided to do away with a fundamental presupposition common to all attempts to describe how humans come to know the world: namely, that what we are trying to understand is the world itself. What we are really trying to understand, he now saw, is our picture of the world. And our natural tendency to think we are speaking about the world is what must be subjected to critique.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Take one metaphor for knowledge, that of sight. Sight grants us an image of the world, yes, but an exceedingly partial one. Not only do we see very few images in any given moment, but even when we envision an object, we can only ever do so one aspect at a time. Now try to generalize or expand on that ability. Even to stretch the visualization of a single object beyond a single facet quickly runs aground. What is a cube when simultaneously viewed from all six sides? We quickly see that freeing the constraints of our perspective in such a way doesn’t sharpen our understanding of the cube; instead, it obliterates it. Indeed, the very “cubeness” or “cubity” of the cube depends on our not being able to see more than three sides at a time. When we start to push the boundaries of this thought ever wider, this limitation becomes all the more apparent.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Thus, although godlike knowledge in its ostensible freedom from bias may seem like a desirable goal, its realization even in theory leads to an absolute contradiction in terms.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>While individual cognition always presupposes an unconditioned whole, this whole is itself never an object of perception or cognition, nor can it ever be.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For while what we say about the world may never be universal, necessary, and true, we nonetheless can derive universal, necessary, and true statements from the very faculties that allow us to experience the world. For this to happen we must presume a unified subject, even though we cannot grasp it as an object, operating in a unified space- time whole, even if we cannot grasp that as an object either.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>an actually omniscient and omnipotent being for whom all time and space were immediately present would suffer no ignorance, no blindness, and for that reason have no possibility of making any decision, ethical, unethical, or otherwise.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In this book Kant threw down the gauntlet, declaring that existing religions should be understood as historically specific vehicles for what he called the religion of pure reason. Any given religion, its practices, and local beliefs were like an outer, changeable garment enveloping an inner, universal truth of morality.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>early 1934, Borges had sunk into the black bile of despair. His stories and poems from that time reek of death and are pockmarked with razor- sharp references to suicide.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In 1932, Borges had met a writer some fifteen years his junior by the name of Adolfo Bioy Casares. They were introduced to each other at a luncheon hosted by the writer and socialite Victoria Ocampo, to whose great exasperation the two men promptly withdrew from the other guests and fell into deep private conversation about, naturally, books. When she urged them not to be “such shits” and to come back and talk to her guests, they opted to leave instead so they could continue their conversation un- harangued.[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Aleph, he writes, “was probably two or three centimeters in diameter, but universal space was contained inside it, with no diminution in size. Each thing (the glass surface of a mirror, let us say) was infinite things, because I could clearly see it from every point in the cosmos.”[</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Each volume of the Divine Comedy ends with the same words, le stelle, the stars.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Indeed, one of the most profound of Einstein’s discoveries in 1905 had been that our common notion of universal time had no basis in reality. This notion, codified by Newton in the image of God’s clock ticking away behind all human perceptions and actions, seems, at first glance, an obvious assumption to make about reality: namely, that it exists, “out there,” as a vast, simultaneous now.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The problem is that vast now can only ever be a mental construction. That’s because information, all information, takes time to travel. So, if I could look up through the ceiling to my kids, the information that they are sleeping would take some (admittedly, absurdly short) time to reach me.</p>
+<p><strong>Part II. Not Being God</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>University life in thirteenth- century Europe was dominated by a movement now known as Scholasticism. The Scholastics’ primary aim was to reconcile the teachings of Aristotle— whose works had arrived in Europe via the translations and commentaries of Arab philosophers— with their own culture’s dominant Christian theology.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Aristotle had believed that the earth and the system of crystalline spheres encapsulating it had existed for all time. Monotheists like Ibn Rushd and his sultan, however, believed that God had created the cosmos, which seemed to suggest that it had a beginning in time. Ibn Rushd’s response to this apparent contradiction was, in essence, to have his cake and eat it, too. The cosmos was both eternal and created by God.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The cosmos was contained by its own central point.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The story he wrote during his convalescence wore the guise of a scholarly article about some recently unearthed pages by an obscure French writer named Pierre Menard.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Menard, Borges writes, contemplated a number of ways for accomplishing his goal. He could, for example, endeavor to forget his nationality, his language, and three hundred years of history so as to become Miguel de Cervantes. No, he decides, that would be too easy. Or rather, of the many ways in which the task was impossible, that would be the least interesting. It challenged Menard far more to arrive at Cervantes’s exact words while remaining a Frenchman of the twentieth century, thus overcoming the cultural differences, the history that had passed, and all the literary events in between— including, most vexingly, the publication of Don Quixote itself.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In an ironic coup de grâce, Borges transcribes a passage from Cervantes’s original novel and juxtaposes it with the identical passage from Pierre Menard’s version, ignoring the perfect repetition of the texts to extol the improvements of the latter. He professes to be impressed, for example, by Menard’s use of an archaic style in a foreign language, in contrast to the relative banality of Cervantes’s reliance on “the Spanish of his time.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>With “Pierre Menard,” Borges delved into the nature of creativity, of originality, a topic that concerned him greatly.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>“The task I have undertaken is not in essence difficult,” he noted. “If I could just be immortal, I could do it.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It was Lewis Carroll who pointed out that because the number of combinations, while enormous, is finite, there must be an upper limit to the number of possible books that can be written.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>That world, our library, was finite, yes, but boundless as well, its architecture inverted such that its center was everywhere, and its circumference, nowhere.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The literary establishment’s snubbing of Borges came in the barely disguised language of anti- Semitism: “exotic and decadent work” exhibiting “certain deviant tendencies of contemporary English literature.”[ 30] The selection committee was packed with writers who tended toward the nationalist side of politics and who found Borges’s international, intellectual style elitist and overly “cosmopolitan.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Using combinatorics and scientific notation, Bloch calculated the number of distinct books in Borges’s library as being 251,312,000, a number somewhat larger than a one followed by 1,834,097 zeros.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>in other words, in comparison to the Library, our entire universe is much, much, much smaller than a proton.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like the medievals, like the ancients, Borges is forced to grapple with the edge of a universe that is presumed to encompass all. Like the medievals, like the ancients, he solves it by curving space:</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Library Borges constructed is hyper- spherical in shape; when the librarian dies, he tells us, “compassionate hands will throw me over the railing; my tomb will be the unfathomable air, my body will sink for ages, and will decay and dissolve in the wind engendered by my fall, which shall be infinite.”[ 44] An enormous but finite collection of books; an infinite fall. The only solution is a hypersphere, finite in size but boundless in shape.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Einstein invited Heisenberg to his house, where he peppered him with friendly but critical questions. The older man seemed particularly exercised by Heisenberg’s nonchalance concerning what was actually going on inside the atom in the time spans separating the experimenter’s observations.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Newton had assumed that time was absolute. Einstein now realized that the apparent contradiction between expected and measured velocities emerged from this incorrect notion of time:</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What Newton left untouched was the medium of that attraction. As he put it, the idea of bodies acting on one another across a vacuum without some medium connecting them “is to me so great an absurdity that I beleive [sic] no man who has in philosophical matters any competent faculty of thinking can ever fall into it.”</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>he now had to grapple with how to describe that four- dimensional space- time mathematically. He did so by turning to the geometry developed in the nineteenth century by the German mathematician Georg Friedrich Bernhard Riemann, which permitted geometrical calculations in multidimensional, curved spaces.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>David Hilbert, a friend and competitor in the quest for a general theory of relativity, would later claim (somewhat hyperbolically) that “every boy in the streets of Göttingen understands more about four- dimensional geometry than Einstein,” before graciously acknowledging that, “in spite of that, Einstein did the work.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>it was only in 1919, more than three years after Einstein announced his theory, that Arthur Eddington led an expedition to the Portuguese island of Príncipe off the coast of Africa to perform his observations of a total eclipse. The average of the images taken there and by a sister expedition off the coast of Brazil proved Einstein right.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But what if the experiment had proved him wrong, she wanted to know. “Then I would have been sorry for the dear Lord,” Einstein replied.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>To get rid of the error, we must stop thinking about time as something in which we observe events and instead think of it as an aspect of how we observe those events that itself changes with our velocity relative to other observers.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Our inability to understand how gravity and acceleration were both expressions of the curvature of space- time resulted from thinking that space was an empty, infinitely extended, rigid backdrop in which we perceive events and movements, as opposed to being an aspect of how we measure and relate those events and movements.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>At the core of this new understanding of reality lay a profound revision of the very notion of an observation. Observations, per Einstein, are nothing other than coincidences between measuring instruments,</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>His radical solution was to propose a shape for the cosmos that was both finite and without boundaries, thus resolving the issue of where exactly the cosmos was supposed to be floating around and why its contents didn’t just spread out into a further infinite emptiness around it: “The curvature of space is variable in time and place, according to the distribution of matter, but we may roughly approximate to it by means of a spherical space.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like Dante’s cosmos, if you look outward from where you are, your line of sight eventually reaches a point where you start to look inward toward a central point. Like Dante’s cosmos, its laws are the same everywhere; there is no place Dante could have stepped onto the primum mobile that would have made a difference to his route. Like in Borges’s Library, there is no hexagonal cell that is any different from any other.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Einstein launched into why supporting a theory only on observations is not enough. We are never in the presence of raw data, unadorned by theory, he told Heisenberg; rather, “it is the theory which decides what we can observe.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>When Heisenberg talked about observations without regard to theory, he was on thin ice because he was “suddenly speaking of what we know about nature and no longer about what nature really does.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Heisenberg took the lesson differently. What he realized is that some theory always accounts for our observations, and that precisely for this reason we are always limited to speaking of what we know about nature and not about what nature does in itself.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As Stephen Hawking and Leonard Mlodinow have argued, like the experimenter in a quantum experiment, our observations of the present state of the universe must determine its history.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The weirdness that the two- slit experiment seems to showcase stems from believing that the observers are the same and that their observations are the same, but they are not. Just as with relativity, where observers in different frames of reference have different readings for what “now” means, these observers must have different descriptions of reality because their experiments measure the relations of points in space and time that are specific to the conditions of each measurement.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Space and time, as the cosmologist Marcelo Gleiser puts it, are “descriptive tools we create to quantify the transformations of the natural world.”[ 44] At the scale of the universe, “we live in a spherical bubble of information.”[ 45] Likewise, at the quantum scale we encounter a similarly unsurpassable limit on the information we can extract from the world.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>On this point Heisenberg would never agree, insisting until the end that what we observe is not nature itself but nature exposed to our method of questioning.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If Kant was saying anything, and he was certainly saying a lot, it was this: we are never concerned solely with what nature does; we are always speaking of what we know about nature.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The philosophical problem that emerged from the realization that our very existence as sentient beings owes a great deal to chance has led some scientists to what they call the anthropic principle. This principle takes two forms: a “weak” one that scientists often accept as likely true but not particularly mind- blowing as revelations go; and a “strong” one that comes across to most scientists like a lot of hocus- pocus. The strong anthropic principle also goes by the name of “design”— as in, to explain how something as wildly improbable as intelligent life emerged from such a potentially inhospitable set of possibilities requires us to presume that a being of vast power and intelligence planned it that way. The weak anthropic principle, in contrast, simply concedes that, as improbable as it may seem that the universe emerged to support intelligent life, it would be more improbable for life to find itself living in a universe that didn’t support it.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For confirmation biases of this magnitude, Kant had little more than scorn. Indeed, he liked to respond by citing Voltaire’s famous lampoon of Leibniz in his play Candide, whose titular character would claim with a straight face that God had obviously given men noses so as better to hold up their spectacles.[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Applying his critical method to questions of aesthetic appreciation was not incidental. Kant saw in our ability to have rational discussions about beauty a linchpin without which his entire system would remain unstable. In the first Critique, Kant had shown that the condition of the possibility of our perceiving anything at all was our innate ability to translate an otherwise bewildering chaos of sensory input into ordered events in space and time whose causal relations could be objectively established. Such objectivity in turn required the presumption of a total unity of the physical world, a mechanistic chain of causality from past to future, just as our ability to stitch disparate moments in time together depended on the presumption of a unified seat of consciousness. Crucially, Kant realized that we must presuppose such unity even though we can never verify it in our experience— never see the universe as a coherent object in space and time; never see the self on its own, apart from the flow of experiences it sutures together. Similarly, Kant now realized, whenever we connect two or more specific claims as being examples of a more general truth, of an idea that contains them both, the very coherence of our judgments requires us to assume a web of connections that links each specific instance to the whole of creation, even though that whole can never itself be an object of our experience.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Ancient philosophers were thus right in believing that we are attracted to and find beautiful those common principles that we discover underlying and unifying the bewildering diversity of nature.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The ground for our admiration, Kant insisted, lies not outside in the world but in our reason’s relation to the picture we make of the world. So powerful is the draw of that picture’s coherence that the ancients projected it outward into the world itself, transforming an inner sense of purposiveness into an actual purpose. There is indeed purposiveness, structure, rigor in our picture of nature, Kant replied, but it is supplied by our own reason.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In artworks like Mahler’s symphonies, we recognize a masterful hand that had a reason for placing each note where it was. We know there is a purpose there, and we hear it as we progress through the symphony; we marvel at its perfection.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Purposiveness without purpose is thus a model for making claims about the aesthetic value of works of art, since we find art beautiful if it exhibits a harmony as if it had arisen there naturally. In this way it releases us from the conundrum of radical subjectivism, whereby all are entitled to their own opinion about a work’s value and there are no rational bases for arguing about it.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In a satisfying work of art, the ensemble of its elements conforms to its internal principle, the idea that guides it. Thus, when we come to the end of a mystery novel, the solution appears inevitable, although we couldn’t see it coming. Likewise, when we find a theoretical explanation for the seemingly random events of the natural world, we feel the same aesthetic satisfaction as with a well- wrought plot or a masterfully composed symphony: we thrill to the diversity of nature expressing the idea of its order, its inherent rigor. That guiding principle that we read in nature or in art appears to us its purpose.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As the last decade of the eighteenth century debuted, philosophy in Germany, for all intents and purposes, had become a footnote to the work of one man, a man who had attained the stature of, in the words of an admiring visitor, the king of Königsberg.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>This, then, was Kant’s insight: the deist who believes the universe came about by design and the atheist physicist who turns to theories like the multiverse to explain the extreme improbability of our own creation both err. They err by treating individual events in space- time as if they were guided by a ghost in the machine; they err, likewise, by conceiving of the entirety of existence as a thing in time and space, subject to the vicissitudes of cause and effect, a bauble in the hands of the god of very large things. But deists and scientists confronting the improbability of our existence do not err when they feel awe; their mistake lies in the source they attribute to that feeling and the scenarios they come up with to explain it away. For just as our power of judgment, when correctly understood and limited, sees beauty in nature’s laws as in the well- constructed work of art, it supplies a different aesthetic feeling when faced with the incommensurability between what we can grasp with our limited senses and the absolutely great or overwhelmingly powerful, those cosmic phenomena that utterly outstrip the scale of our human perceptions.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Faced with the irreconcilability of our cognition and the whole of the cosmos, its origin and edge, or between that cognition and the most minute alterations in space and time, we are struck not by a feeling of beauty but by what Kant calls the sublime.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The sublime, like the beautiful, does not reside in things in the world, whether natural or made; it emerges as a reaction of our judgment to the representations we make of the world.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Faced with this antinomy between freedom and determinism, many modern scientists and thinkers have simply decided that one side, freedom, needs to fall out of the equation. If freedom conflicts with science, so much the worse for freedom. But this solution entirely misses the point. The antinomy between mechanistic causality and freedom is rife throughout scientific thinking and practice, even among scientists who are unaware they are postulating freedom at all. Freedom implies choice, implies selection. By denying it to individuals in time and space, scientists and philosophers who profess to believe exclusively in mechanistic causality reintroduce it elsewhere, namely, at the edge of existence, in the form of that magical set of conditions that allowed us to emerge, evolve, and eventually observe the universe that birthed us.</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If beauty guides us toward the coherence of nature as grasped by our understanding, the sublime points to both the incommensurability of our abilities with that end and the inexhaustibility of the cognitive means at our disposal. Or, to say it again with Heisenberg, “The ability of human beings to understand is without limit. About the ultimate things we cannot speak.”[</p>
+<p><strong>Part III. Does the Universe Have an Edge?</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>On the brink of giving up all hope, Boethius receives a visitation— not from an angel, but from a pagan goddess. Philosophy, the condemned man’s personified interlocutor, floats through his dungeon’s stone walls to engage him in Socratic dialogue. During those brief exchanges, she reveals that his thinking suffers from an error, one that continues uncorrected in contemporary criticisms of free will.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>To believe that either God or the chain of causality denies free will betrays an error in our thinking. It depends on the presumption that our knowledge of things equates to the things themselves, as opposed to being a picture separated from what we are trying to know by space and time.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In a word, they believe they can know nature itself instead of nature exposed to our methods of questioning.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The conflict between Kant and the Prussian state began several years earlier, with the death of Frederick II, often referred to as Frederick the Great, the man Kant had (somewhat sycophantically) anointed as the epitome of the enlightened monarch. In his widely read 1784 “Answer to the Question: What Is Enlightenment?” Kant had claimed that his age, while not yet enlightened, was indeed “the age of enlightenment,” before adding the shameless plug: “or the century of Frederick.” Kant based the designation in good measure on Frederick’s toleration of religious diversity.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Studies have demonstrated that when we make decisions, the neural activity accompanying the decision precedes our conscious awareness of making that choice and, in some cases, can even be detected by a third party.[ 19] But if a scientist monitoring a PET scan of our neural activity can know what our decision is before we consciously decide it, doesn’t that pretty much skewer any talk about freedom from impulses? Indeed, doesn’t it show that the very mechanics of making a choice consists of nothing but impulses?</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>When we attribute free will and hence responsibility to a choice, we are doing so in response to a different question: not what chemical reaction or set of particle collisions led you to do something, but rather, why did you choose to do this and was it the right thing to choose?</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In Gabriel García Márquez’s renowned novel One Hundred Years of Solitude, the town of Macondo receives a visit from a woman called, appropriately, Visitación. Unbeknownst to the town’s inhabitants, she brings with her a plague. As the plague spreads, the townspeople first lose their ability to sleep; they fritter away countless wakeful hours on repetitive games in the vain hope that their boredom will lull them into a long- desired slumber. But a far worse scourge follows on the heels of insomnia. Soon the villagers realize they have started to forget the identity of the objects around them. Faced with the prospect of a total memory collapse, they begin to label the things they come into everyday contact with, reminding themselves of their purpose.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Borges writes. “I suspect, nevertheless, that he was not very good at thinking. To think is to ignore (or forget) differences, to generalize, to abstract.”[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If the act of observation somehow instantaneously conjures a particle’s path, the foundations not only of classical physics but also of what we widely regard as physical reality crumble before our eyes. This fact explains why Einstein held fast to another interpretation.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The ineluctable fact of entanglement tells us something profound about reality and our relation to it.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The interpretation of quantum mechanics, deciding what all this means, has tended to go unnoticed by serious physics departments and the granting agencies that support them in favor of the “shut up and calculate” school, leading the former to take hold mainly in philosophy departments, as a subfield of the philosophy of science called foundations of physics.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If that was the case, Everett speculated, the apparent paradoxes of the quantum world disappear. Observations don’t retroactively determine paths and have superluminal effects; cats are not both alive and dead. Rather, observations entail new entanglements that then exclude a host of other possibilities, effectively creating a different world.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Yu Tsun learns from Stephen Albert that the labyrinth Ts’ui Pen set out to build and the incomprehensible novel he left behind are, in fact, one and the same thing. Ts’ui Pen’s novel is a labyrinth in time. In life as in most fictions, characters who face “diverse alternatives” must choose one and eliminate the others; in Ts’ui Pen’s textual garden, in contrast, they simultaneously choose all of them, creating “an infinite series of times, a growing, dizzying web of divergent, convergent, and parallel times,” a fabric of times that “contains all possibilities.”[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Abhorrence for fascism had long guided the course of Borges’s politics. In 1939, as the war broke out in Europe, he had written that victory for Germany would lead to the “ruin and degradation of the entire globe” and called for the “annihilation of Adolf Hitler.”[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Four years later he reacted with defiance to the rise of Juan Domingo Perón, the charismatic leader of the military coup that brought the nationalists to power in Argentina. In 1945, at the celebratory dinner for his award of the Grand Prize of literature by the Argentine Society of Writers, he stood to speak and lambasted the military leaders and the Nazi ideology they admired in Europe, calling it a perverse sect.[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In the wake of Perón’s death and the subsequent power vacuum, a new military junta took control under the leadership of one General Jorge Videla. Back in Buenos Aires after another international trip, Borges accepted a lunch invitation from the general, at which he praised him for “what he had done for the patria, having saved it from chaos, from the abject state we were in, and, above all, from idiocy.”[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Shortly after his lunch with Videla, he was invited to Chile to receive an honorary degree. Chile’s dictator, Augusto Pinochet, had deposed the democratically elected Salvador Allende’s government in a violent coup that resulted in the president’s assassination. Warned not to accept by friends who were concerned that showing support for a pariah regime like that of Pinochet would scuttle his chances of winning the Nobel Prize that year, Borges was defiant, telling them that their very admonitions now obliged him to go.[ 21] Not only did he leave for Santiago, but he also dined in private with Pinochet, who personally knighted him with Chile’s highest honor. True to his friends’ fears, such public endorsement of one of the world’s most notorious human rights abusers would ensure that Borges would never receive the world’s highest literary honor.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In 1980, the track record long clear, he expressed sincere regret for his prior political stances.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>To live in the Garden of Forking Paths is to cease to be a rational agent at all, since all possibilities are taken by all actors, and any one of us at any time embodies the reality of one path, itself soon to bifurcate again.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>To experience anything at all, to grasp any one thing, to observe a particle, to hold on to the flow of an afternoon in life, is also to experience something else, and to open the imagination toward what could have been, but wasn’t.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Since Newton had derived the fundamental laws determining how objects move, scientists had become convinced that the physical reality we inhabit must follow those rules at all levels and in all ways. No matter how tiny the objects in question, or how small the distances, knowing the mass of an object, its exact place in the universe, and every force acting upon it, one could know everything about that object’s future. The only limit was on the part of the knower.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>the commutative property that held for operations in normal mathematics no longer worked in Heisenberg’s matrices. It was as if carrying out the operation in one order undid the possibility of doing it in reverse, such that the answer one got from multiplying two and eight depended on whether one decided to start with two or start with eight.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The non- commutability of his equations signified one astounding fact: the product of an electron’s observed momentum multiplied by its observed position will always be different from the product of its observed position multiplied by its observed momentum.[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The electron doesn’t know anything; the particle doesn’t communicate anything. We do. But what we now know in that moment pertains to us, period.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The demise of causality was not something that either scientists or philosophers were going to swallow without a fight. And so it was that in his first years as a full professor in charge of his own institute Heisenberg took that fight to the philosophers.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The “basic problem” Heisenberg identified was the demarcation in Kant’s system between a priori and a posteriori knowledge, that is, the portion of our knowledge that must be true, independent of all experience, and that portion we learn by interacting with the world through our senses. Kant had taught that space and time and the causal relation of events in space and time were not aspects of the world that we picked up through living in it, as Hume had argued, but rather the necessary conditions of possibility of our picking up anything at all about the world. Kant had gone further than merely positing some notion of space, time, and causality as a priori, however. In the first section of The Critique of Pure Reason he had extrapolated from the necessarily spatial and temporal form of our intuition to the basic rules of geometry itself. In other words, since space is one of the a priori forms governing our very ability to perceive the world, what we can derive about such ideal shapes as triangles and rectangles and the mathematical rules that govern them must also be a priori true. We know that the area of a triangle is one half the product of its height and its base, and this knowledge doesn’t depend on our ever having encountered or measured a triangle in our daily lives.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But this idea of geometry and the model of space and time that informed it, Heisenberg argued, had already been sidelined by Einstein’s general relativity paper, which not only had incorporated Riemann’s non- Euclidean geometry but also had made that geometry central to the very functioning of the cosmos. In the Riemannian spaces needed to understand how gravity warps space- time and ultimately the shape of the cosmos itself, the long- standing truth of a triangle’s area simply no longer held true, and hence the rules of Euclid couldn’t be considered a priori at all.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Despite appearances to the contrary, we can and must both presume causality (to draw inferences from our observations) and accept the uncertainty those observations lead to, for even though the extremity of measurements enabled by modern physics was not available to him, Kant knew this: there must be a point at which the minute analysis of causal chains breaks down, not because it lands on one or the other side of the antinomy that lies there, but because that antinomy cannot be solved as long as we treat as real the heuristic assumptions needed to make inferences in the first place.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In 1942, Heisenberg had reported to the Nazi government that while it was theoretically possible to weaponize uranium 235, the quantities needed to produce a bomb made it impractical to do so.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Where Heisenberg protested that his team knew a bomb was possible but decided not to pursue it for both practical and moral reasons, Goudsmit drew the exact opposite interpretation: the Germans under Heisenberg’s leadership were too incompetent to realize its feasibility and had covered that incompetence with false moralization, made even more heinous by their willingness to work for an evil regime.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Our freedom, and hence our responsibility for the choices we make, is neither a thing to look for in our material existence nor some ghostlike essence unmoored from that existence. Rather, it is a necessary postulate for a being who can imagine having chosen differently, the condition of the possibility of conceiving of that life as one possible path among many.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The physicist Carlo Rovelli puts it this way as he outlines what he calls the relational interpretation of quantum mechanics: “If we imagine the totality of things, we are imagining being outside the universe, looking at it from out there. But there is no ‘outside’ to the totality of things…. [W] hat exists are only internal perspectives on the world which are partial and reflect one another. The world is this reciprocal reflection of perspectives.”[</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What Borges’s stories, Heisenberg’s discovery, and Kant’s system all reveal is that the assumption underlying this fantasy, the full coincidence of knowing and being, self- destructs on closer examination. On the one hand, to measure something is to differ from it in some minimal but irreducible way, and hence the very condition of knowing anything about the world demolishes the possibility of doing so perfectly. On the other hand, full presence, being truly and completely a part of the flow, requires eradicating such difference, and hence makes knowledge impossible. One can imagine knowing the world perfectly, but only at the cost of being what one knows; or one can imagine being identical with the world, but only at the cost of knowing it. Like what Heisenberg’s most famous principle revealed about momentum and place, we can’t have both.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There is rigor there, indeed. But to see that we are the chess masters who made it, we must let the angels go. And that, it seems, is the hardest task of all.</p>
+<p><strong>Part IV. The Abyss of Freedom</strong></p>
+</blockquote>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

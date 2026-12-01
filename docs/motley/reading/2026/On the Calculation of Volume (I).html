@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Solvej Balle">
+<meta name="dcterms.date" content="2026-06-29">
+
+<title>On the Calculation of Volume (I) – Rafael N. Magalhães</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-a9d7b282e90c095a59ad05c9343e54dc.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-f3dcf141f217296ce9815406411d01f5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V27VSXP3KH"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-V27VSXP3KH', { 'anonymize_ip': true});
+</script>
+
+
+<meta property="og:title" content="On the Calculation of Volume (I) – Rafael N. Magalhães">
+<meta property="og:site_name" content="Rafael N. Magalhães">
+<meta name="twitter:title" content="On the Calculation of Volume (I) – Rafael N. Magalhães">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title"><i class="bi bi-house-fill"></i></span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../teaching.html"> 
+<span class="menu-text">teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../code.html"> 
+<span class="menu-text">code</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-motley" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">motley</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-motley">    
+        <li>
+    <a class="dropdown-item" href="../../../motley/reading.html">
+ <span class="dropdown-text">reading</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/riding.html">
+ <span class="dropdown-text">riding</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/colophon.html">
+ <span class="dropdown-text">colophon</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/rnmag"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rmagalhães"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:rnunesmagalhaes@gmail.com"> <i class="bi bi-envelope-fill" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">On the Calculation of Volume (I)</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Solvej Balle </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">June 29, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="highlights" class="level3">
+<h3 class="anchored" data-anchor-id="highlights">Highlights</h3>
+<blockquote class="blockquote">
+<p>It is the eighteenth of November. Every night when I lie down to sleep in the bed in the guest room it is the eighteenth of November and every morning, when I wake up, it is the eighteenth of November. I no longer expect to wake up to the nineteenth of November and I no longer remember the seventeenth of November as if it were yesterday.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I have counted the days and if my calculations are correct today is the eighteenth of November #121. I keep track of the days. I keep track of the sounds in the house. When it is quiet I do nothing. I lie down and rest on the bed or I read a book, but I make no sound. Or hardly any. I breathe. I get up and tiptoe about the room. The sounds carry me around.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>We deal in antiquarian books, specializing in illustrated works from the eighteenth century. We buy the books at auction, from private collectors or other booksellers and then sell them on, sending them off in brown packages bearing our name.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But the eighteenth arrives again and again. It arrives and fills the house with sounds. With the sound of a person.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>That is why I began to write. Because I can hear him in the house. Because time has fallen apart. Because I found a ream of paper on the shelf. Because I’m trying to remember. Because the paper remembers. And there may be healing in sentences.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There was the same hesitation as he bent down for the bread and then, once he had picked it up, seemed unable to decide what to do with it. He was clearly torn between two codes of conduct: one which said you don’t throw away good food, and another which said that food which falls from society’s platters, baskets and plates is to be regarded as waste. Now I observed the same discreet movement as on the previous day when, after a glance around the room he decided to slip the bread into a garbage can and take a croissant instead.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The moment I saw this hesitant action I knew that I was witnessing a repetition. I didn’t know that there would be yet another eighteenth of November the next day and then another and another, but I knew that something was wrong.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>From our brief conversation it soon became plain that everything I had told him the evening before about my day was gone and that he had no recollection of his own rainy November day either.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Then I called Thomas. I told him about the rift in time I had discovered, but which no one else seemed to have noticed, and I confessed that this had been my real reason for calling him a couple of hours earlier. I didn’t want to worry him, but I now saw nothing else to do but to inform him of the problem.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>That strange moment when the ground under one’s feet falls away and all at once it feels as though all predictability can be suspended, as though an existential red alert has suddenly been triggered, a quiet state of panic which prompts neither flight nor cries for help, and does not call for police, fire brigade or ambulance. It is as if this emergency response mechanism is there on standby at the back of the mind, like an undertone, not normally audible, but kicking in the moment one is confronted with the unpredictability of life, the knowledge that everything can change in an instant, that something which cannot happen and which we absolutely do not expect, is nonetheless a possibility.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Maybe we thought the chances of everything going back to a normal timescale were greater if we acted as if nothing had happened.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As far as he was concerned it was the eighteenth of November, not for the second or third time, but for the first time. The day before had been the seventeenth. The day after would be the nineteenth, the day when I was due back from my trip. That I was already back and standing there in the bedroom with an overflowing breakfast tray came as a surprise to him.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Our love has always been microscopic. It is something in the cells, some molecules, some compounds outside our control, which collide in the air around us, sound waves that form unique harmonies when we speak, it happens at the atomic level or even that of smaller particles.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Over the days that followed I woke every morning to the same vague sense of normality that I had woken to on the morning after my return. On a couple of occasions Thomas woke me, surprised to find me lying fast asleep beside him, but usually I woke first.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>That is how the days began: with an undefined morning. There is the gray light from the window. There is the birdsong, the sound of rain. There is the feel of the bed linens against my skin, the faint sound of the wind in the trees, a soft sighing in the morning air.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There was the feel of electrically charged skin, the way our sentences flowed together when we talked. There was something in the air between us, an intensity, a dense network of connections. I felt understood.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>We couldn’t let the days come between us: I kept the distance shut away in a drawer in the kitchen.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Thomas, lying next to me, was no longer my sleeping husband on some indeterminate morning, but my husband moving away, day by day, my not yet lost love, whose look of surprise I was about to meet, because this was no ordinary morning and I was no longer Tara, half- asleep, nebulously alive and quietly happy, but Tara back in a broken time and yet again I had to explain to Thomas what had happened. I would see his disquiet and hasten to say that he didn’t have to worry, that I was here, that we were together, no one had died, no one had been hurt. I was home, I was all right, we were alive; it was only time that had fallen apart.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I couldn’t carry on with our repetitions. The fog had lifted, the landscape stretched out clear and sharp before me and we were not waking to the same day.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I told him about our strange hazy days. I described the lifting of the fog and the clear- cut mornings with definite horizons. I told him about the strokes in my notebook and my spell in the guest room. I told him that I was a different person. That something had happened to my head. I led him to the guest room. My smell still hung in the air in here.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It had been plain from the very first day that my body followed me. The burn from Philip’s shop had adhered to my hand, it had stayed with me as a small swollen and painful wound, it wept, it formed a scab which eventually fell off, leaving a red scar which gradually, day by day, had contracted and grown smaller.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The things around us were less predictable. The books I had bought at the auction in Bordeaux on the seventeenth of November had stayed on the table in my hotel room, exactly where I had left them, but Histoire des Eaux Potables and Thornton’s Heavenly Bodies, which I had purchased on the eighteenth, remained a mystery.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It was clear that the day always returned to its starting point, but that there were also variations. It was not mechanical, there was more to it. It was the same day which kept recurring, but it was not set in stone. I remembered. Thomas forgot. I moved through time. Thomas stayed still. Objects followed different patterns. It was not simple— it was almost as if the things themselves were in doubt, as if they hesitated, as if they wavered between the different possibilities offered by time, teetering on the line between time that passed and time that rewound.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>He gazed at me, looking a little confused, like a sleepwalker who has been abruptly wakened. He asked what time it was, what day it was, what had we been drinking, because he didn’t feel very well.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Thomas was subject to the laws of forgetfulness, and I was accumulating too many days in my memory. Thomas was caught in eternity and I was slowly but surely moving toward my grave.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>We could not share the eighteenth of November. This was a day I had to carry alone.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>A fluctuating mood is rather like a dance, it really swings, even though there isn’t much room.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I am not saying I have lost hope. It just doesn’t come by so often any more. It has moved away. It was quite undramatic, it did not slam the door behind it,</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I have not found a way out of the eighteenth of November, but I have found roads and paths through the day, narrow passages and tunnels I can move along. I cannot get out, but I can find ways in.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But when Thomas is on his own nothing disappears. It was me who made things disappear. That must be it. I am living in a time that eats up the world.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It surprised me that the plant pot had not simply reverted to its activity of the eighteenth, careening back and forth on the cobbles. It had nothing to do with me, it had been clattering about there all on its own, so why should it stop? I’m sure I’ve picked up that pot once before and put it away in the shed, when I was with Thomas, during the days of our investigations, and I’m sure that it was back on its spot the next day. But now it had consented to being moved, it had allowed me to stop it from rolling around on the cobbles and it was quite clear that a sound was now missing.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I have had an eventful day and I am tired, but it’s a strange energized tiredness.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Maybe he was right: maybe I was mad. But he had confused cause and effect. I wasn’t so mad as to imagine that I had lived through the eighteenth of November 339 times— I had been driven mad by living through the eighteenth of November 339 times. The eighteenth of November had rendered me peculiar. I wanted out.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It’s hard to be patient when you don’t know what you’re waiting for. It’s hard to spot a difference in the host of incidents in the day.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It was when I told them about my accident with their heater that I saw the disquiet in their faces, that and something else which I had not expected to see. A vacillation between credulity and doubt, an uncertainty which sprang not from unease at the thought of the fault in time I had told them about, but more likely from a growing skepticism, denial, a weighing up of my credibility perhaps.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>I wondered why Philip hadn’t told me about them buying the apartment the first time we had spoken. But I could find no explanation. I wanted to believe that it was because I now inhabited an entirely different version of the eighteenth of November, but I was already sure that everything was the same as before.</p>
+<p><strong>Begin Reading</strong></p>
+</blockquote>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

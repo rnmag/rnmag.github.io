@@ -1,6 +1,6 @@
 ---
 title: "El Libro de Arena"
-author: Jorge Luis Borges
+author: Jorge Luís Borges
 date: 2025-09-25
 Rating: 10 / 10
 ---

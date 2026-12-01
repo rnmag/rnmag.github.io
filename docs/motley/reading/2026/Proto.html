@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Laura Spinney">
+<meta name="dcterms.date" content="2026-05-31">
+
+<title>Proto – Rafael N. Magalhães</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-a9d7b282e90c095a59ad05c9343e54dc.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-f3dcf141f217296ce9815406411d01f5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V27VSXP3KH"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-V27VSXP3KH', { 'anonymize_ip': true});
+</script>
+
+
+<meta property="og:title" content="Proto – Rafael N. Magalhães">
+<meta property="og:site_name" content="Rafael N. Magalhães">
+<meta name="twitter:title" content="Proto – Rafael N. Magalhães">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title"><i class="bi bi-house-fill"></i></span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../teaching.html"> 
+<span class="menu-text">teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../code.html"> 
+<span class="menu-text">code</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-motley" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">motley</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-motley">    
+        <li>
+    <a class="dropdown-item" href="../../../motley/reading.html">
+ <span class="dropdown-text">reading</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/riding.html">
+ <span class="dropdown-text">riding</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../motley/colophon.html">
+ <span class="dropdown-text">colophon</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/rnmag"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rmagalhães"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:rnunesmagalhaes@gmail.com"> <i class="bi bi-envelope-fill" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Proto</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Laura Spinney </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">May 31, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="highlights" class="level3">
+<h3 class="anchored" data-anchor-id="highlights">Highlights</h3>
+<blockquote class="blockquote">
+<p>Men go abroad to wonder at the heights of mountains, at the huge waves of the sea, at the long courses of the rivers, at the vast compass of the ocean, at the circular motions of the stars, and they pass by themselves without wondering. The Confessions of Saint Augustine, C. 400 CE</p>
+<p><strong>Epigraph</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Sanskrit, Greek, Latin, Norse and English are all descended from a much older language– Proto- Indo- European, from ‘proto’, meaning first, and ‘Indo- European’, the family to which those languages belong. The speakers of Proto- Indo- European, who might only have numbered a few dozen to begin with, lived between Europe and Asia in the region of the Black Sea.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>All owe a linguistic debt to the first speakers of Indo- European. These people, for centuries an object of fascination and even delusion, have now stepped into the light. In the last decade, science has transformed our understanding of them. The language they spoke, its ancestors and its globe- trotting progeny, are the subject of this book.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The ability to discuss the hypothetical is one of the most fundamental requirements of language.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Now, eight billion humans speak around seven thousand languages. Those languages fall into about a hundred and forty families, but most of us speak languages that belong to just five of them: Indo- European, Sino- Tibetan, Niger- Congo, Afro- Asiatic and Austronesian.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Mandarin has more native speakers than English, but Indo- European has more native speakers than Sino- Tibetan. If you include second or subsequent language- speakers, Indo- European is by far the largest language family the world has ever known.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As far as we know, the alphabet was only invented once, in or near Egypt.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In 1786, in a speech that has been quoted in countless linguistics textbooks since, a British judge and polyglot in Calcutta, Sir William ‘Oriental’ Jones, asserted that Sanskrit, Latin and Greek had ‘sprung from some common source, which, perhaps, no longer exists’. He added that Germanic, Celtic and Iranian might have sprung from the same source.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>the Indo- European domination of Europe was never complete. Finnish, Estonian and Hungarian belong to the Uralic language family, while Basque survives as a rare pearl of an anachronism: an island of something older in a sea of Indo- European.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Dangerous elisions were made in the early days, between the idea that the Indo- European parent or proto- language was spoken in one place, and the idea that it was spoken by one people who belonged to one culture. Nineteenth- century European archaeologists with nationalist leanings latched on to the word ‘Aryan’, the name by which ancient Indians and Iranians referred to themselves</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Nazis pushed that fantasy to its absurd and sinister extreme, claiming that the first speakers of Indo- European had blue eyes and blond hair, made pottery in a uniform style, and lived in northern Germany.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Indo- European is consequently the best documented and in many ways the best understood of all the world’s language families, but it also drags the most outdated intellectual baggage behind it.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>They described laws that predicted how a sound in one branch of the Indo- European family changed in another: how a p in Latin reliably became an f in English, or a qu became a wh– as in pater- father or quod- what.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The directions in which individual sounds can drift are limited, and if one sound changes it tends to carry its neighbours with it. Guided by these laws, which restrict the possible ways languages can diverge from a common ancestor, linguists could start to identify inherited features shared by related languages, even if they sounded quite different in each.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>An example of onomatopoeia is the English word ‘barbarian’, which shares a root with barbaras in Sanskrit and barbaros in Ancient Greek. With apologies to Barbaras everywhere, the Sanskrit word, like the Greek one, refers to someone who stammers or speaks a foreign tongue. Both words, along with ‘barbarian’, were probably inspired by the sound people registered when they heard an unintelligible stream of speech: bar- bar or blah- blah or rhubarb. But everyone heard blah- blah when foreigners spoke. The Ancient Hebrew word balal, meaning ‘babble’, shares the same blah- blah sense as its English translation, and Hebrew is a language of the Afro- Asiatic family (Semitic branch). It would have been a mistake to conclude that Hebrew and English shared a common ancestor.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In recognition of the essential unknowability of these proto- languages, which predated writing, they adopted the convention of placing an asterisk before a reconstructed word, to indicate that it was hypothetical, that it had never been documented. *klewos, for example, is thought to have meant ‘fame’ in Proto- Indo- European, or perhaps something closer to ‘that which is heard’ (that of which the poets sing). It was reconstructed from its descendants, which include Greek kleos, Old Church Slavonic slava and Sanskrit shravas, with the help of the sound laws.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Historical linguists still work by comparing languages, though these days it’s computers that lay family trees over groups of shared linguistic features, to find the best fit.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The ratio of isotopes in bones and teeth speaks not only to what a person ate, but also to whether they grew up in the same place as their parents or were the child of immigrants, and whether they knew periods of hunger.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In general, archaeology captures events rather than processes, but many of the forces that have shaped humans and their languages were slow and cumulative.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Geneticists first learned to extract DNA from very old human remains about twenty years ago.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Even brushing an ancient bone with your fingertips can introduce your DNA to it, and there were few bones in museums that hadn’t been handled without gloves.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Above all, they have confirmed beyond reasonable doubt the huge role that migration has played in the story of humanity and its languages.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The irony of the exercise is that linguists, archaeologists and geneticists are barbarians to each other. They don’t speak the same language. Archaeologists think in terms of cultures, recurring patterns of objects that define a group’s identity in some way. Cultures rise and fall, but genes flow on, albeit with dilutions and concentrations, so that geneticists have a different concept of identity. Languages have another dynamic again, changing through both descent and contact, but they are no less intimately tied up with who we are.</p>
+<p><strong>Introduction: Ariomania</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The two American geoscientists who proposed the deluge theory in 1997, William Ryan and Walter Pitman, speculated that the tales told by traumatised eyewitnesses might have been passed down orally over generations, until eventually they inspired the flood myths of the Bible and the Epic of Gilgamesh.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Farming became a true revolution when its practitioners started expanding out of the Fertile Crescent. Throughout the twentieth century, archaeologists argued over whether the farmers themselves had migrated, or it was just their inventions that had travelled– whether other populations had simply embraced their ideas. Genetics showed that the farmers had moved, and on a massive scale.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Farmers from Anatolia entered Europe via two routes. One stream crossed the Bosporus, reaching the eastern Balkans by 6500 BCE and then following the Danube inland.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>A second stream island- hopped across the Aegean and along the northern Mediterranean seaboard by raft or boat (rowing, not sailing), then headed north from France’s azure coast.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>By 4500 BCE, descendants of the Anatolian farmers were all over Europe, as far west as Ireland and as far east as Ukraine.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As the farmers advanced, the indigenous hunter- gatherers retreated. They were so few, and their footprint in the landscape so light, by comparison, that the immigrants might have had the impression that they were encroaching on virgin territory, at least to begin with.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The hunter- gatherers had that now rare combination of dark hair and skin and blue eyes. They had no language in common, and they likely had different ideas on just about everything, from child- rearing to death to the spirit lives of animals.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But in general they couldn’t compete. Their way of life and their languages were on a fast track to extinction.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>By 4500 BCE, the physical and genetic barriers that had divided Eurasian populations for tens of thousands of years had begun to come down, but a new divide had opened up. This one was cultural. It separated herders from farmers, those whose wealth was mobile from those whose wealth was immobile. The two economic models bred two different mindsets: one that prized self- sufficiency and lived for the present, the other that valued collective decision- making and planned for the future.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Hamangia culture lasted for a thousand years. Towards the end of its existence, its bearers experimented with placing copper ore in their kilns instead of fashioned clay. They may not have been the first to extract copper from its ore, by the process we call smelting, but they were probably the ones who bequeathed that valuable skill to the people of Varna.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Around Varna Lake alone, eight settlements accommodated this community along with its support industries and dependants. Each one had up to eight hundred inhabitants,</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>By 4500 BCE, the Copper Age societies of south- eastern Europe had reached the zenith of their wealth and influence.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>How those rods or ingots were transported over such large distances is not clear. There were no wagons yet, but couriers could have carried small packages overland</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>(Fisherfolk out of the Turkish port of Sinop have a saying: ‘The Black Sea has only three safe harbours: July, August and Sinop.’)</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Anthony figures among the most ardent and imaginative sleuths of the Indo- European languages of the last half- century, and the first to appreciate that ancient DNA would rewrite their story. But it’s through the archaeological record that he detects the rise of this elite, and in particular through the steppe tribes’ changing death rites.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In all of recorded history, you’d be hard- pressed to find a single example of human beings trading in high- value goods without an effective means of communication. Usually what has happened, in situations where the parties initially lack a common tongue, is that they have developed a lingua franca or shared language of commerce.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>And out of that vortex of genes and ideas arose a revolutionary new culture. Permanent settlements vanished. Kurgan cemeteries stretched in long lines across the interior grasslands. The people who built them were the first herders to detach themselves from the river valleys and to adopt a fully nomadic lifestyle: the Yamnaya. They expanded rapidly, sweeping before them the intricate tapestry of cultures that had preceded and given rise to them, until they came up against the old enemy again– the farmers in their settled villages.</p>
+<p><strong>1. Genesis: Lingua obscura</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Few people realise how far the steppe extends into Europe. About half of Ukraine is steppe (U kraina means ‘at the border’) and it runs right down to the northern shore of the Black Sea, leaping over the Isthmus of Perekop into Crimea.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>With the evidence furnished by campsites and burials, the archaeologists began to assemble a more complete picture of Yamnaya life. The herders who preceded them on the steppe had stayed close to their ancestral river valleys. They may have led their animals out in search of fresh pasture, when the grass at home had been grazed down, but their valley settlements remained occupied all year round. The Yamnaya took transhumance to the next level, living out of their wagons or tents and moving with the seasons.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In Russian, Shishlina explains, the same term designates tumbleweed, the rootless plant that scatters its seeds as it rolls, and the nomads of the steppe: perekati- pole. The Yamnaya were the first perekati- pole and the model for all those who came after them, including Scythians, Sarmatians and Mongols.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Humans had hunted the wild animals which grazed those prairies for millennia, but the Yamnaya cast a larger net, with a finer mesh. They fixed that deep well of nutrients more efficiently than anyone had before, by converting it into sheep, goats and cattle, and thence into food, fuel and textiles. Their bones and teeth testify to this. They grew significantly taller and stronger than their ancestors.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If the herders of the Yamnaya culture were responsible for the radiation of the early Indo- European languages– and as we’ll see, there are persuasive arguments that they were– you would have to say that that radiation was powered by the steppe.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Yamnaya may have been the elite of a larger population that doesn’t show up in the archaeological record because, having built the earthen mounds of their overlords, they themselves received much simpler burials.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Archaeologists are fairly certain that the Yamnaya hunted horses, but they are divided over whether they rode them– and whether this was how the early Indo- European languages expanded so far, so fast.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There was once a culture that we call Yamnaya. There was once a language that we call Proto- Indo- European. Why do experts feel so confident that the people of the Yamnaya culture spoke Proto- Indo- European?</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>We know, for instance, that Proto- Indo- European was a highly inflected language, meaning that the role a word played in a sentence was signalled by modifying the word itself. In an analytic language, by contrast, meaning is conveyed by the order of the words, or by recruiting additional parts of speech such as prepositions (‘ at’, ‘on’ and ‘to’ are English examples). In fact English is a particularly poor indicator of what its ancestor was like, because English has been transforming itself over hundreds of years from an inflected language to an analytic one. Older Indo- European languages, such as Sanskrit, Ancient Greek and Latin, retain the inflected character of Proto- Indo- European, and a comparison of Latin (inflected) and English (analytic) sentences reveals the difference between the two types.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The reconstructed Proto- Indo- European lexicon consists of about sixteen hundred words.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>These terms belong to the stable core of the lexicon, those words that have changed relatively little over time and space, perhaps because humans are so intimately concerned with the things they represent that they find misunderstandings regarding them intolerable. Besides kin, they cover certain animals, the parts and functions of the body, elemental concepts such as water, wind and night, and numbers.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Taboo words, on the other hand, are recognisable by their very instability. Because they were unsayable, because they were forever being circumlocuted and euphemised, they saw a high turnover (but left traces of themselves in obsolete phrases and personal names, like snakes shedding their skins). By way of analogy, think of how a tired four- letter word in English, beginning with an f and referring to a sexual act, became ‘frick’, ‘freak’ and ‘fudge’.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Arguably the most controversial word in the Proto- Indo- European lexicon is *kwékwlos. This was reconstructed from words meaning ‘wheel’ in the daughter languages, including Sanskrit cakrám, Greek kúklos and Old English hwēol.[</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>However, because a second ‘wheel’ word has been reconstructed (* roteh2, as in ‘rotate’), along with others for ‘axle’ (* h2ek’s) and ‘to convey in a vehicle’ (* weg’h), most linguists are satisfied that it already designated the round wooden object, first solid, later spoked, that made a wagon move. In other words, they believe that the speakers of Proto- Indo- European knew wheeled transport.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>People who spoke of wheels and wagons could not have lived before 3500 BCE, when that technology was invented. It was around the same date that dairying became common on the Eurasian steppe. But in 3500 BCE, according to the archaeological record, the only steppe- dwellers who herded horses, cattle and sheep lived to the west of the Urals (the Botai, to the east, had horses but no cows or sheep). By the time other people emerged who kept that combination of animals, a thousand years later, linguists say that Proto- Indo- European was extinct. It had been replaced by its daughter languages.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There is one puzzling lacuna. The Yamnaya knew copper and bronze, but no metal word has been reconstructed for Proto- Indo- European. An absence is less troubling than the presence of a word that doesn’t fit the archaeological profile, however, because the reconstructed lexicon is far from complete.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There is a panoply of words for a wife’s in- laws, but none for a husband’s. Linguists infer that a woman moved into her husband’s household upon marriage, and that wealth passed down the male line.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Hospes underlies the word ‘hospitality’ while hostis is the root of ‘hostility’, via Latin loans to English. These two words seem antithetical in their meaning, but they were once linked by the concept of a stranger, that passer- by whom a good welcome might turn into a friend and a bad one into a foe.[</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The idea of a serpent keeping something vital from humans, usually water, is not exclusively Indo- European. You find it on every land mass, even in cold places where there are no snakes (indigenous inhabitants of snake- free Alaska tell of a serpentine sea monster called a palraiyuk). Some mythologists locate the trope’s origins in Africa, from where they say it spread to all the other continents with the first long- distance migrants. Even after an ice age had caused people to retreat, and subsequent diasporas had scattered them again, the memory of a dangerous reptile stayed with them.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>A handful of ancient historians, including Strabo and Plutarch, describe a caste of female fighters called Amazons who lived among the Scythians, while the fierce maidens known as valkyries are a staple of Norse mythology. We don’t know how much of these stories is fiction and how much is fact, but the Vikings, too, buried female warriors with horses and swords. It’s possible that the Bronze Age nomads of the steppe had a more flexible concept of gender than they have generally been credited with, and that the girl- women buried alongside their brothers- in- arms, more than four thousand years ago, were the first in a line of female fighters who inspired the Amazons and valkyries of legend.</p>
+<p><strong>2. Sacred Spring: Proto-Indo-European</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Hrozný had just broken the code of the first Indo- European language ever to be written down: Hittite.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Even before the twentieth century, archaeologists knew that there had been two major cultural transformations since the last ice age, which had affected both Europe and Asia. The first was the farming revolution. The second was triggered by those nomadic herders who roamed the western Eurasian steppe about five thousand years ago.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Starting around 4500 BCE, several waves of horse- breeding nomads had come west from the steppe, entering the farmers’ orbit. The invaders were male, aggressive and patriarchal, and in the ensuing culture clash Old Europe ceased to exist.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>A new paradigm had emerged after the war, according to which diffusion, not migration, was the dominant driver of change in prehistory. This ‘new archaeology’ rejected the simplistic equation of flux of people with flux of language, the error, as its proponents saw it, of the discredited archaeologists associated with the Nazi regime.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>he published his own theory of the Indo- European languages: they had originated in Anatolia nine thousand years ago, spreading east and west with farming.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Archaeologists were more enthused by Renfrew’s model. They weren’t convinced that marauding bands of steppe nomads could have succeeded in imposing their languages on what was, by five thousand years ago, a large and dense population of farmers, in Europe as in parts of Asia.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Linguists, on the other hand, never really bought Renfrew’s hypothesis. For them the dates didn’t work.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If Renfrew was right, and Indo- European- speaking farmers had moved out from Anatolia around 7000 BCE, the language they left behind, Anatolian, would have had to remain more or less intact for four thousand years before it split. Such stability is unheard of in the history of language.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The linguists were much better- disposed towards the steppe hypothesis, according to which several waves of nomadic herders had departed the steppe starting in the late fifth millennium BCE, seeding the Indo- European languages throughout Eurasia.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Starting in the 2000s, genetic studies (based on modern genes, not yet on ancient DNA) furnished evidence that migration had, after all, been a powerful force in prehistory. It was then that the long- running debate over the farmers was finally cleared up: not just their technology, but they too had moved, and in force. Their ancestry had replaced at least forty per cent of the European gene pool, and in some places close to a hundred per cent.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Using two different methods to analyse ancient DNA, they came to the same conclusion: migrants had radiated east and west from the steppe around five thousand years ago, and in Europe their ancestry had replaced up to ninety per cent or more of the gene pool.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>the last piece of the tripartite puzzle that defines modern Europeans genetically had fallen into place. They remain overwhelmingly, to this day, part hunter- gatherer, part farmer and part steppe nomad.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What this meant, Reich explained, was that there was no genetic link between the steppe and Anatolia, to mirror the linguistic link between Proto- Indo- European and Anatolian.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>(it has been far more common for an incoming elite to abandon their language in favour of the one spoken by the masses, as happened, for instance, when the Huns and Mongols invaded Europe).</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Gray works with linguistic data, tracking languages as if they were biological organisms– as if they evolved like a virus. The data he uses are the words which, through careful sifting (guided by the sound laws), linguists have determined to have been inherited by a family of languages.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>When the dust settled, it became clear that a third hypothesis had entered the ring, to compete with Renfrew’s and Gimbutas’. Geneticists and at least some linguists were converging on a narrative according to which the parent of the Indo- European and Anatolian languages, the lingua obscura of the first chapter, was spoken in the Caucasus region between six and eight thousand years ago– between 4000 and 6000 BCE, that is.[ 8] Then in 2024, the Harvard group claimed to have narrowed the birthplace of that obscure ancestor down again (and shifted it slightly northwards). They placed it in southern Russia at a time when Varna was still thriving– about a thousand years, that is, before the Yamnaya emerged.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Around 1200 BCE, not long after Puduhepa’s death, Hattusha fell, the victim of a wave of collapse that reverberated around the Near East and brought the Bronze Age to a close. Traditionally this collapse was blamed on the Sea Peoples, ruthless pirates so named by the Egyptians, whose origins were veiled in mystery. Historical and scientific research has pieced together a more complex tableau.</p>
+<p><strong>3. First Among Equals: Anatolian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In identifying Tocharian as Indo- European, Sieg and Siegling were essentially announcing that its origins lay thousands of kilometres to the west, beyond the Urals. At some point, an ancestral tongue must have crossed Eurasia to reach China.</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>One other branch of the Indo- European family headed east into greater Asia, and that was Indo- Iranian (the subject of Chapter Six). It would be tempting to think that Tocharian had left with Indo- Iranian, even that they had started out as one language and split en route, but linguists considered that unlikely from the start. There are important differences between Tocharian and Indo- Iranian that speak to a lengthy separation in time.</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It is even possible that Tocharian lent a word to English– a tribute to the long tentacles of the Silk Roads. As far- fetched as it may seem, literally, linguists consider it more likely that a Sanskrit word meaning ‘monk’ (śraman.as) passed into Tocharian B (becoming ṣamāne) before entering English as ‘shaman’, than that English took the word directly from Sanskrit.[</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Tarim mummies are a reminder of the complex links between genes, culture and language. As Mallory has observed, they blended eastern and western cultures two thousand years before East and West officially acknowledged each other’s existence, and yet they remained genetically ‘pure’; an isolate. As for what language they spoke, it’s anybody’s guess.</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What Ringbauer and Patterson were seeing wasn’t a migration in that sense; it was a trek. Epic treks are known about from history: Mormons hit the wagon trail in Illinois in the nineteenth century, heading for Utah; Norsemen braved the stormy North Atlantic in the ninth century, to settle Iceland. This one dwarfed both of those, and it had happened thousands of years earlier. Patterson realised that the event that he and Ringbauer had detected was, in his words, ‘almost unique in human history’.</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Australian explorer Tim Cope about the expedition that he embarked upon in 2004, retracing Genghis Khan’s journey across the steppe. During the more than three years that it took him to ride from Mongolia to Hungary, he confronted horse thieves, dog thieves, illness (his own and his animals’), hunger, failing equipment, bad weather and wolves. The wolves’ night- time howling made him fear for his horses more than for himself, he said, because without his horses he would have died. He came to understand why the ancients were so often buried with their mounts: ‘The horse literally carries people to life in the steppe, through life, and then, they hope, off into the afterlife.’[</p>
+<p><strong>4. Over the Range: Tocharian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>History in western Europe ignites as a spark at the tip of Italy in the eighth century BCE. The Greeks, who had been writing in one script or another for seven hundred years, landed in Sicily and the southern part of the boot to trade and settle, bringing the alphabet with them. The Etruscans further north borrowed it, with modifications, and their Italic- speaking neighbours borrowed theirs. From Italy, writing spread north and west in a travelling wave.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Celtic was spoken across a broad swathe of the continent from Spain to Bulgaria. To the north of the Celts, though still in preliterate darkness for now, lay the Germanic languages. Italic was spoken in Italy, but the Roman Republic was still in its infancy and Latin was not yet the all- conquering lingua franca that it would become. It shared the peninsula with other Italic languages, as well as with Celtic in the north, Greek in the south and at least one non- Indo- European language, Etruscan.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Like the Greeks, the Etruscans and Italic- speakers wrote from right to left at first. Later they went through a phase called boustrophedon or ‘ox- turning’, when a line written right to left alternated with one written left to right, until they plumped definitively for left to right.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Germani came relatively late to writing. Like the Irish, they must have been aware of the Mediterranean alphabets, but they were far enough from Italy that their response to them was highly original. They came up with the runes. Some say that the runic alphabet grew out of the Latin one, others that its model was Etruscan.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Arguably no other writing system besides the Egyptian hieroglyphs is wrapped in such an aura of mysticism as the runes (the word actually means ‘secret’), though writing must have struck all those who encountered it for the first time as magical.[</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>When you consider all that writing made possible, from seducing and defrauding people over long distances, to keeping track of complex transactions and claiming property and kinship after your death, it’s not hard to believe that people felt reverence for it; that in their minds it could alter a person’s destiny. It would have inspired awe and even fear, like early photography.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But that moment, the dawn of history, is an example of what astronomers call an ‘event horizon’: it sucks in all the light. In many ways it’s an optical illusion, because the wellsprings of European language, and culture, lie a long way behind it– in prehistory.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Irony of ironies, given the wonders once wrought at Varna, it was the Yamnaya who brought skilled bronze- working to the heart of Europe.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But the Yamnaya went no further. It was their descendants who carried their genes and their languages west to the Atlantic.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Around 2900 BCE– as the Yamnaya’s descendants settled into the Altai and bands of Anatolian- speakers were learning to farm in Türkiye– a new culture arose in the lands between Bohemia and western Ukraine. Archaeologists call it Corded Ware because its practitioners decorated their pottery by pressing string into wet clay.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Corded Ware culture spread across the top of Europe as far as Belgium. This was an overwhelmingly male migration, one almost certainly spearheaded by warbands, and it moved, initially, at a staggering pace.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>These southerners are named for the highly decorated cups, shaped like upside- down bells, that they brought with them from Spain: Bell Beaker.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Whoever they were, they almost certainly spoke a non- Indo- European language. Their ancestors had been in Europe far longer than the immigrants they now encountered on the banks of the Rhine.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Bell Beaker and Corded Ware populations interbred and their descendants radiated out again, carrying steppe ancestry and the Bell Beaker culture into the furthest redoubts of Europe. Scholars think that these ‘reborn’ Beaker people spoke Indo- European languages, because they are the best candidates for carrying those languages through much of the continent.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Yamnaya culture vanished from the archaeological record around 2500 BCE. A hundred years later the climate began to cool again in Europe and the Corded Ware culture faded. The effects of this global climate event varied across the continent, but by 2200 BCE parts of Europe were experiencing severe drought and it was the Bell Beakers’ turn to disappear (though their culture persisted for longer in Britain and Ireland). By 2000 BCE, as the drought began to ease, the great movements of people that had transformed Europe over the previous millennium had settled down. The dominant subsistence mode was farming and people were mostly sedentary, but for all that things looked similar on the surface, the social, economic and biological changes had been profound.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Genetically, the population now resembled that of modern Europeans, with its three- way mix of ice- age hunter- gatherer, Near Eastern farmer and steppe herder. Most men carried Y chromosomes that had originated in the steppe.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There is some evidence that dietary changes, or an incoming mutation from the east, or a combination of the two, led to a slackening of the lower jaw muscles. Overbite became more common, and with it sounds such as f and v that are made by pressing the lower lip to the upper teeth. The speech soundscape may have shifted subtly.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Europe had entered the Bronze Age, and scattered through it were sizeable groups of Indo- European- speakers. The daunting task before historical linguists is to bridge the gap between those preliterate peoples and their distant descendants who, many centuries later, scratched their names into stone. To do so they have to work backwards, from those first hesitant scrawls, to the birth of Italic, Celtic and Germanic– and beyond.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>When Germanic was first caught in the candle flame of writing, in the second century CE, there was only one runic script and one Germanic language.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Italic and Celtic looked quite different at the moment they were first written down. The Italic languages had already diverged into Latin, Oscan, Umbrian and possibly Venetic</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Celtic was also mature by the time it was etched into stone, but it was spoken across a much larger swathe of the continent. Early Celtic inscriptions record three distinct languages: Gaulish in Gaul, Lepontic in northern Italy, Celtiberian in present- day Spain and Portugal.[</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>On the grounds that such names resist change because they serve a valuable function as signposts, some linguists consider them useful indicators of where ancient languages were spoken.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Celtic and Italic are generally considered to be closer to each other than either is to Germanic, like twins with a third sibling.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The markets thrived until 1200 BCE– the ominous date that sounded the death knell for so many Mediterranean civilisations, including the Hittites and Homer’s Greeks– but then both the northern Italian and the Hungarian civilisations vanished from the archaeological record.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But perhaps the greatest outstanding mystery regarding Celtic is when it reached Britain and Ireland– the only places where, besides Britanny in France, it is still spoken today.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>How and when Celtic got to Ireland is in many ways more mysterious still. Whereas Britain received waves of immigration after the Beakers, that left traces in its gene pool, Ireland did not. The genetic make- up of its population has barely changed since the Bronze Age, meaning that modern Irish people trace almost all of their ancestry back to those four- thousand- year- old archers with their copper daggers, their big cups and their (possible) veneration of the sun. The dilemma in the Irish case is this: if foreigners didn’t bring Celtic to the Emerald Isle, how did it get there?</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>You have to marvel at it. When the Yamnaya arrived in Hungary, the population of Europe was an estimated seven million. The migrants might have numbered in the tens of thousands, yet within a thousand years languages descended from theirs were spoken across the continent.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Gimbutas envisaged a violent, male- dominated invasion. Most scholars, including Renfrew, now think that she was right in substance: the steppe people came and imposed their languages. But they think that she was wrong about the mechanism.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There was no getting round the genetic evidence: by 2000 BCE steppe ancestry had penetrated as far west as Ireland. In Britain and Scandinavia the genetic turnover was over ninety per cent, on the Iberian peninsula forty per cent, but in all those places the replacement of the male sex chromosome was near- total. By fair means or foul, the migrants had bred with local women and prevented local men from passing on their genes. Rape, murder, even genocide could not be ruled out, but as the geneticists gathered more samples and honed their methods, they began to see that other explanations could and should be entertained.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Yamnaya brotherhood that ventured out of a Pontic river valley around 3300 BCE could have been the sole survivors of an early plague outbreak that cut down the rest of their community. If they survived because of a genetic predisposition that boosted their immunity, they would have passed that predisposition on to their descendants, some of whom would have entered Europe, along with the bacterium, and settled the not- long vacated pasturelands.[</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>There was probably violence in places, but in general scholars now agree that it wasn’t the main motor of Indo- European success. Much more important was the way that this new civilisation organised and perpetuated itself. The Yamnaya brought from the steppe a suite of institutions that they had honed over time to maintain social cohesion over large distances and long separations.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Indo- Europeans may simply have been good at having children and keeping them alive. If they kept it up over generations, steppe ancestry would have spread through the population, and Indo- European languages with it.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It is not possible to conclude a discussion of what allowed Indo- European languages to spread without dwelling awhile on booze.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Farmers with roots in the Near East are thought to have been the first to control the fermentation process, but it was people from the steppe who turned drinking into a social obligation.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Whether the Yamnaya drank alcohol is not clear. They may have preferred to smoke cannabis, since they scattered its charred seeds all the way into Europe (the farmers they encountered seemed to prefer the narcotic effects of the opium poppy).</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It was principally social mechanisms, in other words, that drove the spread of the Indo- European languages. The seeds were sown in raids, marriage, fostering and patronage.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Meanwhile, Rome was expanding its frontiers. When the city was founded, in the eighth century BCE, Italy was ruled by the Etruscans. The two peoples shared steppe ancestry, probably because Italic- speakers had married into Etruscan society, but the Etruscans spoke a non- Indo- European language. By 500 BCE the Latin- speaking Romans had thrown off the Etruscan yoke, and though the Etruscans continued to exert a strong influence over them, it was the Roman language, and Roman identity, that came to dominate their fused societies.[</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For a time Oscan, the language of the Sabines, was spoken more widely than Latin, but by 250 BCE the Romans had conquered most of mainland Italy and Latin had smothered its sisters. In the next century they took northern Italy from the Celts, and after that they turned their attention to Greece. The Romans were in such awe of Greek learning, however, that the Greek language was spared the fate of Latin’s other victims. In the last decades before the Common Era, the Roman poet Horace would write: Graecia capta ferum victorem cepit… (Captive Greece captured her savage conqueror…).</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In fact Vercingetorix may have had his posthumous revenge. Though the conquered cities of Gaul embraced Latin as their language of administration, Gaulish survived in the countryside, and it left its imprint in French.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Proto- Germanic stayed more or less quietly in its heartland until about the third century CE, when it split three ways– into northern, western and eastern branches. The northern group comprises all the modern descendants of Old Norse, the language of the Vikings and of the Poetic Edda: Norwegian, Swedish, Danish, Elfdalian, Icelandic and Faroese. Their western relatives include German, Dutch, Frisian and English, while the only member of the eastern group for which we have textual evidence is extinct Gothic.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In fact Germanic’s only significant territorial gain after the fall of Rome was England.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In the eighth century CE, another wave of Germanic- speaking migrants started to arrive in England: the Vikings. But the Vikings, though they donated some words to English and tweaked its grammar, left a relatively light linguistic imprint.</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The next language to invade Britain, in the eleventh century CE, was another Romance language: Norman French. The Normans were only half a dozen generations removed from their Viking roots and relatively recent converts to French themselves</p>
+<p><strong>5. Lark Rising: Celtic, Germanic, Italic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>This branch, the largest in terms of both number of speakers and geographical range, comprises the Indic and Iranic languages as well as the Nuristani languages of the Hindu Kush. Today they are spoken by close to a billion people across South and South West Asia.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Indo- Iranian languages are very different from Tocharian, the other eastern branch of the family.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>But the Aryan chapter of the Indo- European story is arguably the most politicised and contentious in the twenty- first century, and while some are satisfied that a solution is at hand, others say that nothing has been settled at all.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Persepolis was the ceremonial capital founded by Darius the Great in the sixth century BCE, and because of its remote location in Iran’s Zagros Mountains it was known as the safest place in the Persian Empire to store art, archives and gold. Alexander of Macedon scuppered that reputation in 330 BCE, when he sacked and plundered the city and then set fire to it, destroying its many treasures and leaving it in ruins.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Brahmi was deciphered in 1837, and from then on scholars could read and translate Sanskrit, the language of the Vedas.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>For a thousand years Sanskrit dominated India and the parts of South East Asia that it reached through maritime trade. Later it spread even further afield, carried with Buddhism to the Tibetan Plateau, the Tarim Basin and China.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Zoroastrianism was the religion of Persia before the Muslim conquest of the seventh century CE, and as the first truly monotheistic creed it had a profound influence on the Abrahamic religions.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>By far the most important innovation in this hardbitten new world was the chariot: a two- wheeled vehicle consisting of a draft pole, two spoked wheels connected by an axle, and a platform. In its simplest form it was pulled by a pair of horses and held two people standing. This was the vehicle that now drew the Bronze Age through the steppe like a curtain.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Almost every one of the estimated sixty million domesticated horses presently roaming the planet can trace its origins back to those reared in the rainshadow of the Urals at around that date.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Sintashta are thought to have invented the chariot at around the date that Proto- Indo- Iranian was spoken, four thousand years ago. Sanskrit and Avestan have the same word for a ‘chariot’ (ratha) that is derived from the Proto- Indo- European word for ‘wheel’, *roteh2. The Vedas and the Avesta share a reverence for chariots (‘ Thought was her chariot and the sky was its canopy,’ says the Rig Veda) and for the carpenters who built them. Both sets of scriptures are peppered with such expressions as ‘carpenters of words’ or ‘to carpenter a song of praise’.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The picture was taken in 1986, at the Serra Pelada gold mine in Brazil. (‘ Once they have touched gold,’ the photographer, Sebastião Salgado, mused years later, ‘nobody ever comes back.’[ 9]) It’s this image that comes to my mind when I think about the Kargaly mines in the Urals where, between three and four thousand years ago, men laboured to extract not gold but copper.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Gradually Iranic- and Indic- speakers lost contact with each other and their languages became mutually unintelligible, but both retained traces of their cohabitation with the people of Gonur.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>No serious scholar denies that there was a migration into India at this time, but the question that has not been resolved, to everyone’s satisfaction, is whether those migrants brought an early form of Sanskrit and the beliefs that shaped the Vedas.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>At different times in different places, the Indo- European story has been beaten like warm copper to fit a political mould. It happened when British imperialists wanted to justify their colonisation of India (they were simply retracing Aryan steps). It happened when the Nazis needed a precedent for Lebensraum (they were merely reclaiming their Aryan birthright). Today, the story is still being beaten out of shape in Europe (and America), but the beating is most energetic on the subcontinent, where Out- of- India has become dogma for many Hindu nationalists.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The only hope of settling the debate definitively is for someone to decipher the Harappan script. This has obstinately resisted all efforts to crack it for a century, not least because no Harappan equivalent of the Rosetta Stone has been unearthed– no bilingual document that encodes their language and another known language that would allow a comparison of the two.[</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Among the oldest songs that Indo- European poets sang, mythologists tell us, is one about a smith who makes a pact with a devil. Having swapped his soul for the power to weld any materials together, the smith cunningly welds the devil to an immovable object. The Brothers Grimm collected variations on this theme in rural Germany in the nineteenth century. It is the kernel of Faust, a story reworked by Marlowe, Goethe and Mann.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Writing is often described as a miracle, and it certainly made many things possible. If you think about it, however, the real miracle was that a story about a smith and a devil was handed down, more or less faithfully, for thousands of years before it was scored into a durable material. By repeating the old familiar stories, with variations, the poets stitched the community together across generations and across continents.</p>
+<p><strong>6. The Wandering Horse: Indo-Iranian</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Baltic languages are spoken today in Lithuania and Latvia, while the dominant languages in neighbouring Estonia and Finland belong to the Uralic family.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>‘The Baltic area is exceptional among the lands inhabited by people of Indo- European origin in that the language and folklore have survived in a remarkably pure state…’</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>And it’s still often said, both inside and outside academia, that Lithuanian is the living Indo- European language that most closely resembles that long- dead ancestor.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In fact, Lithuanian adheres strictly to the rule that there is no such thing as a pure language. Its peculiar mix of archaisms and innovations reflects the periods of calm that it has known, as well as the periods of upheaval, and the other languages that it has brushed with along the way.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Events triggered by the fall of the Western Roman Empire caused Slavic to barrel away from its more conservative sister, but Baltic didn’t stay the same, and the linguistic legacy of that rapid divergence masked the long period of stability that preceded it.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Of the features that Balto- Slavic and Indo- Iranian share, the ones that linguists consider most revealing in terms of reconstructing the two branches’ past are satemisation and another sound change called the ‘ruki rule’.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>the fifth century the Roman Empire had fallen in the West, and Europe had entered a period of turmoil which German- speakers call the Völkerwanderung (wandering of peoples).</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Slavic spun away from Baltic and simultaneously diverged three ways, forming western (including Polish and Czech), southern (such as Serbo- Croatian and Bulgarian) and eastern (Ukrainian, Russian and Belarusian) sub- branches.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The patriarch selected two brothers, Constantine and Michael, for the mission to enlighten Slavs in what are now the Czech Republic and Slovakia.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The problem they faced was that the Greek and Roman alphabets were not well suited to Slavic, meaning that they failed to capture some sounds while including others that Slavic didn’t use. Constantine, the younger and more intellectual of the brothers, set about adapting the Greek alphabet so that he could more accurately transcribe the Slavic dialect that he and Michael had grown up with.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The brothers are better known as Saints Cyril and Methodius, and the alphabet that Constantine devised would evolve into Cyrillic.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Starting in the Middle Ages, when Franks took Slavs captive at the borders of the Holy Roman Empire, the Slav name– sclavus in the official language of that empire, Latin– became associated with servitude.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Medieval Novgorod was known for its art, a reputation it maintained after coming under Muscovite rule in the fifteenth century. But it was that change of regime that ushered in a new East Slavic dialect, a forerunner of Modern Russian, and caused Old Novgorod to fall into disuse. At about the same time, Balts and Finns finally took up writing.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Vikings, or Varangians as they were known in the east (probably from the Old Norse word varing, meaning ‘ally’), would have spoken Old Norse to begin with, but like Viking invaders everywhere they took up the language of the people they conquered.[</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>These formidable mercenaries in their clanking chainmail were among the chief enslavers of Slavs, yet they embraced the local Slavic tongue so quickly– within a couple of generations– that they barely had time to leave their mark in it. Their arrival in the east is nevertheless immortalised in the name ‘Russia’, since they were known in Novgorod as Rus</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>In time the Varangians set up trading posts further south, notably at Smolensk and Kyiv. At the Dnieper Rapids they hauled their flat- bottomed boats out of the river and rolled them over logs until it was safe to put them back in the water. Influences flowed upstream too, from Constantinople, and in 988 CE a prince of Varangian heritage named Vladímir converted to Orthodox Christianity.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The religion spread, and over the next few centuries Rus came to refer to all Orthodox Eastern Slavs. Only later did the name become attached to a geographical space, and later still was that space divided into Russia, Belarus and Ukraine.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The royal union ushered in four centuries of shared Polish– Lithuanian history, the last two of which saw the two countries form a single state. Balts and Slavs were united again, as they had been four millennia earlier, but not for long. Austria, Russia and Prussia divided the state up between them, and by 1800 the Polish– Lithuanian Commonwealth had ceased to exist.</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>(Tolkien referred to Esperanto and other constructed languages as ‘dead, far deader than ancient unused languages, because their authors never invented any Esperanto legends’.[</p>
+<p><strong>7. Northern Idyll: Baltic and Slavic</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Homer’s inspiration, the models for Achilles and Agamemnon, belonged to the Mycenaean civilisation which arose around 1700 BCE and reached the peak of its splendour four hundred years later. These were the Greeks who came bearing gifts, the ones who won the Trojan War, but not long after that triumph they vanished from the historical scene– victims, it’s thought, of the same wave of calamity that claimed the Hittites and brought the Bronze Age to a close. Greece was plunged into its Dark Ages, a period of chaos during which almost no art was created, but generations of preliterate poets nevertheless kept the stories alive in the way they always had, by word of mouth.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Eventually a new civilisation arose in Greece, one that had borrowed an alphabet from the speakers of a Semitic language.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Before the Mycenaeans, the Minoans– the people named for the mythological King Minos, who inhabited the island of Crete– had used a script known as Linear A, which in turn grew out of older, hieroglyphic systems.[</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Mycenaean system, known as Linear B, was a syllabary, meaning that each of its symbols represented a syllable rather than a speech sound as in an alphabet. Linear B spread from Crete to the rest of the Greek- speaking world.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Minoans and the Mycenaeans were related to each other, as were their scripts, but the tongues they spoke were probably not. The language of Achilles came from far beyond the wine- dark sea.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>How did Greek get to Greece? The language itself nudges us towards an answer. Greek is generally considered to belong to a ‘Balkan’ sub- group of Indo- European languages that also includes Albanian, Armenian and Phrygian.[</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The Mycenaeans were related to the Minoans in that both were descended from the first farmers to cross the Aegean from Anatolia, over eight thousand years ago. But they differed in one important respect: the Mycenaeans could also claim heritage in the steppe. They, alone of the two, were the products of interbreeding between farmers and nomadic migrants from the north.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>This is one of the reasons why scholars are now more confident that the Minoans spoke a non- Indo- European language: King Minos’ subjects were not related to the steppe people who likely brought Greek to Greece.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>As we saw in Chapter Five, the Corded Ware immigrants traversed Europe in a few generations and drove an almost complete replacement of the gene pool. They suppressed the indigenous population, likely by force, and kidnapped local women. The migration into Greece could hardly have been more different. It was gradual, probably not discernible within a single or even several generations. The steppe migrants blended thoroughly with the local farming populations, and there is no sense that they imposed themselves as an elite.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Greek is remarkable among Indo- European languages in that it has remained a single language for the more than three thousand years of its recorded existence (compare its contemporary Sanskrit, which engendered many daughters).</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>What’s clear is that two steppe innovations– an Indo- European language and the formidable Bronze Age war machine– collided in the Mycenaeans, and that the collision would shape European culture to this day.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Phrygian probably split from Greek in the Balkans, when the band of migrants whose descendants would found Gordion struck out for the Bosporus.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Armenian men are, in the words of Iosif Lazaridis, a geneticist in David Reich’s group at Harvard, ‘literally the last male- line descendants of the Yamnaya people’.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>The genetic transformation of the Caucasus between 2500 and 2000 BCE might have brought an Indo- European language into Armenia.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Armenia was the first country to adopt Christianity as its state religion, in 301 CE,</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Albanian, like Basque, has to some extent been protected by its mountain situation. It likely once had relatives, in its branch, that vanished during the many reconfigurations of Europe’s linguistic landscape over the last five thousand years. Albanian, alone of those siblings, resisted. It withstood the Roman Empire, the arrival of the Goths (who left it a word for ‘trousers’, tirq) and that of the Slavs who followed the Goths south. If you look at a linguistic map of the Balkans today, you’ll see that Albanian is surrounded by a sea of Slavic languages– Bulgarian and Serbo- Croatian among them– except at its southern frontier where it comes up against Greek.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>History certainly left its mark in Albanian. It borrowed vocabulary from Ancient Greek, Latin, Slavic, Turkish, Romani and Italian, as well as from its direct neighbours in the Balkans. It has been estimated that, today, originally Albanian words comprise only ten per cent of the Albanian lexicon.[</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Are Albanian and Basque fighting a losing battle, or adapting to survive? Perhaps the best way to describe them, though their situations differ in important ways, is as holding up remarkably well two thousand years, or more, into an unrelenting siege.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Archaeology has long provided a counterweight to the testimony of writers from the classical period, but the ability to read ancient DNA, and to reconstruct extinct languages, has put those writers to the test like never before. In general, they are turning out to be reliable guides– sometimes more reliable than they have been given credit for.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>If the Ahhiyawans really were the Greeks, and if Wilusa really was Troy, then the Hittite archives record that Hittites and Greeks fought several wars over that city in the next two centuries. Any of those wars, or all of them, could have inspired The Iliad.</p>
+<p><strong>8. They Came From Steep Wilusa: Albanian, Armenian, Greek</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It would be an understatement to say that Russia’s war on Ukraine has had a detrimental effect on research into the Indo- European languages, whose cradle many scholars believe lies between the two countries.</p>
+<p><strong>Conclusion: Shibboleth</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Some things have been established beyond much doubt. The people who spoke the parent of all modern Indo- European languages carried a blend of ancestries that came together within an international trade network. They were nomads, migrants, who spread that language wherever they went. There was nothing inherently successful about their language. If they managed to impose it on the populations they encountered, it was because it enshrined a suite of values, myths and conventions that allowed them to expand and adapt. They thrived, and others wished to emulate them. Many of the offspring of that first Indo- European language died. The ones that survived were those whose speakers proved adaptable in their turn. They did not stay the same, nor did their languages. That was the secret of their success.</p>
+<p><strong>Conclusion: Shibboleth</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>It is true that there are more and more varieties of English, says Australian linguist Nicholas Evans, but it’s unlikely to go the way of Latin, which exploded in a starburst we call Romance. Few in the late Roman Empire could read or write, and ordinary people living at opposite ends of that empire were not in direct contact with each other. The centrifugal forces pulling their vernaculars apart had no centripetal force to counteract them. Thanks to television, the internet and social media, the speakers of different English vernaculars are exposed to each other’s speech, and to a standard written form of the language.</p>
+<p><strong>Conclusion: Shibboleth</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Europe has promoted monolingualism ever since it embraced the philosophy of the nation- state in the eighteenth century, and from that time on languages and dialects other than the national ones were repressed. Before that, however, Europe was as multilingual as the rest of the world, and as our species for most of its past.</p>
+<p><strong>Conclusion: Shibboleth</strong></p>
+</blockquote>
+<hr>
+<blockquote class="blockquote">
+<p>Language is becoming a battleground in the identity wars, and preserving our linguistic ‘purity’ a justification used by those who want to raise walls. Unfortunately for them, the most successful language the world ever knew was a hybrid trafficked by migrants. It changed as it went, and when it stopped changing, it died.</p>
+<p><strong>Conclusion: Shibboleth</strong></p>
+</blockquote>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

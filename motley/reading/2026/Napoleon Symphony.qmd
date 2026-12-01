@@ -1,0 +1,6 @@
+---
+title: "Napoleon Symphony"
+author: Anthony Burgess
+date: 2026-10-11
+Rating: 5 / 10
+---

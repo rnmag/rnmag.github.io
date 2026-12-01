@@ -1,0 +1,486 @@
+---
+title: "The Proof in the Code"
+author: Kevin Hartnett
+date: 2026-10-30
+Rating: 9 / 10
+---
+
+## Highlights
+
+> The truths Leo de Moura initially sought to establish had to do with pieces of software: he was looking for guarantees that programs like Microsoft Word or Windows did not contain programming bugs or security vulnerabilities, and that they always behaved the way they were intended to.
+>
+> **Introduction** (Page 6)
+
+---
+
+> De Moura started building the program called Lean in 2013; despite its effectiveness, however, few people used Lean to verify the correctness of software code. Yet even as the program struggled to gain traction among software engineers, a very different community of users recognized its potential and began to adopt it with almost messianic zeal.
+>
+> **Introduction** (Page 6)
+
+---
+
+> Professional mathematicians were far from the users de Moura had in mind for Lean.
+>
+> **Introduction** (Page 6)
+
+---
+
+> Typically a journal will ask two or three mathematicians to review a proof, but the Annals assigned twelve to Hales’s—a clear indication that they viewed the task as formidable.
+>
+> **Part I: Visionaries** (Page 18)
+
+---
+
+> But by 2002 Hales found himself in a unique situation. He had poured years of his life into a novel and complex proof of an important problem that he was almost entirely sure was correct. Yet the mathematical community had been unable to validate his result. Year after year he received the same dreary update from the editors of the Annals. He was caught in seemingly inescapable purgatory.
+>
+> **Part I: Visionaries** (Page 24)
+
+---
+
+> While Hales was in the early years of Flyspeck, a software engineer across the country at Microsoft Research was starting down his own consequential path, one that would lead him to create a computer program that would normalize the idea of computer-verified mathematics—and forever change the field.
+>
+> **Part I: Visionaries** (Page 27)
+
+---
+
+> As a graduate student, de Moura was drawn to the area of computer science called model checking, which provides a way of preemptively catching software bugs and, in some cases, even guaranteeing that bugs don’t exist. This possibility of guaranteed correctness appealed to de Moura’s preference for objectivity.
+>
+> **Part I: Visionaries** (Page 30)
+
+---
+
+> Even in math, seemingly as objective a pursuit as exists, taste determines what kinds of problems are considered important to solve. Mathematicians might talk about the proof of a new theorem as beautiful without being able to define, exactly, what beautiful means. In model checking, by contrast, progress is measured by speed.
+>
+> **Part I: Visionaries** (Page 30)
+
+---
+
+> At forty years old, de Moura had already created two world-class ATPs: Yices and Z3. He could have continued improving them—and in subsequent years, other researchers would, such that for years to come, both Yices and Z3 regularly won theorem prover competitions. But as de Moura assessed Z3, he fixated on its intrinsic limitations, just as he had with Yices. Again he knew that addressing them meant starting over, not merely tinkering with what he had already built.
+>
+> **Part I: Visionaries** (Page 36)
+
+---
+
+> In the seventeenth century, the philosopher and mathematician Gottfried Leibniz proposed a universal symbolic language that he believed was capable of expressing any rational thought. He called this language his characteristica universalis, or “universal characteristic,” and augmented it with two features that would recur in later centuries as essential ingredients in any effort to automate the search for logical truths. The first was his ars combinatoria, or “art of combinatorics,” which described how to combine atomic units of thought, as expressed in the characteristica universalis, into complex ideas. The second was a method for validating whether the complex ideas expressed through this process were true. Leibniz viewed this verification tool, his calculus ratiocinator, or “reasoning calculator,” as a mechanical way of confirming whether the rules of the ars combinatoria had been applied correctly. Leibniz dreamed that his work would be a pacifying force. Whenever two rational people disagreed, instead of fighting, they could formalize their arguments using the characteristica universalis and ars combinatoria and see whose case compiled in the end, as determined by the authority of the calculus ratiocinator.
+>
+> **Part I: Visionaries** (Page 39)
+
+---
+
+> In the first decades of the twentieth century, the mathematicians Ernst Zermelo and Abraham Fraenkel began creating a formal system that could express all of mathematics in terms of the simplest possible objects: sets.
+>
+> **Part I: Visionaries** (Page 42)
+
+---
+
+> Sets provided Zermelo and Fraenkel with a symbolic language for expressing mathematical objects. They also needed a set of rules—an ars combinatoria—for how objects expressed as sets could be manipulated. They defined nine rules, or axioms, specifying the permissible ways of operating with sets.
+>
+> **Part I: Visionaries** (Page 43)
+
+---
+
+> Unlike set theory, which has only one kind of object (sets), type theory has different categories of objects, each of which is called a type—a type for natural numbers, a type for real numbers, and different types for different kinds of functions. Each type comes with a definition of which kinds of objects can belong to that type. For example, a type for even numbers might have the rule that only numbers divisible by 2 belong. Type theory also includes rules for how types can be combined with other types.
+>
+> **Part I: Visionaries** (Page 43)
+
+---
+
+> Type theory came in two flavors. In a version known as simple type theory, types can only be defined in coarse terms, such as integers and matrices. In the second version of type theory, types can be defined by a subtler range of attributes: instead of a type for integers, you can have a type for integers greater than some specific value. Instead of a type for matrices, you can have a type for matrices defined by—or dependent on—a trait called their rank, which captures the number of rows and columns in the matrix. This form of type theory is called dependent type theory, as specific types depend on more refined attributes.
+>
+> **Part I: Visionaries** (Page 52)
+
+---
+
+> In practice, this means computer science and mathematics have different standards for settling questions. For example, mathematicians often try to answer questions like “Prove that every even number greater than 2 can be written as the sum of two prime numbers.” Called the Goldbach conjecture, this question is one of the most famous open problems in mathematics. From a constructivist point of view, the only way to answer the question would be to construct specific examples that prove or disprove it.
+>
+> **Part I: Visionaries** (Page 63)
+
+---
+
+> Mathematics, however, takes the classical point of view. Mathematicians typically argue via proof, without ever constructing explicit examples, that certain objects must exist, and they consider those truths to be established whether or not the examples have been discovered.
+>
+> **Part I: Visionaries** (Page 63)
+
+---
+
+> This style of argument—important for classical mathematics—is enabled by an axiom called the law of the excluded middle. It posits that all statements in mathematics are either true or false, regardless of whether you know which. This binary allows mathematicians to start proofs with statements like “Assume the Riemann hypothesis is true,” and follow the logical consequences. In computer science and constructivist mathematics, statements can only be considered true or false once they have been explicitly proved as such. In the meantime, they’re allowed to remain in an undetermined middle state. One consequence of this approach is that you can’t reason about objects until you’re able to compute them.
+>
+> **Part I: Visionaries** (Page 64)
+
+---
+
+> De Moura had a working version of Lean by late 2013. As Avigad had hoped, it was based on dependent type theory and equipped with the law of the excluded middle and function extensionality. It also embodied de Moura’s vision for a minimalistic kernel that would be easy for outside programs to re-create. He named this first version Lean 0.1, considering it a prototype, not a full-fledged release—a learning vehicle more than anything else.
+>
+> **Part I: Visionaries** (Page 65)
+
+---
+
+> Under the subject line “Euclid vindicated,” he wrote, “Attached is a proof that there are arbitrarily large prime numbers. Lean accepts it, so it must be true.” It marked the first significant proof written in Lean.
+>
+> **Part I: Visionaries** (Page 66)
+
+---
+
+> In addition to supporting inductive types and basic tactics, Lean 2 had a more approachable user interface.
+>
+> **Part I: Visionaries** (Page 67)
+
+---
+
+> If a new Lean user wanted to start a proof by drawing on the properties of prime numbers or groups, someone would need to first explain to Lean what those concepts were—filling the nearly bare shelves of Lean’s math library, one basic concept at a time. In the beginning, that someone was Avigad, because there wasn’t anyone else.
+>
+> **Part II: Early Adopters** (Page 74)
+
+---
+
+> Overall, de Moura increasingly felt that he was on borrowed time at Microsoft. He was keenly aware that after several years of work, Lean had few in-house users and wasn’t contributing to the company’s bottom line.
+>
+> **Part II: Early Adopters** (Page 84)
+
+---
+
+> He was scheduled to teach an introduction to proof class that fall, as he had several times over the last decade, and needed to prepare. He enjoyed teaching the class. It was exciting to introduce a fresh cohort of Imperial College undergraduates to an entirely new way of thinking. Yet it was also frustrating. Most of his students only had experience solving problems through calculations. Proofs were entirely different.
+>
+> **Part II: Early Adopters** (Page 108)
+
+---
+
+> The first question on his first problem set began: “Let x be a real number. True or false: If x2 − 3x + 2 = 0, then x = 1.” It was always the first question Buzzard posed to students because, in his experience, it was a way to identify the students who had a chance of passing. The answer: the statement is obviously false, because x can also be 2. If the students couldn’t solve that, good luck.
+>
+> **Part II: Early Adopters** (Page 109)
+
+---
+
+> In the mind of any professional mathematician, the meaning of that question was obvious. Of course, it meant Was the statement true for all possible values of x? To an eighteen-year-old college student just beginning their higher math education, however, it was perfectly ambiguous. Lean’s answer to the question as stated was “It depends on x,” and this answer clearly has merits.
+>
+> **Part II: Early Adopters** (Page 109)
+
+---
+
+> This, to Buzzard, was firsthand evidence that mathematicians should be working in Lean. He had taught the proof course half a dozen times and would have said he had nothing left to learn about it, let alone about the easiest problem he assigned to students all semester. Yet there was Lean, right off the bat, pointing out that the question was poorly phrased and missing information—imprecise, like all those academic papers that had frustrated him so much.
+>
+> **Part II: Early Adopters** (Page 109)
+
+---
+
+> While Buzzard was formalizing one early problem, Lean asked him to prove that 2 is not equal to 1. It’s a statement so clearly true that human beings, in normal conversation, wouldn’t waste a moment justifying it. But Lean wasn’t going to take it on faith that it was true; it needed to see proof of the inequality.
+>
+> **Part II: Early Adopters** (Page 110)
+
+---
+
+> Once he had his Lean club, Buzzard needed to give it a purpose. He was a natural marketer with a knack for framing his initiatives in a way that made them easy to understand and motivational. Formalizing his problem sets had made him realize just how sparse Lean’s math library was. He eventually wanted to do research math in Lean, but new math builds on old math, and he knew he would not get far until Lean had access to the basics. With that in mind, he had his purpose: the Lean club’s task would be to formalize all the content in an undergraduate math education.
+>
+> **Part II: Early Adopters** (Page 112)
+
+---
+
+> Though the formalization of undergraduate math was necessary to make Lean useful for research, Buzzard knew the Xena Project was not going to convince his mathematician peers to try the program. If anything, the idea that Lean had been exposed to less math than a second-year undergraduate would only reinforce his colleagues’ presumptions about the irrelevance of ITPs.
+>
+> **Part II: Early Adopters** (Page 113)
+
+---
+
+> While his undergraduates piled up basic definitions, he wanted to make a splash—to formalize a showy algebraic object whose presence in Mathlib would make professional mathematicians sit up and take notice.
+>
+> **Part II: Early Adopters** (Page 114)
+
+---
+
+> If Buzzard could define perfectoid spaces in Lean, he thought, it would be impossible to deny that the program could handle anything modern mathematicians wanted to do. But defining perfectoid spaces in Lean was like building a skyscraper on the moon.
+>
+> **Part II: Early Adopters** (Page 115)
+
+---
+
+> It’s hard to define exactly what fashionable mathematics is, but mathematicians generally know it when they see it. Fashionable math is research in areas that, by some informal consensus, have the potential to yield deep, exciting results. It’s research in live areas with many important open questions, the likes of which people win prestigious prizes for answering.
+>
+> **Part II: Early Adopters** (Page 119)
+
+---
+
+> By early 2018, it also became clear that it wasn’t possible to cleanly separate Mathlib from Lean’s core library. Carneiro had a lot of ideas about how he wanted to organize Mathlib, but these ideas had to be reconciled with the way corelib was structured, and often they were in tension. Carneiro would lobby de Moura to change something about corelib, and de Moura would resist. Carneiro kept at it, arguing with de Moura over GitHub or Zulip. It seemed to de Moura that Carneiro had both infinite patience for answering people’s questions about Lean and infinite energy for arguing with him about how the program should be built. The exchanges seemed preposterous to de Moura. He was an accomplished researcher who had led several highly successful software development projects. In his mind, Carneiro and the others making demands about Lean had never built anything. They had no idea how much anguish it caused him to build and maintain Lean, or how hard it was to get a complex open-source software program off the ground at all. As he saw it, they preferred to lob complaints and advance fanciful ideas.
+>
+> **Part II: Early Adopters** (Page 134)
+
+---
+
+> De Moura had made a change in Lean 3 to speed up algebraic reasoning, but this inadvertently broke a small portion of existing code. After Mario Carneiro and Johannes Hölzl flagged the issue on GitHub, a tense exchange followed. Carneiro challenged the fix proposed by de Moura, but de Moura replied firmly that it wasn’t open for discussion. Jeremy Avigad watched anxiously, recognizing precisely the escalation he’d hoped to avoid. Alarmed, Avigad privately apologized over email to de Moura, who responded wearily, frustrated that these internal disputes were draining his energy from Lean’s development. De Moura ended one email to Avigad by characterizing Carneiro and the others bluntly: “From my point of view, they are a bunch of entitled brats.”
+>
+> **Part II: Early Adopters** (Page 136)
+
+---
+
+> “I wonder why Lean 4 is made private?” A few minutes later, de Moura replied to explain, “I want to work in peace.”
+>
+> **Part II: Early Adopters** (Page 137)
+
+---
+
+> The group addressed the bottleneck in January 2019 at a conference in Amsterdam called Lean Together. It was a milestone event for the Lean community—the first time it had gathered in one place in self-conscious identification with the software de Moura had created. More than sixty mathematicians and computer scientists attended, watching live demos, including one by Carneiro in which he showed how to formalize the definition of a derivative.
+>
+> **Part II: Early Adopters** (Page 143)
+
+---
+
+> De Moura had equipped Lean with a feature that allowed users to type “sorry” in the middle of a proof to notate work left undone, as an implicit promise to return later to complete it. This allowed Lean users to proceed with writing a formal proof even if all the antecedent details hadn’t been filled in yet.
+>
+> **Part II: Early Adopters** (Page 144)
+
+---
+
+> Finally, both sides accepted that, for now at least, their dreams couldn’t grow together. On April 9, 2019, a month before the completion of the perfectoid spaces work, and with de Moura’s blessing, Simon Hudon made the first GitHub commit to the Lean 3 community fork. The mathematicians now had their own version of Lean—free to shape as they saw fit, without de Moura’s oversight. And de Moura, at last, was free to focus on Lean 4.
+>
+> **Part II: Early Adopters** (Page 147)
+
+---
+
+> De Moura had always imagined Lean would revolutionize bug finding at Microsoft. Instead, it had found its first home among an eclectic group of eager mathematicians. The change would take de Moura some time to get used to.
+>
+> **Part II: Early Adopters** (Page 148)
+
+---
+
+> The Lean 3 fork provided both sides with breathing room. The mathematicians could onboard new users, grow the community, and build out Mathlib, while de Moura could retreat into the quiet of his office and pursue his vision for Lean 4, which he hoped would become the definitive version of the program.
+>
+> **Part II: Early Adopters** (Page 148)
+
+---
+
+> De Moura’s solution to both issues was to rewrite all the core components of Lean—the type checker (which verifies logical correctness), the parser (which interprets user-written code), and the compiler (which translates code into executable instructions)—directly in Lean-the-language itself. This is what computer scientists refer to as self-hosting or bootstrapping, and it would mean Lean-the-program would be the most significant application of Lean-the-programming-language, essentially allowing the system to evolve organically from within. It was an elegant idea, but also a daunting challenge.
+>
+> **Part II: Early Adopters** (Page 152)
+
+---
+
+> De Moura left unspoken a quote from George R. R. Martin, author of the Game of Thrones series, which he had appended to the bottom of a slide: “You can’t please everybody, so you’ve got to please yourself.”
+>
+> **Part II: Early Adopters** (Page 163)
+
+---
+
+> By then, de Moura had accepted that mathematicians were going to be core users of Lean, although he was still bitter about how their enthusiasm—often expressed in thoughtless ways, as he perceived it—impeded his plans. His dream and the Mathlib community’s dreams were still at odds with each other in his mind.
+>
+> **Part II: Early Adopters** (Page 164)
+
+---
+
+> When a proof is coming together, it’s like trying to hold on to sand. But when the logic fully coheres, the sand cures into a brick, which becomes easier to carry around.
+>
+> **Part III: Influencers** (Page 170)
+
+---
+
+> Scholze could have written a much shorter email, and Buzzard still would have hurried to say yes. Verifying the correctness of a proof that the world’s most acclaimed mathematician regarded as his “most important theorem to date” in Lean would be nothing short of a coup for this new way of doing math that Buzzard had been advocating for the last three years.
+>
+> **Part III: Influencers** (Page 171)
+
+---
+
+> If Scholze’s proof could be formalized in Lean, it would be an unequivocal demonstration that there was nothing in math the program couldn’t handle.
+>
+> **Part III: Influencers** (Page 172)
+
+---
+
+> Commelin asked Scholze to publicly affirm that formalizing his proof was important for mathematics, essentially lending his reputation to the Lean project rather than merely asking for a favor. Scholze readily obliged.
+>
+> **Part III: Influencers** (Page 174)
+
+---
+
+> is faithful to the definition of an object as mathematicians conventionally understand it? In many ways, coming up with the right definition for an object is the whole game in math. When mathematicians define new objects or new frameworks and abstractions, they are equipping the field with new tools and perspectives.
+>
+> **Part III: Influencers** (Page 178)
+
+---
+
+> Scholze worried that if the definitions were wrong in Lean, but no one could tell, Lean might verify the proof as correct even when it wasn’t. Scholze summed up this epistemological conundrum on August 16, 2022, when he wrote to Commelin on the Zulip chat, “I’m just currently feeling that mathematics remains a human activity, because if I were to truly check that the computer did the right thing, I would have to unravel the whole proof in my head and check that it really adds up.”
+>
+> **Part III: Influencers** (Page 178)
+
+---
+
+> Lean could verify proofs, but it couldn’t check definitions, because logically speaking, definitions aren’t right or wrong—they are what you say they are.
+>
+> **Part III: Influencers** (Page 179)
+
+---
+
+> To Scholze’s comment about how math remained a fundamentally human undertaking, Commelin responded, “I very much agree that mathematics is a human activity. But I also think that using a computer is a human activity.”
+>
+> **Part III: Influencers** (Page 180)
+
+---
+
+> Scholze detailed how the project had required him to address imprecisions in his work that he had previously overlooked. He noted in his celebratory blog post that through the process of helping Commelin explain the proof to Lean, Scholze himself had learned what made the proof work.
+>
+> **Part III: Influencers** (Page 181)
+
+---
+
+> The formal math community tracks a performance metric called the de Bruijn factor—after its inventor, the Dutch mathematician Nicolaas Govert de Bruijn—which is the ratio of the length of the formal computer proof to the length of the human proof. The bigger the ratio, the more impractical formal verification becomes, because if it takes one thousand lines of code to express a single line of informal math, very little math will ever be formalized.
+>
+> **Part III: Influencers** (Page 181)
+
+---
+
+> The success of the first phase of the liquid tensor experiment was a breakthrough moment for Lean. It led to popular articles in top science publications, and caught the attention of Dominic Cummings, chief advisor at the time to the British prime minister Boris Johnson.
+>
+> **Part III: Influencers** (Page 182)
+
+---
+
+> The milestone made an impression on Leo de Moura. Until that point, he had viewed the mathematicians as mostly playing in Lean, having fun with their formalization projects, while he toiled away developing the core program. But the success of the liquid tensor experiment changed his perspective. For the first time, he found himself thinking: OK, these are serious people trying to do more than have fun. A Fields medalist had a real problem, and Lean (plus months of Commelin’s careful effort) had solved it. To de Moura, this was real impact.
+>
+> **Part III: Influencers** (Page 182)
+
+---
+
+> Despite appearances, verifying those five lines was a much bigger undertaking than verifying the six pages in Scholze’s lecture notes that expressed Theorem 9.4.
+>
+> **Part III: Influencers** (Page 183)
+
+---
+
+> For Kevin Buzzard, the successful completion of the liquid tensor experiment served as clear evidence that Lean could handle the most sophisticated mathematics in the world; now, the only real barrier to its growth was the conservatism of mathematicians set in their ways.
+>
+> **Part III: Influencers** (Page 187)
+
+---
+
+> The liquid tensor experiment also helped heal the lingering rift between de Moura and the mathematicians.
+>
+> **Part III: Influencers** (Page 188)
+
+---
+
+> De Moura reconciled with Mario Carneiro as well, spending hours with him discussing plans for porting Mathlib to Lean 4. Far from a distraction, Mathlib now seemed central to Lean’s future success, and Carneiro was the clear expert on its rapidly expanding contents.
+>
+> **Part III: Influencers** (Page 188)
+
+---
+
+> DeepMind, the London-based AI lab where Silver worked, had identified Go—a game that’s far more complex than chess—as a proving ground for artificial intelligence.
+>
+> **Part III: Influencers** (Page 191)
+
+---
+
+> With reinforcement learning, the system outputs an answer—in this case, a move in the game of Go—and eventually receives clear-cut feedback: a win or a loss. The more times it repeats the process, the better it gets.
+>
+> **Part III: Influencers** (Page 191)
+
+---
+
+> Was there an even better way to play the game? One that AlphaGo would never discover so long as its training remained, however loosely, tied to human styles of play? To find out, DeepMind began training a new system, equipping it with the rules of the game and nothing else. When it played its first game, it had no ability to assess one move as better than another. It played blindly, and badly. But through reinforcement learning, it quickly began to improve. It fumbled and learned, fumbled and learned.
+>
+> **Part III: Influencers** (Page 192)
+
+---
+
+> DeepMind named this new program AlphaGo Zero to reflect its training in a zero-knowledge paradigm. Everything it knew about the game of Go, beyond the rules, it had to figure out on its own. But while AlphaGo Zero had to discover basic elements of strategy that AlphaGo was fed directly, once it did, AlphaGo Zero proved to be much better than its predecessor. After three days of training in which AlphaGo Zero played games against itself and developed its own strategy from the ground up, DeepMind had AlphaGo Zero play one hundred games against AlphaGo, the system that had defeated Lee. AlphaGo Zero won them all. Its dominance suggested that AI unmoored from human inputs could access a whole new plane of Go ability.
+>
+> **Part III: Influencers** (Page 192)
+
+---
+
+> Hubert and his colleagues adapted AlphaGo Zero into a more general AI platform that they called AlphaZero, which they trained in the same zero-knowledge paradigm to play chess and shogi, a Japanese style of chess. It achieved superhuman performance in those games as well, including beating Stockfish, one of the strongest automated chess engines in the world. While Stockfish had been hand-tuned for better performance for years, DeepMind’s scaled learning methods allowed AlphaZero to eclipse it with mere hours of training. With that victory, the Alpha programs had effectively conquered the realm of board games.
+>
+> **Part III: Influencers** (Page 193)
+
+---
+
+> Lean made it possible to begin “playing” math. To do reinforcement learning, you need a game, and for thousands of years, human beings had had no such game for the field of mathematics—at least not one that computers could play. Listening to Buzzard talk, however, Hubert realized that Lean provided an environment for playing the game of math, which meant that the next Alpha project could be trained through reinforcement learning to write proofs instead of win board games.
+>
+> **Part III: Influencers** (Page 196)
+
+---
+
+> Notably, ChatGPT wasn’t developed through reinforcement learning. Instead, it was powered by a large language model (LLM) trained on virtually the entire internet to mimic patterns in human expression.
+>
+> **Part III: Influencers** (Page 196)
+
+---
+
+> The strengths and liabilities of LLMs stemmed from the way they were trained—a process very different from the one used with AlphaGo Zero. With AlphaGo Zero, the DeepMind team had deliberately shielded the program from human knowledge about how to play Go, allowing it to develop its own approach to the game. They could adopt this blank-slate method because AlphaGo Zero could generate knowledge through feedback: it would make a move, assess whether it was good or bad, and learn something about the game that it could use in future moves. Large language models, by contrast, searched for patterns in text and then created new outputs by replicating them. If AlphaGo Zero was an explorer within the limited terrain of a board game, ChatGPT was an extremely agile mimic, able to synthesize patterns across a vast range of inputs. Yet it had no built-in capacity to assess the correctness of its outputs against the objective standard of truth in the world, and no ability to learn from its mistakes at scale.
+>
+> **Part III: Influencers** (Page 197)
+
+---
+
+> Often with reinforcement learning, a system will improve for a time and then plateau. There are many theories for why this happens. Some explanations point to technical limitations within the neural networks themselves, which may struggle to represent the increasingly complex patterns required for advanced strategies. Other explanations rely on analogies to human learning—just as people get stuck in habitual behaviors that work “well enough,” an AI model may fall into learned patterns that limit its incentive to explore more effective strategies.
+>
+> **Part III: Influencers** (Page 206)
+
+---
+
+> For three weeks in the spring of 1985, Tao’s parents brought him to the United States, where he met with Julian Stanley, director of the Study of Mathematically Precocious Youth, then at Johns Hopkins University. Stanley described Tao as having the greatest mathematical ability he had ever seen. That same year Tao met the acclaimed mathematician Paul Erdős during the latter’s visit to Adelaide. A famous picture shows the grandfatherly Erdős, seventy-two at the time, reading a document in his lap while Tao, ten years old with thick black hair, looks on intently, fingers raised thoughtfully to his chin.
+>
+> **Part III: Influencers** (Page 220)
+
+---
+
+> Tao could have built a successful career without collaborating with anyone, but that’s not the way he liked to work. He viewed working with other researchers as a primary way to discover new ideas—take what you know, pair it with what I know, and see what happens. He came to believe in the power of serendipity and used it to guide his behavior, even in social situations: if he found himself reluctant to attend a party, he would make himself go because he never knew who he would meet or what he might learn.
+>
+> **Part III: Influencers** (Page 221)
+
+---
+
+> Going into the conference, Tao regarded Lean as a complicated program that would take months to learn. Buzzard convinced him to give it a try. Along with that encouragement, Tao felt a strong responsibility to lead by example—if he was going to continue promoting machine-assisted proof, he needed to start trying it himself.
+>
+> **Part III: Influencers** (Page 226)
+
+---
+
+> Yet Tao had a way forward in mind. He didn’t think AI would replace human mathematicians anytime soon, but he did consider it particularly well suited to helping solve certain types of complex mathematical problems: ones that could be broken into thousands of small, manageable subproblems—essentially the same class of problems that worked well for Polymath projects. At that scale, mathematicians could employ AI to solve large swaths of the easiest subproblems, with its results outputted as formal proofs that Lean could check, and step in to handle the most difficult remaining questions themselves. In 2024, Tao was promoting this vision to anyone who would listen, and following the PFR project, he realized that if he really believed in the work, he needed to step up and lead it himself. He also knew right away the problem he would start with.
+>
+> **Part III: Influencers** (Page 235)
+
+---
+
+> Mathematicians were not the users de Moura had initially set out to build for, but intent was almost beside the point when two of the era’s greatest—Peter Scholze and Terry Tao—had been deeply involved with projects using his software. By the end of 2024, Mathlib had grown into an indisputable achievement. What had started as a quixotic, crowdsourced effort to teach a computer an undergraduate math education was well on its way to providing a new digital foundation for the entire field.
+>
+> **Part III: Influencers** (Page 242)
+
+---
+
+> AI had been far from de Moura’s mind when he began building Lean back in 2012. Twelve years later, however, it had permeated nearly everything.
+>
+> **Part III: Influencers** (Page 242)
+
+---
+
+> De Moura had never met someone so confident and optimistic, and found himself pulled along by Altman’s vision.
+>
+> **Part III: Influencers** (Page 244)
+
+---
+
+> At Microsoft Research, de Moura felt increasing pressure to shift his own focus to building AI on top of Lean, and away from developing Lean itself. By year’s end, he had become convinced that he wouldn’t be able to fulfill his dreams in Redmond.
+>
+> **Part III: Influencers** (Page 245)
+
+---
+
+> When he considered Lean’s trajectory, Kontorovich liked to think about one of the last big transformations in how mathematicians worked: the adoption of the specialized word processing program LaTeX. It was a long process of conversion, beginning in 1978 with Donald Knuth’s creation of the typesetting language TeX, which gave mathematicians detailed but cumbersome control over mathematical formatting. In the 1980s, Leslie Lamport simplified TeX with a user-friendly layer called LaTeX, which abstracted away many tedious details—similar to the shift from command-line prompts to tactics in Lean. On its own, this simplification was not enough to get most mathematicians to switch to LaTeX. By the early 1990s, more than a decade later, many still didn’t use the program. Universal adoption only really began in the late 1990s, having started among younger mathematicians, who initiated a generational trend that rippled across the field over the coming years.
+>
+> **Part III: Influencers** (Page 253)
+
+---
+
+> Leo de Moura’s goal with Lean had always been to make it possible to build better software—software that was bug-free, secure, and provably guaranteed to do what its authors intended. Along the way, Lean had found a different purpose. By the time the Lean FRO was funded in mid-2023, de Moura was at peace with the possibility that his greatest legacy might end up being that he changed the way math was done—not how software was developed.
+>
+> **Part III: Influencers** (Page 258)
+
+---
+
+> DeepMind, which had developed auto-formalization algorithms to train AlphaProof, was also exploring new ways of applying AI and reinforcement learning to math in the wake of its IMO success. Prior to AlphaProof, most of the company’s work in math had involved neural networks rather than reinforcement learning. But AlphaProof’s success encouraged DeepMind to shift directions. The team began trying to improve AlphaProof so it could tackle unsolved research-level questions—problems like the six open Millennium Prize Problems.
+>
+> **Part III: Influencers** (Page 260)
+
+---
+
+> De Moura found humor in the unexpected way things had turned out. At his new employer, Amazon Web Services, employees were encouraged to “work backward.” That meant imagining the ideal press release for a product they wanted to build, and then going out and creating that product. De Moura laughed when he thought about what that process would have looked like for Lean. If in 2013 he had said he was going to build an interactive theorem prover that would be used by both Terry Tao and many of the biggest companies building artificial intelligence, people would have laughed at him. He probably would have laughed at himself.
+>
+> **Part III: Influencers** (Page 262)
