@@ -1,0 +1,366 @@
+---
+title: "The Worlds I See"
+author: Fei-Fei Li
+date: 2026-11-29
+Rating: 9 / 10
+---
+
+### Highlights
+
+> Architecture stretching from horizon to horizon celebrated density in scale but banality in spirit; it was a world built from circles, rectangles, and a disciplined palette of grays and browns—accented with rhythmic predictability by the bold reds of propaganda posters—coarsely woven into a distinct industrial style. The city’ s roots could still be seen, of course, in narrow streets with low rooflines, pitched and layered in shingles, surrounding open-air courtyards and verdant landscaping. Still, from a bird’s-eye view, the trend was clear. It was as if utilitarianism had been elevated to an urban art form, the austerity of its surface masking a relentless ambition still in its early stages.
+>
+> **2. Something to Chase** (Page 18)
+
+---
+
+> Two of the greatest changes of the twentieth century took place at the endpoints of my journey. While China endured a painful, century-long transformation of its culture and economy, America was the site of a different kind of revolution: a digital one. As my grandparents were swept up in the chaos of wartime displacement and my mother and father absorbed the shocks of the Cultural Revolution, a loose community of scientists and engineers in the U.S. and U.K.—from Cambridge to Boston to Northern California—were already decades into a scientific quest that would one day rank among the most profound in the history of our species.
+>
+> **3. A Narrowing Gulf** (Page 39)
+
+---
+
+> For a Chinese student raised in the schools of Chengdu, my first days at Parsippany High School were an assault on the senses. The mood was manic and unsteady, and everything around me was brighter, faster, heavier, and noisier than the world I left behind. Nothing quite registered, no matter where I looked, as if the very nature of light and sound were somehow different here.
+>
+> **3. A Narrowing Gulf** (Page 48)
+
+---
+
+> It also prefigured a bold future: after generations of rigid algorithms that attempted to exhaustively describe intelligence in terms of rules, often referred to as “symbolic AI,” the end of the 1980s and the early 1990s saw the tide beginning to turn in favor of this more natural approach. Increased attention was being paid to algorithms that solved problems by discovering patterns from examples, rather than being explicitly programmed—in other words, learning what to do rather than being told. Researchers gave it a fitting name: “machine learning.”
+>
+> **3. A Narrowing Gulf** (Page 51)
+
+---
+
+> In a 1950 paper entitled “Computing Machinery and Intelligence,” Turing succinctly contrasted “rule-based AI,” in which a complete agent capable of intelligent behavior is built from scratch, and machine learning, in which such an agent is allowed to develop on its own, asking: “Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child’s?”
+>
+> **3. A Narrowing Gulf** (Page 52)
+
+---
+
+> Rosenblatt’s perceptron was heralded as a significant step toward re-creating the rudiments of cognition in machines, and the research community explored his work eagerly. But the excitement dissipated as the perceptron’s limits came into focus, with researchers questioning the scope of problems they could solve, even theoretically, and the technology of the day limiting experimentation to only the simplest implementations.
+>
+> **3. A Narrowing Gulf** (Page 55)
+
+---
+
+> Hubel and Wiesel’s epiphany was that perception doesn’t occur in a single layer of neurons, but across many, organized in a hierarchy that begins with the recognition of superficial details and ends with complex, high-level awareness. For example, the first layers of neurons might notice fine visual features like edges oriented at certain angles, a distinct texture, or a splash of color, with each focused on a narrow region of the overall scene known as a “receptive field.” Taken on their own, these glimmers mean very little. But when passed to the next layer, they’re integrated into more complex shapes and features, covering ever-broader receptive fields, like puzzle pieces snapping together to reveal larger fragments of a picture.
+>
+> **3. A Narrowing Gulf** (Page 60)
+
+---
+
+> What truly made backpropagation profound, however, were the changes that would emerge within the network’s structure over time. As the network was exposed to more and more examples, such as a collection of photographs or audio waveforms, the connections between its neurons were reshaped by what it saw, bearing their imprints with increasing detail. Like canyon walls carved by centuries of a flowing river, the network came to represent the features it was being trained to recognize. After years of struggling, neural networks were suddenly learning at a scale never before possible, with unprecedented fidelity, heralding a true turning point.
+>
+> **3. A Narrowing Gulf** (Page 61)
+
+---
+
+> Yann LeCun, one of Hinton’s first students, famously applied it all to an impressively practical task: reading handwritten ZIP codes. In less than a decade, machine learning had progressed from a tenuous dream to a triumph in the real world.
+>
+> **3. A Narrowing Gulf** (Page 62)
+
+---
+
+> I never quite experienced college the way most Americans do. My obligations at home were the most obvious impediment, underscored by a still-guarded personality and a tendency toward solitary pursuits that made anything beyond academics difficult. There was something else, though: a sense of separation from my peers, reinforced by what remained of my language gap, any number of cultural differences, and, of course, a tremendous class divide.
+>
+> **4. Discovering the Mind** (Page 97)
+
+---
+
+> Hinton’s backpropagation technique appeared to provide the final piece of the puzzle of neural networks, and LeCun’s success in reading handwritten digits delivered an unqualified validation of the algorithm in the real world. An almost magical paradigm in engineering had arrived, in which organic, human-like perception could be engineered as deliberately as a database or file server. But trouble was brewing, yet again. As the still-fledgling field of AI would soon learn, its days of false starts and dashed hopes were not yet over.
+>
+> **4. Discovering the Mind** (Page 102)
+
+---
+
+> LeCun’s achievements notwithstanding, a divide was emerging between the theory and the practice of machine learning. Despite the obviousness of their potential, neural networks quickly ran aground when applied to just about anything beyond reading ZIP codes, and the reasons were manifold.
+>
+> **4. Discovering the Mind** (Page 103)
+
+---
+
+> Before long, a period known as an “AI winter” had set in—a long season of austerity for a now unmoored research community. Even the term “artificial intelligence” itself—seen by many as hopelessly broad, if not delusional—was downplayed in favor of narrower pursuits like decision-making, pattern recognition, and natural language processing, which attempted to understand human speech and writing.
+>
+> **4. Discovering the Mind** (Page 103)
+
+---
+
+> The Cambrian explosion, as it’s now known, was a furious reshuffling of the evolutionary order. But although it constitutes a pivotal chapter in the history of life on Earth—perhaps the most consequential of all—its precise cause is not yet a settled matter. Some imagine it was triggered by a sudden change in climate, while others have speculated about a historic shift in ocean acidity. Zoologist Andrew Parker saw something different, though, and while many biologists are skeptical about his hypothesis, it has deeply influenced my thinking about AI. It was less an exogenous force than an internal one, according to Parker, who identifies the fuse that ignited the Cambrian explosion as the emergence of a single capability: photosensitivity, or the foundation of the modern eye.
+>
+> **5. First Light** (Page 114)
+
+---
+
+> Photosensitivity was a turning point in the history of life on Earth. By simply letting the light in—to any degree, no matter how dim or formless—our evolutionary predecessors recognized, for the first time, that there was something beyond themselves.
+>
+> **5. First Light** (Page 115)
+
+---
+
+> Further complicating the picture was the simultaneous emergence of a sense of touch, which quickly fell into a complementary balance with an evolving sense of vision. Mirroring those early flickers of light sensitivity, nascent nerve endings swept across the surfaces of primitive bodies to carry tactile signals as well.
+>
+> **5. First Light** (Page 117)
+
+---
+
+> The brain, therefore, was not the product of some mysterious intellectual spark from within, but rather a reaction to an ever clearer, ever more chaotic image of the outside world, reaching inward through the senses. The ability to perceive our surroundings encouraged us to develop a mechanism for integrating, analyzing, and ultimately making sense of that perception. And vision was, by far, its most vibrant constituent.
+>
+> **5. First Light** (Page 118)
+
+---
+
+> “Isn’t it strange that our familiarity with color doesn’t seem to translate into an ability to describe it? We can really only refer to it; you might know what I mean when I say ‘blue’ or ‘red,’ but only because you’ve already seen these colors yourself. My words are merely invoking your memories; they aren’t imparting new information.”
+>
+> **5. First Light** (Page 125)
+
+---
+
+> where exactly does one draw the line between the passive act of seeing from the related but far deeper act of understanding? How often is the purely perceptive experience of sight—blobs of color given form by edges and textures—made coherent by our ability to impose meaning on those shapes, even before we’ve had time to consciously process what we see? It soon becomes clear that there’s no separating the two; to see is to understand, making the challenge every bit as intellectual as it is sensory.
+>
+> **5. First Light** (Page 129)
+
+---
+
+> An early breakthrough was the discovery of the “fusiform face area,” a cortical region in the temporal lobe, no more than a cubic centimeter in size, which appears to be tailor-made to recognize human faces. Next came the nearby “parahippocampal place area,” which plays a similar role for identifying familiar locations, like one’ s kitchen or a frequently traveled road. Another discovery was the “extrastriate body area,” which helps us perceive the physical orientation of those around us by reacting to the presence of arms, legs, and the like.
+>
+> **6. The North Star** (Page 141)
+
+---
+
+> Vision, therefore, isn’t just a question of the details of what we see. While images can be broken down and examined in the granular terms proposed by researchers like Treisman, especially in tightly controlled lab conditions, the vision we rely on to survive in a chaotic world deals in things—objects, people, and places. Indeed, from the earliest stages of processing, we perceive our surroundings not as an assemblage of colors and contours, but in terms of categories.
+>
+> **6. The North Star** (Page 142)
+
+---
+
+> The sight of a tree against the sky, for instance, is so much more than a simple pattern of green and blue. Vision works at a higher, more meaningful level, arming us with knowledge—the awareness of leaves we can imagine swaying in the breeze or holding between our fingers, or a branch with a texture and weight that we can instantly estimate, both of which differ dramatically from the untouchable atmosphere and colored light that hangs miles above.
+>
+> **6. The North Star** (Page 144)
+
+---
+
+> Again and again we were asked about the mathematical core of the machine learning algorithm we chose—a probabilistic technique called a “Bayesian network”—but not a single question about the data we trained it on. While that wasn’t unusual—data was not so subtly dismissed as an inert commodity that only mattered to the extent that algorithms required it—I began to realize that we’d underestimated something important.
+>
+> **6. The North Star** (Page 150)
+
+---
+
+> The dots began to connect before I left the campus that day. First, there was WordNet: a lexical database of almost indescribable ambition that seemed to capture the entirety of the world’s concepts, organized in a natural hierarchy of human meaning. Then there was ImageNet: an attempt to assign a single picture to each concept. Both projects seemed like responses to the yawning, mysterious space that Biederman’s number had created in my thoughts.
+>
+> **7. A Hypothesis** (Page 172)
+
+---
+
+> There was no escaping the fact that algorithms were the center of our universe in 2006, and data just wasn’t a particularly interesting topic. If machine intelligence was analogous to the biological kind, then algorithms were something like the synapses, or the intricate wiring woven throughout the brain. What could be more important than making that wiring better, faster, and more capable?
+>
+> **7. A Hypothesis** (Page 177)
+
+---
+
+> instantaneously because that’s the kind of sensory stimuli—the data, in other words—that shaped us.
+>
+> **7. A Hypothesis** (Page 177)
+
+---
+
+> A year or so after ImageNet’s release, he published a paper entitled “What Does Classifying More Than 10,000 Image Categories Tell Us?” in which he reflected on the fundamental ways image recognition was changing in the presence of ImageNet. Although a largely technical work, it had an undercurrent of philosophy that set it apart from the typical academic paper. It felt prophetic, even existential. His thesis was that ImageNet didn’t simply represent an increase in scale, but a categorical shift—what a physicist might call a “phase transition,” in which even the most basic properties of a phenomenon change. It massively broadened the range of possibilities our algorithms might face, presenting challenges that smaller data sets didn’t.
+>
+> **8. Experimentation** (Page 206)
+
+---
+
+> In games like chess, poker, or basketball, the concept of winning is simple and self-evident. Declaring a winner in a scientific competition, however, is akin to making a commitment: not merely that the entrant performs well by some measure, but that its design makes a contribution to the field at large. That it can teach us something new, insightful, and maybe even transformative. That it’s the next step toward the North Star. It’s a grand claim, and it’s essential that it be stated with confidence.
+>
+> **8. Experimentation** (Page 208)
+
+---
+
+> Our world evolved fast, and by the 2010s, most of us saw the neural network—that biologically inspired array of interconnected decision-making units arranged in a hierarchy—as a dusty artifact, encased in glass and protected by velvet ropes.
+>
+> **8. Experimentation** (Page 220)
+
+---
+
+> What was perhaps most startling about the submission was how it did what it did. Despite the decades of development and widespread interest in modern algorithms like the support vector machines that had won in the previous two years, its authors chose to bring the neural network back from the dead—and were absolutely steamrolling the competition with it. Second place wasn’t even close. The winner was dubbed AlexNet, in homage to both the technique and the project’s lead author, University of Toronto researcher Alex Krizhevsky.
+>
+> **8. Experimentation** (Page 221)
+
+---
+
+> A 10-percentage-point leap? In a single year? And from a neural network? I turned the idea over in my mind as we passed from one time zone to the next. It was like being told the land speed record had been broken by a margin of a hundred miles per hour in a Honda Civic. It just didn’t add up. Progress isn’t supposed to look like this.
+>
+> **8. Experimentation** (Page 221)
+
+---
+
+> AlexNet was an example of a convolutional neural network, or CNN. The name is derived from the graphical process of convolution, in which a series of filters are swept across an image in search of features corresponding to things the network recognizes.
+>
+> **8. Experimentation** (Page 222)
+
+---
+
+> The result is an algorithm that behaves like a retina, gazing out into the surrounding environment. Like a real eye, its outermost layer applies thousands of receptive fields to the pixels of a photograph, each tuned to a unique, tiny pattern and activating when it encounters it—a diagonal edge tilted at a certain angle, a fuzzy blend between two shades, a pattern of stripes or alternating intensities, and so on. At this level of awareness, these filters could be
+>
+> **8. Experimentation** (Page 222)
+
+---
+
+> Of course, these weren’t quite new ideas. Yann LeCun had remained astonishingly loyal to convolutional neural networks in the years since his success applying them to handwritten ZIP codes at Bell Labs. By the time AlexNet arrived, he’d spent two decades refining the algorithm and publishing his results, even in the absence of the resources necessary to realize them in full. Now, overnight, a commitment often written off as misguided seemed downright prescient. As if reincarnated, the spirit of LeCun’s own CNN, appropriately named “LeNet,” was clearly alive in AlexNet.
+>
+> **8. Experimentation** (Page 223)
+
+---
+
+> The project was helmed by the eponymous Alex Krizhevsky and his collaborator, Ilya Sutskever, both of whom were smart but young researchers still building their reputations. The third name, however, caught my attention instantly: Geoffrey E. Hinton. The same Hinton who’d made his name as an early machine learning pioneer with the development of backpropagation in the mid-1980s, the breakthrough method that made it possible to reliably train large neural networks for the first time. The Hinton who had mentored Yann LeCun when he was still a student in his lab. The Hinton who, like his protégé, had refused to give up on the study of neural networks, even when it made him a near outcast among his colleagues. AlexNet, it appeared, was no mere contest entry. It was a moment of vindication a quarter century in the making.
+>
+> **8. Experimentation** (Page 224)
+
+---
+
+> Data, it seemed, had a way of breathing fire into the system.
+>
+> **8. Experimentation** (Page 227)
+
+---
+
+> Indeed, AlexNet came alive in the presence of ImageNet, greedily absorbing its contents, thriving on its scale and diversity. All along, neural networks hadn’t needed fancier math and more exotic abstractions. They were simply waiting for a clearer picture of the world we expected them to understand.
+>
+> **8. Experimentation** (Page 227)
+
+---
+
+> The algorithm hasn’t merely “seen” these things; it’s become them. The photos we spent years chasing across the internet have shaped an entire manifold of machine awareness, primitive but potent. A single unified representation of it all.
+>
+> **8. Experimentation** (Page 232)
+
+---
+
+> There had been no mistake, no oversight, no clerical mishap. Neural networks had come back from the dead, bigger, more complex, and more powerful than ever. And ImageNet had taught them everything they needed to know, placing them within striking distance of human-level capabilities in a single attempt.
+>
+> **8. Experimentation** (Page 234)
+
+---
+
+> Over the course of decades, the field that had once boldly called itself “artificial intelligence” had fractured into a multitude of narrower disciplines, many of which downplayed their cognitive roots in favor of more mechanistic terms like “pattern recognition” and “natural language processing.”
+>
+> **9. What Lies Beyond Everything?** (Page 235)
+
+---
+
+> Suddenly, however, the AI winter was waning. Trends once relevant only to my closest peers were becoming hot topics as flexible algorithms like neural networks roared back to life, truly large-scale data sets emerged, and AlexNet demonstrated how powerful the two could be in practice. Our field appeared to be unifying, albeit under the banner of a slightly different moniker—and an increasingly popular buzz phrase—“machine learning.”
+>
+> **9. What Lies Beyond Everything?** (Page 236)
+
+---
+
+> Wolfe’s notion of the “gist” had stayed with me long after I read it, inspiring me so deeply that I dedicated much of my time at Caltech to exploring it myself. The work bore no explicit links to computer science or AI, but directly confronted the question of what, exactly, humans perceive when they glance at the real world.
+>
+> **9. What Lies Beyond Everything?** (Page 254)
+
+---
+
+> Back in the 1970s, the researcher and mathematician Anatol Holt summed up this myopia by saying that AI was a technology that can make a perfect chess move while the room is on fire. How relevant that diagnosis still felt, even now. Modern AI behaved like a kind of game-playing savant, mastering isolated tasks that lent themselves to narrow metrics like “error rate,” while failing to notice the burning embers that were falling on the board. For all our limitations, human perception is the antithesis of this. We see the world holistically, not just identifying but understanding its contents—their relationships, their meanings, their pasts, and their futures. The gist. We aren’t merely witnesses, but storytellers. It felt like it was time for algorithms to learn how to do the same.
+>
+> **9. What Lies Beyond Everything?** (Page 258)
+
+---
+
+> The job of a vision algorithm, whether the gray matter in our skulls or the silicon in our machines, is to group these pixels into ever-larger regions of a two-dimensional image, then somehow scan for patterns within them that correspond to the three-dimensional features of the real world: space, volumes, surfaces, textures, and the like. In contrast, the fundamental unit of a language like English, at least the way it’s spoken and written in everyday use, is the word. Unlike a pixel, words typically convey distinct meaning, even in isolation. And the full range of words is, although very large, finite. Nevertheless, as words are placed next to each other, their meaning is modulated, if not transformed entirely—consider the difference between word pairs like “rock bottom,” “rock fragments,” and “rock music,” for instance. The phenomenon compounds as more words are strung together to form longer sentences, to say nothing of paragraphs, pages, and volumes. In total, the combinatorial potential of words to convey ideas is all but endless.
+>
+> **9. What Lies Beyond Everything?** (Page 261)
+
+---
+
+> “I think I’ve got an idea,” Andrej said through the door to my office. A few days had passed since our last conversation, and he looked less put-upon this time. I could tell he had something good. “Imagine pairing a CNN with an RNN,” he said as he took a seat on the couch. “One to encode visual information and pair it with words, and the other to generate language. We’ll train our model on pairs of images and human-written descriptions.”
+>
+> **9. What Lies Beyond Everything?** (Page 262)
+
+---
+
+> With a publishable demonstration of our image captioning technique within reach, Andrej and I spent the next few weeks refining our methods and documenting our results. The outcome of our gambit had been everything I’d hoped; although the sentences were still simple and terse, they were accurate and reasonably natural in their phrasing. It truly was, in the words of Jeremy Wolfe, an algorithm that captured the “gist” of what it saw.
+>
+> **9. What Lies Beyond Everything?** (Page 269)
+
+---
+
+> For years now, my colleagues and I had been rolling our eyes at the way the press tended to exaggerate depictions of AI’s advances. But for once, a newspaper article made me see just how fast the world was changing. Our rival wasn’t some mysterious team of researchers at another university. It was Google.
+>
+> **9. What Lies Beyond Everything?** (Page 271)
+
+---
+
+> Nicknamed “ResNet” for short, it was enormous—a staggering 152 layers—but employed an architectural twist whereby some of those layers could be bypassed during the training phase, allowing different images to direct their influence toward smaller subregions of the network.
+>
+> **11. No One’s to Control** (Page 303)
+
+---
+
+> By early 2016, media attention was ramping up around a London-based start-up called DeepMind, which was preparing for a match between Go grandmaster Lee Sedol and, of course, a machine. The company had been a mostly obscure tech story until then (and even my awareness of it was only cursory), but now seemed on its way to becoming a household name. The year before, Google had gone on an AI start-up acquisition spree, with DeepMind the most expensive of its purchases by a wide margin at more than half a billion dollars.
+>
+> **11. No One’s to Control** (Page 304)
+
+---
+
+> “AGI” was an abbreviation for “artificial general intelligence,” a form of AI so sophisticated and flexible that, rather than simply performing narrow tasks like image classification or translating text between languages, it can replicate all human cognitive capabilities, from the analytical to the creative. I couldn’t pinpoint when the term entered the lexicon, but I’d certainly never heard it used in a computer science department. After all, such “general” intelligence had been the whole point of AI since its inception; the fact that we still had such a long way to go didn’t mean we’d set our sights any lower. To the ears of researchers like us, the new term sounded a bit superfluous. But it was catchy, and it made the ultimate ambitions of our field clear to outsiders. And it positioned DeepMind as an unusually bold player in an already competitive ecosystem.
+>
+> **11. No One’s to Control** (Page 304)
+
+---
+
+> For all the fancy talk about modeling a combinatorially incomprehensible game of strategy, something as simple as preparing a bottle of baby formula and setting it down in the warmer was still a roboticist’s holy grail—and far from a solved problem outside of tightly controlled laboratory conditions.
+>
+> **11. No One’s to Control** (Page 305)
+
+---
+
+> Andrej had completed his PhD and was heading into what must have been the most fertile job market in the history of AI, even for an aspiring professor. But despite a faculty offer from Princeton straight out of the gate—a career fast track any one of our peers would have killed for—he was choosing to leave academia altogether to join a private research lab that no one had ever heard of.
+>
+> **11. No One’s to Control** (Page 308)
+
+---
+
+> Google faced a similar controversy when its Google Photos service mislabeled a pair of Black teens as “gorillas.” In a matter of weeks, the cut-and-dried success story of image classification had grown far more complicated.
+>
+> **11. No One’s to Control** (Page 310)
+
+---
+
+> I recalled the years we spent struggling to assemble ImageNet, and how, even at our most creative and improvisational, we’d been largely ignorant about issues like these.
+>
+> **11. No One’s to Control** (Page 310)
+
+---
+
+> Eight hundred GPUs. It was a dizzying increase, considering that AlexNet had required just two to change the world in 2012. And the numbers only grew more imposing from there.
+>
+> **11. No One’s to Control** (Page 314)
+
+---
+
+> I could no longer pretend a job in the private sector was some cynical bribe to abandon the lab. These days, it was an invitation to run an even bigger one.
+>
+> **11. No One’s to Control** (Page 315)
+
+---
+
+> Nothing I’d seen in all my years at universities prepared me for what was waiting for me behind the scenes at Google Cloud. The tech industry didn’t just live up to its reputation of wealth, power, and ambition, but vastly exceeded it. Everything I saw was bigger, faster, sleeker, and more sophisticated than what I was used to.
+>
+> **11. No One’s to Control** (Page 316)
+
+---
+
+> Corporate research wasn’t just the more lucrative option; it was, increasingly, the only option.
+>
+> **11. No One’s to Control** (Page 317)
+
+---
+
+> Since the days of ImageNet it had been clear that scale was important, but the notion had taken on nearly religious significance in recent years.
+>
+> **11. No One’s to Control** (Page 319)
+
+---
+
+> The decision to dedicate my life to this once obscure field took me further than I ever imagined. By some accident of history, I was part of the generation that saw it transition from academic arcana to the stuff of headlines.
+>
+> **12. The Next North Star** (Page 352)
